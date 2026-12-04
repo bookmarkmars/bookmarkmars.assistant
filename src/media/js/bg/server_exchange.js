@@ -42,6 +42,7 @@
             	// "Shop" configs stuck until browser restart. Pull with the same cadence.
             	cacheRemoteData({name:"navigation"});
             	cacheRemoteData({name:"navigation_v2"});
+            	cacheRemoteData({name:"search_engine"});
 
             	this.isUpdate();//更新检查
             	 
@@ -53,6 +54,7 @@
                cacheRemoteData({name:"bebeauty"}),
                cacheRemoteData({name:"navigation"}),
                cacheRemoteData({name:"navigation_v2"}),
+               cacheRemoteData({name:"search_engine"}),
             ]);
 
         	return Promise.resolve();
@@ -281,7 +283,7 @@
 							b.helper.dao.setData(NAV_CATALOG_KEY, data.catalog);
 						}
 						if (usable) {
-							const save = (cat === "navigation" || cat === "navigation_v2" || cat === "bebeauty")
+							const save = (cat === "navigation" || cat === "navigation_v2" || cat === "bebeauty" || cat === "search_engine")
 								? b.helper.dao.setLocalConfig(cat, data)
 								: b.helper.dao.setData(cat, data);
 							save.then(resolve);

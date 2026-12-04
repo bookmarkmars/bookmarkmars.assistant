@@ -887,6 +887,9 @@
     "new_tab_search_engine_custom": {
         "message": "사용자 지정 검색"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "브라우저 기본"
+    },
     "new_tab_speech_search_listening": {
         "message": "음성 인식"
     },

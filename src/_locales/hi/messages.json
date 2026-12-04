@@ -887,6 +887,9 @@
     "new_tab_search_engine_custom": {
         "message": "कस्टम खोज"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "ब्राउज़र डिफ़ॉल्ट"
+    },
     "new_tab_speech_search_listening": {
         "message": "वाक् पहचान"
     },

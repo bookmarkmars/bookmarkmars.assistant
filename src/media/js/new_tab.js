@@ -130,7 +130,7 @@
             
             //为空则默认
             if (!background || background === "none") {
-                background=$.api.runtime.getURL("media/img/manage/bg-free-3.jpg");
+                background=$.api.runtime.getURL("media/img/manage/bg-free-1.jpg");
             }
             
             // Force a repaint so cycling always shows a visible change

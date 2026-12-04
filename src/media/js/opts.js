@@ -459,8 +459,8 @@
 	//}
 
     /**
-     * NTP search always uses the browser default via chrome.search when available
-     * (all store platforms — one codebase, no custom engine picker).
+     * chrome.search.query is available. The new tab still starts on that engine
+     * and only leaves it after the user picks another one.
      */
     $.usesBrowserSearch = () => {
         return !!( $.api.search && typeof $.api.search.query === "function");

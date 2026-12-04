@@ -887,6 +887,9 @@
     "new_tab_search_engine_custom": {
         "message": "ค้นหาแบบกำหนดเอง"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "ค่าเริ่มต้นของเบราว์เซอร์"
+    },
     "new_tab_speech_search_listening": {
         "message": "การรู้จำเสียงพูด"
     },

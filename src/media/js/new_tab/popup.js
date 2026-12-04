@@ -277,17 +277,21 @@
                 customWrapper.addClass($.cl.visible);
             }
 
+            const fieldValue = (value) => {
+                return (value || "").replace(/'/g, "&#x27;");
+            };
+
             $("<li></li>")
                 .append("<label>" + n.helper.i18n.get("new_tab_search_engine_custom_title") + "</label>")
-                .append("<input type='text' name='title' value='" + currentSearchEngine.title.replace(/'/g, "&#x27;") + "' />")
+                .append("<input type='text' name='title' value='" + fieldValue(currentSearchEngine.title) + "' />")
                 .appendTo(customWrapper);
             $("<li></li>")
                 .append("<label>" + n.helper.i18n.get("new_tab_search_engine_custom_url_homepage") + "</label>")
-                .append("<input type='text' name='homepage' value='" + currentSearchEngine.homepage.replace(/'/g, "&#x27;") + "' placeholder='https://example.com' />")
+                .append("<input type='text' name='homepage' value='" + fieldValue(currentSearchEngine.homepage) + "' placeholder='https://example.com' />")
                 .appendTo(customWrapper);
             $("<li></li>")
                 .append("<label>" + n.helper.i18n.get("new_tab_search_engine_custom_url_results") + "</label>")
-                .append("<input type='text' name='queryUrl' value='" + currentSearchEngine.queryUrl.replace(/'/g, "&#x27;") + "' placeholder='https://example.com/?q={1}' />")
+                .append("<input type='text' name='queryUrl' value='" + fieldValue(currentSearchEngine.queryUrl) + "' placeholder='https://example.com/?q={1}' />")
                 .appendTo(customWrapper);
 
             $("<a></a>").addClass($.cl.confirm.action).text(n.helper.i18n.get("overlay_save")).appendTo(elements.buttonWrapper);
@@ -1555,6 +1559,7 @@
 				
 				data={
                 	"n/searchEngine":value,
+                	"n/searchEnginePicked":true,
                 	"n/searchEngineCustom":searchEngineCustom,
                 }
             }

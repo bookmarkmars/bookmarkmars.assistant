@@ -899,6 +899,9 @@
     "new_tab_search_engine_custom": {
         "message": "自定义搜索"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "浏览器默认"
+    },
     "new_tab_speech_search_listening": {
         "message": "语音识别中"
     },

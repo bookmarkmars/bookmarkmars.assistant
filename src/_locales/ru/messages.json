@@ -887,6 +887,9 @@
     "new_tab_search_engine_custom": {
         "message": "Пользовательский поиск"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "Браузер по умолчанию"
+    },
     "new_tab_speech_search_listening": {
         "message": "Распознавание речи"
     },

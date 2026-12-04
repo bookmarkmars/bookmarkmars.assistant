@@ -136,7 +136,8 @@
                 faviconPadding: 5,
                 focusOmnibox: false,
                 searchField: "show",
-                searchEngine: "google",
+                searchEngine: "chrome",
+                searchEnginePicked: false,
                 searchEngineCustom: {
                     title: "",
                     homepage: "",

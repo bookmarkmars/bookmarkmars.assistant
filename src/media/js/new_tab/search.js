@@ -7,8 +7,6 @@
         let searchEngine = {};
         let searchEngineList = {};
         let searchAlreadyFocussed = false;
-        // One codebase: never show custom engine picker. Prefer chrome.search; else Google URL.
-        const browserSearch = true;
 
         const searchSuggestion = {
             queries: true,
@@ -40,30 +38,77 @@
         };
 
         /**
-         * Map legacy / removed engine ids onto the current conf list
+         * zh_TW must not inherit zh. Simplified Chinese and zh_CN share the zh entry.
+         */
+        const pickLang = (map, lang) => {
+            if (!map || !lang) {
+                return null;
+            }
+            if (map[lang] != null && map[lang] !== "") {
+                return map[lang];
+            }
+            if ((lang === "zh" || lang === "zh_CN") && map.zh != null && map.zh !== "") {
+                return map.zh;
+            }
+            if ((lang === "mx" || lang === "cl") && map.es != null && map.es !== "") {
+                return map.es;
+            }
+            if (lang.indexOf("_") > -1 && lang.indexOf("zh_") !== 0) {
+                const short = lang.replace(/_.*$/, "");
+                if (map[short] != null && map[short] !== "") {
+                    return map[short];
+                }
+            }
+            return null;
+        };
+
+        const filled = (value) => {
+            return typeof value === "string" && value.trim().length > 0;
+        };
+
+        const chromeEngineEntry = () => {
+            const label = n.helper.i18n.get("new_tab_search_engine_chrome") || "Browser default";
+            return {
+                alias: "chrome",
+                name: label,
+                label: label,
+                favicon: $.api.runtime.getURL("media/img/icon-browser-default.svg"),
+                url: "",
+                queryUrl: "",
+                sorting: 0,
+                browser: true
+            };
+        };
+
+        /**
+         * Until the user picks an engine, search goes through the browser default.
+         */
+        const selectedEngineName = () => {
+            if (!n.helper.dao.getData("n/searchEnginePicked")) {
+                return "chrome";
+            }
+            return n.helper.dao.getData("n/searchEngine") || "chrome";
+        };
+
+        /**
+         * Map legacy / removed / disabled engine ids onto the current conf list.
          *
          * @param {string} name
          * @returns {string}
          */
         const resolveEngineName = (name) => {
             if (!name) {
-                return "google";
+                return "chrome";
             }
             if (name === "bookmarkearth") {
                 name = "bookmarkmars";
             }
-            // Engines removed in the international conf still stored in user settings
             if (!searchEngineList[name]) {
-                if (name === "bookmarkmars" || name === "zhihu" || name === "bilibili" || name === "toutiao") {
-                    name = searchEngineList.google ? "google" : name;
-                }
-            }
-            if (!searchEngineList[name]) {
-                if (searchEngineList.google) {
-                    return "google";
+                if (searchEngineList.chrome) {
+                    return "chrome";
                 }
                 const fallback = Object.keys(searchEngineList).find((key) => key !== "custom");
-                return fallback || "custom";
+                return fallback || "chrome";
             }
             return name;
         };
@@ -73,33 +118,23 @@
          * @returns {Promise}
          */
         this.init = async () => {
-            
-            if (browserSearch) {
-                initEvents();
-                this.updateSearchEngine();
-                this.setVisibility(n.helper.dao.getData("n/searchField"));
-                this.setSearchSuggestion("queries", false);
-                this.setSearchSuggestion("bookmarks", n.helper.dao.getData("n/searchSuggestBookmarks"));
-                this.setSearchSuggestion("history", n.helper.dao.getData("n/searchSuggestHistory"));
-                return;
-            }
 
-            initSearchEngineList().then(()=>{
-            	 
-            	initEvents();
+            initEvents();
+            searchEngineList = {chrome: chromeEngineEntry()};
+            this.updateSearchEngine(selectedEngineName(), n.helper.dao.getData("n/searchEngineCustom"));
+            this.setVisibility(n.helper.dao.getData("n/searchField"));
+            this.setSearchSuggestion("queries", n.helper.dao.getData("n/searchSuggestQueries"));
+            this.setSearchSuggestion("bookmarks", n.helper.dao.getData("n/searchSuggestBookmarks"));
+            this.setSearchSuggestion("history", n.helper.dao.getData("n/searchSuggestHistory"));
 
-	            this.updateSearchEngine(n.helper.dao.getData("n/searchEngine"), n.helper.dao.getData("n/searchEngineCustom"));
-	            
-	            this.setVisibility(n.helper.dao.getData("n/searchField"));
-	
-	            this.setSearchSuggestion("queries", n.helper.dao.getData("n/searchSuggestQueries"));
-	            this.setSearchSuggestion("bookmarks", n.helper.dao.getData("n/searchSuggestBookmarks"));
-	            this.setSearchSuggestion("history", n.helper.dao.getData("n/searchSuggestHistory"));
-            })
-
+            return initSearchEngineList().then(() => {
+                this.updateSearchEngine(selectedEngineName(), n.helper.dao.getData("n/searchEngineCustom"));
+            });
         };
 
-        this.usesBrowserSearch = () => browserSearch;
+        this.usesBrowserSearch = () => {
+            return !!(searchEngine && searchEngine.browser);
+        };
 
         /**
          *
@@ -130,13 +165,8 @@
          * @param {object} opts
          */
         this.updateSearchEngine = (name, opts = {}) => {
-            if (browserSearch) {
-                n.elm.search.engine.html("").addClass($.cl.hidden);
-                n.elm.search.wrapper.addClass("browser-search");
-                n.elm.search.field.attr("placeholder", n.helper.i18n.get("new_tab_search_placeholder"));
-                return;
-            }
-
+            n.elm.search.engine.removeClass($.cl.hidden);
+            n.elm.search.wrapper.removeClass("browser-search");
             name = resolveEngineName(name);
             if (searchEngineList[name]) {
             	
@@ -146,7 +176,8 @@
                     name: name,
                     title: opts.title || entry.name,
                     homepage: opts.homepage || entry.url,
-                    queryUrl: opts.queryUrl || entry.queryUrl
+                    queryUrl: opts.queryUrl || entry.queryUrl,
+                    browser: !!entry.browser
                 };
 
                 const label = searchEngine.name === "custom" && searchEngine.title ? searchEngine.title : searchEngineList[name].label;
@@ -197,24 +228,39 @@
         this.getSearchEngineList = () => searchEngineList;
         
         
-        const pullSearchEngine = ()=>{
-        	
-        	return new Promise((resolve) => {
-				
-				n.helper.dao.call("getValue",{key:"search_engine"})
-				.then((res)=>{
-					if(res){
-						resolve(JSON.parse(res.data));
-					}else{
-						$.fetch($.api.runtime.getURL("media/conf/search_engine.json"), { method: "GET" }).then((obj) => {
-			                obj.text().then((data)=>{
-			                	resolve(JSON.parse(data));
-			                });
-			           	})
-					}
-				});
-			});
-        }
+        const readBundledCatalog = () => {
+            return $.fetch($.api.runtime.getURL("media/conf/search_engine.json"), {method: "GET"}).then((obj) => {
+                return obj.text().then((data) => JSON.parse(data));
+            });
+        };
+
+        const unwrapCatalog = (res) => {
+            if (!res) {
+                return null;
+            }
+            let payload = res.data != null ? res.data : res;
+            if (typeof payload === "string") {
+                payload = JSON.parse(payload);
+            }
+            if (payload && (payload.google || payload.bing || payload.custom)) {
+                return payload;
+            }
+            return null;
+        };
+
+        const pullSearchEngine = () => {
+            return n.helper.dao.call("getValue", {key: "search_engine"}).then((res) => {
+                try {
+                    const cached = unwrapCatalog(res);
+                    if (cached) {
+                        return cached;
+                    }
+                } catch (e) {
+                    // fall through to the bundled catalog
+                }
+                return readBundledCatalog();
+            }).catch(() => readBundledCatalog());
+        };
 
         /**
          * Initialises the list of search engines depending on the language of the user
@@ -225,19 +271,40 @@
             	
             	pullSearchEngine().
             	then(searchEngineInfo=>{
-            		
+
+            		if (!searchEngineInfo) {
+            			searchEngineList = {chrome: chromeEngineEntry()};
+            			return;
+            		}
 
 					const lang = n.helper.i18n.getLanguage();
 	                const list = [];
 	                
 					Object.entries(searchEngineInfo).forEach(([alias, obj]) => {
 						
+		                if (alias === "chrome") {
+		                    return;
+		                }
+		                // Server switch: omit an engine without deleting it from the catalog.
+		                if (obj.enabled === false) {
+		                    return;
+		                }
+
 		                if (alias === "custom") {
-		                    const customData = n.helper.dao.getData("n/searchEngineCustom");
+		                    const customData = n.helper.dao.getData("n/searchEngineCustom") || {};
 		                    obj.name = n.helper.i18n.get("new_tab_search_engine_custom");
 		                    obj.label = customData.title;
 		                    obj.url = customData.homepage;
 		                    obj.queryUrl = customData.queryUrl;
+		                }
+
+		                const named = pickLang(obj.names, lang);
+		                if (named) {
+		                    obj.name = named;
+		                }
+		                const sortValue = pickLang(obj.sort, lang);
+		                if (typeof sortValue === "number") {
+		                    obj.sorting = sortValue;
 		                }
 		
 		                const entry = {
@@ -247,14 +314,22 @@
 		                    favicon: n.helper.util.normalizeRemoteIconUrl(obj.favicon || null),
 		                    url: obj.url,
 		                    queryUrl: obj.queryUrl,
+		                    affiliateUrl: obj.affiliateUrl || "",
+		                    affiliateQueryUrl: obj.affiliateQueryUrl || "",
 		                    sorting: obj.sorting
 		                };
 
 		                const langOverride = resolveLangOverride(obj.lang, lang);
-		                if (langOverride) {
+		                if (langOverride && typeof langOverride === "object") {
 		                    Object.entries(langOverride).forEach(([field, val]) => {
 		                        entry[field] = val;
 		                    });
+		                }
+		                if (filled(entry.affiliateQueryUrl)) {
+		                    entry.queryUrl = entry.affiliateQueryUrl;
+		                }
+		                if (filled(entry.affiliateUrl)) {
+		                    entry.url = entry.affiliateUrl;
 		                }
 		                
 		                if (entry.name) {
@@ -265,6 +340,7 @@
 		            list.sort((a, b) => {
 		                return (a.sorting || 9999) - (b.sorting || 9999);
 		            });
+		            list.unshift(chromeEngineEntry());
 				
 		            searchEngineList = {};
 		            list.forEach((entry) => {
@@ -272,6 +348,8 @@
 		                searchEngineList[entry.alias] = entry;
 		            });
 		            
+				}).catch(() => {
+					searchEngineList = {chrome: chromeEngineEntry()};
 				}).then(resolve);
 			});
         };
@@ -332,13 +410,22 @@
 
             if (val.search(/https?\:\/\//) === 0 || val.search(/s?ftps?\:\/\//) === 0 || val.search(/chrome\:\/\//) === 0) {
                 openLink(val);
-            } else if ($.api.search && typeof $.api.search.query === "function") {
+                return;
+            }
+
+            const entry = searchEngineList[searchEngine.name];
+            const useBrowser = !entry || entry.browser || searchEngine.name === "chrome";
+            if (!useBrowser && entry.queryUrl && entry.queryUrl.indexOf("{1}") !== -1) {
+                openLink(entry.queryUrl.replace(/\{1\}/g, encodeURIComponent(val)));
+                return;
+            }
+
+            if ($.api.search && typeof $.api.search.query === "function") {
                 $.api.search.query({
                     text: val,
                     disposition: opts.newtab ? "NEW_TAB" : "CURRENT_TAB"
                 });
             } else {
-                // Browsers without chrome.search — single default URL, no engine picker
                 openLink("https://www.google.com/search?q=" + encodeURIComponent(val));
             }
         };
@@ -464,7 +551,7 @@
 
                 if (val && val.trim().length > 0) {//直接搜
                     handleSearch(val);
-                } else if (!browserSearch && searchEngineList[searchEngine.name]) {//跳转首页,搜索内容为空
+                } else if (searchEngineList[searchEngine.name] && !searchEngineList[searchEngine.name].browser) {//跳转首页,搜索内容为空
                     let url = "";
 
                     if (searchEngine.name === "custom" && searchEngine.homepage) {

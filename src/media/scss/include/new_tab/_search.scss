@@ -27,41 +27,45 @@ form#search {
     position: absolute;
     top: 0;
     bottom: 0;
-    left: 6px;
+    left: 10px;
     z-index: 3;
     margin: auto;
     outline: none;
     border: none;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 999px;
+    background: transparent;
+    border-radius: 10px;
     cursor: pointer;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 0 2px 0 8px;
-    height: calc(#{$newTabSearchHeight} - 12px);
+    gap: 2px;
+    padding: 0 4px 0 6px;
+    height: calc(#{$newTabSearchHeight} - 18px);
     transition: background 0.2s ease;
     pointer-events: auto;
 
     &:hover {
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.12);
     }
 
     > img {
       width: 18px;
       height: 18px;
-      border-radius: 3px;
+      border-radius: 4px;
+      object-fit: contain;
       pointer-events: none;
+      filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.35));
     }
 
     > span.angle {
       display: block;
       position: relative;
-      width: 26px;
-      height: 26px;
+      width: 16px;
+      height: 16px;
       flex-shrink: 0;
+      opacity: 0.72;
       pointer-events: none;
-      @include mask('icon-angle-down', rgba(255, 255, 255, 0.8), 14px);
+      @include mask('icon-angle-down', rgba(255, 255, 255, 0.85), 12px);
     }
 
     > span.angle::before {

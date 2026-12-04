@@ -899,6 +899,9 @@
     "new_tab_search_engine_custom": {
         "message": "Custom search"
     },
+    "new_tab_search_engine_chrome": {
+        "message": "Browser default"
+    },
     "new_tab_speech_search_listening": {
         "message": "Speech recognition"
     },

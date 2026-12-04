@@ -43,6 +43,9 @@
                     if (data.navigation_v2) {
                         delete data.navigation_v2;
                     }
+                    if (data.search_engine) {
+                        delete data.search_engine;
+                    }
                     // Wallpaper list is a server config. Keep it out of the sync item.
                     if (data.bebeauty) {
                         delete data.bebeauty;
@@ -97,7 +100,7 @@
         };
 
         const isLocalConfig = (key) => {
-        	return key === "navigation" || key === "navigation_v2" || key === "bebeauty";
+        	return key === "navigation" || key === "navigation_v2" || key === "bebeauty" || key === "search_engine";
         };
 
         /**
