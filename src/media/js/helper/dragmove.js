@@ -315,6 +315,8 @@
                             this.cancel();
                             return;
                         }
+                        // Sync entry model with the DOM (no await — move already succeeded).
+                        ext.helper.entry.update();
                     }
                 } catch (e) {
                     this.cancel();

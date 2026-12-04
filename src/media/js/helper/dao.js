@@ -72,7 +72,7 @@
                 newEntryPosition: "prepend",
                 dndCreationDialog: false,
                 openChildrenWarnLimit: 10,
-                dirOpenDuration: 0,//不延时，单位为s
+                dirOpenDuration: 0.3,// folder expand/collapse duration (seconds)
                 scrollBarHide: 1.5,
                 openDelay: 0,
                 closeTimeout: 1,

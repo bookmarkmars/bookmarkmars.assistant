@@ -75,7 +75,7 @@
         "message": "copied"
     },
     "sidebar_folder_is_bare": {
-        "message": "Bare folder"
+        "message": "Empty folder"
     },
     "sidebar_fre_used_folder": {
         "message": "Frequently use({1})"
@@ -582,7 +582,7 @@
         "message": "Duplicate"
     },
     "manage_check_bookmarks_menu_empty": {
-        "message": "Bare"
+        "message": "Empty"
     },
     "manage_check_bookmarks_loading": {
         "message": "Total {1} bookmarks were detected"

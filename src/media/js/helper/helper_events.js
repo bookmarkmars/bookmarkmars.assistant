@@ -64,14 +64,19 @@
             if (!data) {
                 return false;
             }
-            
-            if(JSON.stringify(data.children) === '[]'){
-            	ext.helper.list.folderIsBare(elm);
-            	return false;
-            }
 
             const middleClick = opts.which === 2 || opts.ctrlKey || opts.metaKey;
             if (data.isDir) { // Click on dir
+                // After drag-into-folder the model can still be children:[] while
+                // the DOM already has rows; only treat as bare when both agree.
+                if (JSON.stringify(data.children) === '[]') {
+                    const childUl = elm.next("ul");
+                    const hasDomChildren = childUl.length() > 0 && childUl.children("li").length() > 0;
+                    if (!elm.hasClass($.cl.sidebar.dirOpened) && !hasDomChildren) {
+                        ext.helper.list.folderIsBare(elm);
+                        return false;
+                    }
+                }
 				//middelClik涉及快捷键功能，暂时并没有使用，以下逻辑无用
             	if (middleClick) { // middle click -> open all children
                     const bookmarks = data.children.filter(val => val.url && val.url !== "about:blank");

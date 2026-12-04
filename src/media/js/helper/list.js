@@ -22,9 +22,12 @@
         	//激活
         	ext.elm.bookmarkBox.all.addClass($.cl.active);
         	
-        	//文件夹打开延时
-        	const dirOpenDurationRaw = ext.helper.dao.getData("b/dirOpenDuration");
-        	dirOpenDuration = +dirOpenDurationRaw * 1000;
+        	// Expand/collapse duration (seconds → ms). Treat legacy 0 as the default when animations are on.
+        	let dirOpenDurationRaw = +ext.helper.dao.getData("b/dirOpenDuration");
+        	if (!(dirOpenDurationRaw > 0) && ext.helper.dao.getData("b/animations") !== false) {
+        		dirOpenDurationRaw = +ext.helper.dao.getData("b/dirOpenDuration", true);
+        	}
+        	dirOpenDuration = dirOpenDurationRaw * 1000;
             
             //更新书签列表
             this.updateBookmarkBox();
@@ -229,8 +232,7 @@
             let hasEntries = false;
             const showSeparators = true;
             
-            //延时打开
-            list.css("transition", "height " + dirOpenDuration + "ms");
+            list.css("transition", "height " + dirOpenDuration + "ms ease");
 
 			//计数、清除标识
             let bookmarkCounter = 0;
@@ -643,12 +645,26 @@
                     collapseChildDirs(list);
                 }
 
-                list.css("height", list[0].scrollHeight + "px");
+                const animate = !instant && dirOpenDuration > 0;
+                list.css("transition", animate ? ("height " + dirOpenDuration + "ms ease") : "none");
 
-                if (open === false) { // parameter false -> close list
-                    $.delay(50).then(() => {
+                if (open) {
+                    // Start from 0 so height can ease open (inline style beats CSS height:0).
+                    if (animate) {
+                        list.css("height", "0");
+                        list[0].offsetHeight; // force reflow before target height
+                    }
+                    list.css("height", list[0].scrollHeight + "px");
+                } else {
+                    list.css("height", list[0].scrollHeight + "px");
+                    if (animate) {
+                        list[0].offsetHeight;
+                        $.delay(20).then(() => {
+                            list.css("height", 0);
+                        });
+                    } else {
                         list.css("height", 0);
-                    });
+                    }
                 }
 
                 if (ext.refreshRun === true) { //有刷新，恢复打开状态
@@ -676,6 +692,7 @@
                     	elm.addClass($.cl.sidebar.dirOpened);
                     }
                     list.css("height", "");
+                    list.css("transition", "");
                     elm.removeClass($.cl.sidebar.dirAnimated);
 
                     resolve();
