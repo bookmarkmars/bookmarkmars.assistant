@@ -13,7 +13,8 @@
         let navTiles = [];
         let updatePending = false;
 
-        const colWidth = 168;
+        // Match tile cell width in _grid.scss (icon size unchanged; less side padding)
+        const colWidth = 128;
         const rowHeight = 128;
 
         /**
@@ -26,7 +27,8 @@
             
             n.elm.grid.html("");
             $("<nav></nav>").addClass("nt-cats").appendTo(n.elm.grid);
-            $("<ul></ul>").appendTo(n.elm.grid);
+            $("<div></div>").addClass("nt-stage").appendTo(n.elm.grid);
+            $("<ul></ul>").appendTo(n.elm.grid.children(".nt-stage"));
             maxCols = n.helper.dao.getData("n/gridMaxCols");
             maxRows = n.helper.dao.getData("n/gridMaxRows");
             // Redesign: use wider grid even if an older sync value capped cols at 5
@@ -71,7 +73,7 @@
          */
         this.handleWindowResize = async () => {
             const amount = getAmount();
-            const currentTotal = n.elm.grid.children("ul").data("total");
+            const currentTotal = n.elm.grid.find("ul").data("total");
 
             if (amount.total !== currentTotal) {
                 await updateEntries();
@@ -90,7 +92,7 @@
 
 			//click
 
-			n.elm.grid.on("click auxclick", "> ul > li > a", (e) => { // handle chrome urls -> regular clicking will be blocked
+			n.elm.grid.on("click auxclick", "ul > li > a", (e) => { // handle chrome urls -> regular clicking will be blocked
 
                 e.preventDefault();
                 
@@ -151,7 +153,7 @@
             //翻页右
             n.elm.grid.on("click auxclick", "div.scroll-right", (e) => {
             	    currentPage++;
-            	    const totalPage=n.elm.grid.children("ul").attr("totalPage");
+            	    const totalPage=n.elm.grid.find("ul").attr("totalPage");
             	    if(currentPage>totalPage){currentPage=totalPage;}
             	    updateEntries();
             });
@@ -174,11 +176,11 @@
                 }
                 $(e.currentTarget).addClass("nt-dragging");
             };
-            n.elm.grid.on("dragstart", "> ul > li.is-locked", (e) => {
+            n.elm.grid.on("dragstart", "ul > li.is-locked", (e) => {
                 e.preventDefault();
                 gridDragUrl = null;
             });
-            n.elm.grid.on("dragstart", "> ul > li:not(.nt-folder):not(.is-locked)", (e) => {
+            n.elm.grid.on("dragstart", "ul > li:not(.nt-folder):not(.is-locked)", (e) => {
                 const link = $(e.currentTarget).children("a");
                 const href = link.data("href") || link.attr("href") || "";
                 if (!href || href === "#") {
@@ -187,7 +189,7 @@
                 }
                 beginGridDrag(e, href);
             });
-            n.elm.grid.on("dragstart", "> ul > li.nt-folder:not(.is-locked)", (e) => {
+            n.elm.grid.on("dragstart", "ul > li.nt-folder:not(.is-locked)", (e) => {
                 const link = $(e.currentTarget).children("a");
                 const folderId = link.attr("data-folder-id") || link.data("folderId") || "";
                 if (!folderId) {
@@ -196,7 +198,7 @@
                 }
                 beginGridDrag(e, "folder:" + folderId);
             });
-            n.elm.grid.on("dragend", "> ul > li", () => {
+            n.elm.grid.on("dragend", "ul > li", () => {
                 gridDragUrl = null;
                 n.elm.grid.find("li").removeClass("nt-dragging nt-drop-nest nt-drop-before nt-drop-after nt-drop-target");
             });
@@ -235,14 +237,14 @@
                     : (intent.side === "before" ? "nt-drop-before" : "nt-drop-after"));
                 return intent;
             };
-            n.elm.grid.on("dragenter dragover", "> ul > li", (e) => {
+            n.elm.grid.on("dragenter dragover", "ul > li", (e) => {
                 if (!gridDragUrl || $(e.currentTarget).hasClass("nt-dragging")) {
                     return;
                 }
                 e.preventDefault();
                 markDrop(e.currentTarget, e);
             });
-            n.elm.grid.on("drop", "> ul > li", (e) => {
+            n.elm.grid.on("drop", "ul > li", (e) => {
                 e.preventDefault();
                 e.stopPropagation();
                 const li = e.currentTarget;
@@ -363,7 +365,8 @@
                 	return;
                 }
 
-                const gridWrapper = n.elm.grid.children("ul");
+                const gridWrapper = n.elm.grid.find("ul");
+                const stage = n.elm.grid.children(".nt-stage");
 
                 if (updateRunning === false) {//未更新
                     
@@ -444,14 +447,14 @@
                         scrollRight.remove();
 
                         if(data['totalPage']>1){
-	                        // Arrows are positioned by CSS on both sides of #grid
-	                        n.elm.grid.prepend(
+	                        // Pagers sit beside the tiles (CSS); clear of the left category rail
+	                        stage.prepend(
 				            	$("<div></div>")
 				            	.addClass($.cl.newtab.scrollLeft)
 				            	.append($("<p></p>"))
 				            );
 				            
-				            n.elm.grid.append(
+				            stage.append(
 				            	$("<div></div>")
 				            	.addClass($.cl.newtab.scrollRight)
 				            	.append($("<p></p>"))
@@ -1583,6 +1586,21 @@
         	});
         }
         
+        const categoryGlyph = (cat) => {
+        	const id = String((cat && cat.id) || "").toLowerCase();
+        	const tab = String((cat && cat.tab) || "").toLowerCase();
+        	if (tab === "icon" || id === "pinned" || id === "home") {
+        		return "home";
+        	}
+        	if (id.indexOf("favor") !== -1 || id.indexOf("star") !== -1) {
+        		return "star";
+        	}
+        	if (id.indexOf("news") !== -1) {
+        		return "news";
+        	}
+        	return "dot";
+        };
+
         const renderTabs = () => {
         	const nav = n.elm.grid.children("nav.nt-cats");
         	if (!nav || (typeof nav.length === "function" && nav.length() < 1)) {
@@ -1601,6 +1619,10 @@
         		const btn = $("<button></button>")
         			.attr({ type: "button", "data-category": cat.id });
         		n.helper.catalog.fillCategoryTab(btn, cat);
+        		const title = (cat && (cat.title || cat.id)) || "";
+        		btn.attr("data-glyph", categoryGlyph(cat)).html("");
+        		$("<span></span>").addClass("nt-cat-icon").attr("aria-hidden", "true").appendTo(btn);
+        		$("<span></span>").addClass("nt-cat-label").text(title).appendTo(btn);
         		if (cat.id === activeCategoryId) {
         			btn.addClass("is-active");
         		}

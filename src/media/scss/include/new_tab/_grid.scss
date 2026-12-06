@@ -1,3 +1,105 @@
+// Inside the shortcut block so top/bottom follow that section. Left stays on the column.
+div#grid > nav.nt-cats {
+    position: absolute;
+    left: 3px;
+    top: 0;
+    bottom: 0;
+    height: auto;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: stretch;
+    gap: 2px;
+    margin: 0;
+    padding: 4px;
+    box-sizing: border-box;
+    width: 84px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: rgba(16, 12, 14, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    box-shadow: none;
+
+    > button {
+      appearance: none;
+      border: 0;
+      margin: 0;
+      flex: 1 1 0;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.62);
+      background: transparent;
+      border-radius: 12px;
+      padding: 2px;
+      box-shadow: none;
+      transition: color 0.2s ease, background 0.2s ease;
+
+      > span.nt-cat-icon {
+        width: 15px;
+        height: 15px;
+        flex: 0 0 15px;
+        background: currentColor;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+      }
+
+      > span.nt-cat-label {
+        flex: 0 0 auto;
+        max-width: 100%;
+        padding: 0 2px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 11px;
+        font-weight: 500;
+        line-height: 1.15;
+        letter-spacing: 0.01em;
+      }
+
+      &[data-glyph="home"] > span.nt-cat-icon {
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 3.2 4 10.1V20h5.2v-6.2h5.6V20H20v-9.9L12 3.2z'/%3E%3C/svg%3E");
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 3.2 4 10.1V20h5.2v-6.2h5.6V20H20v-9.9L12 3.2z'/%3E%3C/svg%3E");
+      }
+
+      &[data-glyph="star"] > span.nt-cat-icon {
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2.6 14.7 8l6 .9-4.3 4.2 1 6L12 16.2 6.6 19.1l1-6L3.3 8.9 9.3 8 12 2.6z'/%3E%3C/svg%3E");
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2.6 14.7 8l6 .9-4.3 4.2 1 6L12 16.2 6.6 19.1l1-6L3.3 8.9 9.3 8 12 2.6z'/%3E%3C/svg%3E");
+      }
+
+      &[data-glyph="news"] > span.nt-cat-icon {
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M5 4h12.2a2 2 0 0 1 2 2v12.2a1.8 1.8 0 0 1-1.8 1.8H6.6A1.6 1.6 0 0 1 5 18.4V4zm2.2 3.2h8.6V8.6H7.2V7.2zm0 3h8.6v1.4H7.2v-1.4zm0 3h5.4v1.4H7.2V13.2z'/%3E%3C/svg%3E");
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M5 4h12.2a2 2 0 0 1 2 2v12.2a1.8 1.8 0 0 1-1.8 1.8H6.6A1.6 1.6 0 0 1 5 18.4V4zm2.2 3.2h8.6V8.6H7.2V7.2zm0 3h8.6v1.4H7.2v-1.4zm0 3h5.4v1.4H7.2V13.2z'/%3E%3C/svg%3E");
+      }
+
+      &[data-glyph="dot"] > span.nt-cat-icon {
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle fill='%23000' cx='12' cy='12' r='4'/%3E%3C/svg%3E");
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle fill='%23000' cx='12' cy='12' r='4'/%3E%3C/svg%3E");
+      }
+
+      &:hover {
+        color: rgba(255, 255, 255, 0.9);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      &.is-active {
+        color: #fff;
+        background: rgba(224, 122, 61, 0.34);
+        box-shadow: none;
+      }
+    }
+}
+
 div#grid {
   position: relative;
   margin: 28px auto 0;
@@ -6,95 +108,35 @@ div#grid {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
-  > nav.nt-cats {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    margin: 0 0 14px;
-    padding: 4px;
-    border-radius: 999px;
-    background: rgba(16, 12, 14, 0.42);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(16px);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
-
-    > button {
-      appearance: none;
-      border: 0;
-      margin: 0;
-      cursor: pointer;
-      color: rgba(255, 255, 255, 0.72);
-      background: transparent;
-      border-radius: 999px;
-      padding: 7px 16px;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      line-height: 1.2;
-      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-
-      &:hover {
-        color: #fff;
-        background: rgba(255, 255, 255, 0.08);
-      }
-
-      &.is-active {
-        color: #fff;
-        background: linear-gradient(180deg, rgba(224, 122, 61, 0.95), rgba(176, 78, 36, 0.95));
-        box-shadow: 0 6px 16px rgba(176, 78, 36, 0.35);
-      }
-
-      &[data-tab="icon"] {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 32px;
-        height: 32px;
-        padding: 0;
-        font-size: 0;
-
-        &::before {
-          content: "";
-          width: 16px;
-          height: 16px;
-          background: currentColor;
-          -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 3.2 4 10.1V20h5.2v-6.2h5.6V20H20v-9.9L12 3.2z'/%3E%3C/svg%3E") center / contain no-repeat;
-          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 3.2 4 10.1V20h5.2v-6.2h5.6V20H20v-9.9L12 3.2z'/%3E%3C/svg%3E") center / contain no-repeat;
-        }
-      }
-    }
-  }
-
-  > ul {
-    align-self: center;
-  }
-  // Size to the tiles and center that box. A max-width of 100% pinned the
-  // row to the column and let the extra icons stick out only on the right.
-  // Padding stays inside the centered box so the pager is still "inside"
-  // the section for hover, without shifting the tiles.
-  padding: 8px 56px 0;
+  padding: 0;
   box-sizing: border-box;
-  width: max-content;
+  // Full column width so the rail stays put when the tile count changes
+  width: 100%;
   max-width: none;
-  align-self: center;
+  align-self: stretch;
 
   &.hidden {
     display: none;
   }
 
-  &.is-hover > div.scroll-left,
-  &.is-hover > div.scroll-right {
+  > .nt-stage {
+    position: relative;
+    width: max-content;
+    margin: 0 auto;
+    // Same horizontal place as the old padded box + translateX(-15px)
+    transform: translateX(45px);
+  }
+
+  &.is-hover > .nt-stage > div.scroll-left,
+  &.is-hover > .nt-stage > div.scroll-right {
     opacity: 1;
     pointer-events: auto;
   }
 
-  > div.scroll-left,
-  > div.scroll-right {
+  > .nt-stage > div.scroll-left,
+  > .nt-stage > div.scroll-right {
     position: absolute;
-    top: 58%;
+    top: 50%;
     transform: translateY(-50%);
     width: 40px;
     height: 40px;
@@ -131,28 +173,28 @@ div#grid {
     }
   }
 
-  > div.scroll-left {
-    left: 6px;
+  > .nt-stage > div.scroll-left {
+    left: -44px;
 
     > p {
       background-image: img('icon/newtab/icon-scroll-left.png');
     }
   }
 
-  > div.scroll-right {
-    right: 6px;
+  > .nt-stage > div.scroll-right {
+    right: -44px;
 
     > p {
       background-image: img('icon/newtab/icon-scroll-right.png');
     }
   }
 
-  > ul {
+  > .nt-stage > ul {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     text-align: left;
     width: min-content;
-    margin: 0 auto;
+    margin: 0;
     gap: 4px 2px;
     transition: opacity 0.25s ease;
     @extend %hidden;
@@ -172,7 +214,8 @@ div#grid {
         display: block;
         margin: 0 auto;
         padding: 6px 0 4px;
-        width: 140px;
+        // Narrow cell so tiles sit closer; icon box size unchanged
+        width: 112px;
         text-align: center;
         border-radius: 12px;
         transition: background 0.25s ease, transform 0.2s ease;
@@ -238,17 +281,53 @@ form#search.hidden ~ div#grid {
   margin-top: 0;
 }
 
+// Narrow viewports: keep categories above the tiles so the left pager stays usable
+@media (max-width: 760px) {
+  div#grid > nav.nt-cats {
+    position: static;
+    top: auto;
+    bottom: auto;
+    height: auto;
+    left: auto;
+    width: auto;
+    min-height: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 8px auto 0;
+    padding: 4px;
+    border-radius: 16px;
+
+    > button {
+      flex: 0 0 auto;
+      min-width: 64px;
+      min-height: 0;
+      padding: 6px 8px;
+    }
+  }
+
+  div#grid {
+    > .nt-stage {
+      transform: none;
+    }
+
+    > .nt-stage > div.scroll-left {
+      left: -40px;
+    }
+  }
+}
+
 // Folder tile — 2×2 preview in the same grid language
-div#grid > ul > li.nt-dragging {
+div#grid ul > li.nt-dragging {
   opacity: 0.45;
 }
 
-div#grid > ul > li.nt-drop-nest > a > div.nt-folder-preview {
+div#grid ul > li.nt-drop-nest > a > div.nt-folder-preview {
   box-shadow: 0 0 0 2px rgba(224, 122, 61, 0.95), 0 8px 18px rgba(0, 0, 0, 0.28) !important;
 }
 
-div#grid > ul > li.nt-drop-before > a > div::before,
-div#grid > ul > li.nt-drop-after > a > div::after {
+div#grid ul > li.nt-drop-before > a > div::before,
+div#grid ul > li.nt-drop-after > a > div::after {
   content: "";
   position: absolute;
   top: 6px;
@@ -259,20 +338,20 @@ div#grid > ul > li.nt-drop-after > a > div::after {
   pointer-events: none;
 }
 
-div#grid > ul > li.nt-drop-before > a > div::before {
+div#grid ul > li.nt-drop-before > a > div::before {
   left: -10px;
 }
 
-div#grid > ul > li.nt-drop-after > a > div::after {
+div#grid ul > li.nt-drop-after > a > div::after {
   right: -10px;
 }
 
-div#grid > ul > li.nt-folder.is-locked > a > div.nt-folder-preview,
-div#grid > ul > li.nt-folder.is-locked > a:hover > div.nt-folder-preview {
+div#grid ul > li.nt-folder.is-locked > a > div.nt-folder-preview,
+div#grid ul > li.nt-folder.is-locked > a:hover > div.nt-folder-preview {
   box-shadow: 0 0 0 2px rgba(224, 122, 61, 0.9), 0 8px 18px rgba(0, 0, 0, 0.28);
 }
 
-div#grid > ul > li.nt-folder > a {
+div#grid ul > li.nt-folder > a {
   > div.nt-folder-preview {
     display: grid !important;
     grid-template-columns: 1fr 1fr;
