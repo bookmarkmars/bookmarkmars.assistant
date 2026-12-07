@@ -1,9 +1,9 @@
 // Inside the shortcut block so top/bottom follow that section. Left stays on the column.
 div#grid > nav.nt-cats {
     position: absolute;
-    left: 3px;
+    left: 1px;
     top: 0;
-    bottom: 0;
+    bottom: 5px;
     height: auto;
     z-index: 4;
     display: flex;
@@ -42,9 +42,9 @@ div#grid > nav.nt-cats {
       transition: color 0.2s ease, background 0.2s ease;
 
       > span.nt-cat-icon {
-        width: 15px;
-        height: 15px;
-        flex: 0 0 15px;
+        width: 20px;
+        height: 20px;
+        flex: 0 0 20px;
         background: currentColor;
         -webkit-mask-position: center;
         mask-position: center;
@@ -102,7 +102,7 @@ div#grid > nav.nt-cats {
 
 div#grid {
   position: relative;
-  margin: 28px auto 0;
+  margin: 20px auto 0;
   background: transparent;
   display: flex;
   flex-direction: column;
@@ -124,7 +124,7 @@ div#grid {
     width: max-content;
     margin: 0 auto;
     // Same horizontal place as the old padded box + translateX(-15px)
-    transform: translateX(52px);
+    transform: translateX(53px);
   }
 
   &.is-hover > .nt-stage > div.scroll-left,
@@ -192,9 +192,12 @@ div#grid {
   > .nt-stage > ul {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-content: start;
     text-align: left;
     width: min-content;
     margin: 0;
+    // Two tile rows (112px) plus the 4px row gap, so one row keeps the same block
+    min-height: 228px;
     gap: 4px 2px;
     transition: opacity 0.25s ease;
     @extend %hidden;
@@ -309,6 +312,10 @@ form#search.hidden ~ div#grid {
   div#grid {
     > .nt-stage {
       transform: none;
+    }
+
+    > .nt-stage > ul {
+      min-height: 0;
     }
 
     > .nt-stage > div.scroll-left {

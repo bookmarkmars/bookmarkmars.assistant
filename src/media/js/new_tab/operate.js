@@ -19,11 +19,6 @@
             
             $("<a></a>").attr($.attr.title,n.helper.i18n.get("new_tab_bg_server_change")).addClass($.cl.newtab.imgChange).appendTo(tools);
             
-            $("<a></a>")
-            .attr($.attr.title,n.helper.i18n.get("new_tab_bg_upload_change"))
-            .addClass($.cl.newtab.uploadImg)
-            .appendTo(tools);
-            
             $("<a></a>").attr($.attr.title,n.helper.i18n.get("new_tab_link_edit")).addClass($.cl.newtab.linkChange).appendTo(tools);
             
             initEvent(tools);
@@ -38,10 +33,6 @@
             initBgChange(tools);
             
             initLinkChange(tools);
-            
-            initUploadBg(tools);
-            
-            setUploadImgBg(tools);
         }
         
         const initSetting = (tools)=>{
@@ -52,7 +43,7 @@
         		e.stopPropagation();
                 
                 const obj=$(e.currentTarget);
-                const items=[$.cl.newtab.imgChange,$.cl.newtab.uploadImg,$.cl.newtab.linkChange];
+                const items=[$.cl.newtab.imgChange,$.cl.newtab.linkChange];
                 
                 if(!obj.hasClass($.cl.active)){
                 	obj.addClass($.cl.active);
@@ -76,86 +67,6 @@
         	});
         }
         
-        const initUploadBg = (tools)=>{
-        	
-            tools.find("a."+$.cl.newtab.uploadImg).html("");
-            
-            if(tools.find("input[type='file']").length() < 1){
-            	tools.find("a."+$.cl.newtab.uploadImg)
-            	.html("<input type=\"file\" accept=\"image/*\" />");
-            }
-        }
-        
-        const setUploadImgBg = (tools)=>{
-        	
-        	const wapper=tools.find("input[type='file']");
-        	let wallpaperAllowed = false;
-
-        	wapper.off("click").on("click", (e) => {
-        		if (wallpaperAllowed) {
-        			return;
-        		}
-        		e.preventDefault();
-        		const input = e.currentTarget;
-        		n.helper.dao.call("checkFeature", {feature: "wallpaper"}).then((res) => {
-        			if (!res || res.allowed) {
-        				wallpaperAllowed = true;
-        				input.click();
-        			} else {
-        				const href = n.helper.user.getExtensionReturnUrl("#ucenter_basic");
-        				const plans = $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.vip
-        					+ "?callback=" + encodeURIComponent(href);
-        				n.helper.subscribe.show("wallpaper", plans);
-        			}
-        		});
-        	});
-
-        	wapper.off("change").on("change",(e) => {
-
-	            if (e.currentTarget.files) {
-	                
-	                try{
-	                	const reader = new FileReader();
-		                reader.onload = (ev) => {
-		                    try {
-		                        n.setBackground(ev.target.result);
-		                    } catch (err) {console.log(err);}
-		                };
-		                reader.readAsDataURL(e.currentTarget.files[0]);
-	                }catch (err) {console.log(err);}
-
-	            }
-	        });
-        }
-
-        /**
-         * Cycle to the next wallpaper in the list
-         *
-         * @param {string[]} list
-         */
-        const applyNextWallpaper = (list) => {
-            if (!list || !list.length) {
-                n.setBackground(null);
-                return;
-            }
-
-            n.getBackground().then((wallpaper) => {
-                let index = 0;
-                if (wallpaper) {
-                    const found = list.indexOf(wallpaper);
-                    index = found >= 0 ? found + 1 : 0;
-                }
-                if (index >= list.length) {
-                    index = 0;
-                }
-                // Skip if same URL (e.g. single-item list)
-                if (list[index] === wallpaper && list.length > 1) {
-                    index = (index + 1) % list.length;
-                }
-                n.setBackground(list[index]);
-            });
-        };
-
         const parseBebeauty = (text) => {
         	if (!text || typeof text !== "string") {
         		return null;
@@ -188,16 +99,33 @@
         	return pics.filter((url) => !!url);
         };
 
-        const wallpaperList = (res) => {
+        // Remote files live in /bebeauty/. Small copies live in /bebeauty/thumbnail/.
+        const wallpaperThumb = (url) => {
+        	if (!url || url.indexOf("/bebeauty/thumbnail/") !== -1) {
+        		return url;
+        	}
+        	return String(url).replace(/\/bebeauty\/([^/?#]+)(\?.*)?$/, "/bebeauty/thumbnail/$1$2");
+        };
+
+        /**
+         * Local defaults first, then every remote picture.
+         * thumb is what the picker shows; full is applied after a click.
+         *
+         * @param {object} res
+         * @returns {Array<{full: string, thumb: string}>}
+         */
+        this.wallpaperChoices = (res) => {
         	const seen = new Set();
         	const list = [];
-        	LOCAL_WALLPAPERS().concat(bebeautyPics(res)).forEach((url) => {
-        		if (!url || seen.has(url)) {
+        	const push = (full, thumb) => {
+        		if (!full || seen.has(full)) {
         			return;
         		}
-        		seen.add(url);
-        		list.push(url);
-        	});
+        		seen.add(full);
+        		list.push({full: full, thumb: thumb || full});
+        	};
+        	LOCAL_WALLPAPERS().forEach((url) => push(url, url));
+        	bebeautyPics(res).forEach((url) => push(url, wallpaperThumb(url)));
         	return list;
         };
 
@@ -208,13 +136,10 @@
                 e.preventDefault();
                 e.stopPropagation();
 
-            	n.helper.dao.call("getValue",{key:"bebeauty"})
-	            .then((res) => {
-	            	applyNextWallpaper(wallpaperList(res));
-	            })
-                .catch(() => {
-                    applyNextWallpaper(LOCAL_WALLPAPERS());
-                });
+            	n.helper.popup.create(
+            		"wallpaper",
+            		n.helper.i18n.get("new_tab_bg_server_change")
+            	);
             });
         }
 

@@ -99,49 +99,10 @@ body {
     left: calc(50% - 18px);
     z-index: 99;
   }
-
-  // Entrance motion
-  &:not(.building):not(.init-loading) {
-    section#content > section.mid > .hero,
-    section#content > section.mid > form#search,
-    section#content > section.mid > div#grid,
-    section#content > section.mid > div.nt-widgets,
-    section#content > nav,
-    > a.setting {
-      animation: ntFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    section#content > section.mid > form#search {
-      animation-delay: 0.08s;
-    }
-
-    section#content > section.mid > div#grid {
-      animation-delay: 0.16s;
-    }
-
-    section#content > section.mid > div.nt-widgets {
-      animation-delay: 0.24s;
-    }
-
-    section#content > nav {
-      animation-delay: 0.05s;
-    }
-
-    > a.setting {
-      animation-delay: 0.28s;
-    }
-  }
 }
 
-@keyframes ntFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+body > iframe#lds_be_popup.nt-wallpaper-overlay {
+  background: transparent !important;
 }
 
 section#content {

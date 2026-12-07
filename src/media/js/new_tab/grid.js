@@ -12,6 +12,7 @@
         let navCategories = [];
         let navTiles = [];
         let updatePending = false;
+        let resizeTimer = 0;
 
         // Match tile cell width in _grid.scss (icon size unchanged; less side padding)
         const colWidth = 128;
@@ -86,7 +87,12 @@
         const initEvents = () => {
             
             $(window).on("resize.grid", () => {
-                this.handleWindowResize();
+                // #content height animates for 0.5s, so its box is still short
+                // on the last resize event. Read the window after it settles.
+                window.clearTimeout(resizeTimer);
+                resizeTimer = window.setTimeout(() => {
+                    this.handleWindowResize();
+                }, 160);
             }, {passive: true});
 
 
@@ -318,9 +324,11 @@
                 rows: maxRows
             };
 
+            const searchHeight = n.elm.search.wrapper[0] ? n.elm.search.wrapper[0].offsetHeight : 0;
             const dim = {
-                w: n.elm.content[0].offsetWidth || window.innerWidth,
-                h: (n.elm.content[0].offsetHeight || window.innerHeight) - n.elm.search.wrapper[0].offsetHeight - 150
+                w: window.innerWidth || n.elm.content[0].offsetWidth,
+                // Window height, not #content. The content box lags behind a resize.
+                h: window.innerHeight - searchHeight - 150
             };
 
             while (colWidth * ret.cols > dim.w && ret.cols > 0) { // adjust column amount to fit the grid on the page
@@ -378,7 +386,7 @@
                     	// Shortcuts section: hide the whole grid when empty (unlike Tools card)
                     	if (!data || JSON.stringify(data) === "{}"
                     		|| !data.list || data.list.length === 0) {
-                    		gridWrapper.html("").removeClass($.cl.visible);
+                    		gridWrapper.html("").data("total", 0).removeClass($.cl.visible);
                     		n.elm.grid.find("div." + $.cl.newtab.scrollLeft
                     			+ ", div." + $.cl.newtab.scrollRight).remove();
                     		if (navCategories.length) {
@@ -394,6 +402,7 @@
                     	
                         gridWrapper
                             .html("")
+                            .data("total", data.pageSize)
                             .attr({
                             	"pageSize":data['pageSize'],
                             	"totalPage":data['totalPage']

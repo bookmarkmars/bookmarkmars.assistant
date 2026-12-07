@@ -28,6 +28,11 @@
                     handleSearchEngineHtml();
                     break;
                 }
+
+                case "wallpaper": {
+                    handleWallpaperHtml();
+                    break;
+                }
                 
                 case "link": {
                     handleGridHtml();
@@ -220,6 +225,164 @@
             });
         };
 
+
+        /**
+         * Wallpaper picker. Thumbnails load first; a click applies the full image.
+         */
+        const handleWallpaperHtml = () => {
+            if (elements.overlay[0]) {
+                elements.overlay[0].classList.add("nt-wallpaper-overlay");
+            }
+            const scrollBox = $("<div></div>").addClass($.cl.scrollBox.wrapper).appendTo(elements.modal);
+            const grid = $("<div></div>").addClass("nt-wallpaper-grid").appendTo(scrollBox);
+            enableWallpaperDrag();
+
+            const paint = (entries, current) => {
+                grid.html("");
+                (entries || []).forEach((item) => {
+                    const btn = $("<button></button>")
+                        .attr({type: "button"})
+                        .data("full", item.full)
+                        .addClass("nt-wallpaper")
+                        .appendTo(grid);
+                    if (current && current === item.full) {
+                        btn.addClass("is-active");
+                    }
+                    const img = $("<img />").attr({src: item.thumb, alt: ""}).appendTo(btn);
+                    img.on("error", () => {
+                        if (img.attr("src") !== item.full) {
+                            img.attr("src", item.full);
+                        }
+                    });
+                });
+                appendCustomWallpaper(current);
+            };
+
+            // Paid upload. Same check as the side button; the catalog tiles stay free.
+            const appendCustomWallpaper = (current) => {
+                const tile = $("<label></label>")
+                    .addClass("nt-wallpaper")
+                    .addClass("nt-wallpaper-upload")
+                    .appendTo(grid);
+                const input = $("<input />").attr({type: "file", accept: "image/*"}).appendTo(tile);
+                const preview = $("<img />").attr({alt: ""}).appendTo(tile);
+                $("<span></span>")
+                    .text(n.helper.i18n.get("new_tab_bg_upload_change") || "Upload wallpaper")
+                    .appendTo(tile);
+                if (current && String(current).indexOf("data:") === 0) {
+                    tile.addClass("is-active").addClass("has-image");
+                    preview.attr("src", current);
+                }
+                // null until the membership check returns. A file dialog must open
+                // in the click itself, so the answer has to be known before then.
+                let wallpaperAllowed = null;
+                const plansUrl = () => {
+                    const href = n.helper.user.getExtensionReturnUrl("#ucenter_basic");
+                    return $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.vip
+                        + "?callback=" + encodeURIComponent(href);
+                };
+                const showCharge = () => {
+                    n.helper.subscribe.show("wallpaper", plansUrl());
+                };
+                n.helper.dao.call("checkFeature", {feature: "wallpaper"}).then((res) => {
+                    wallpaperAllowed = !res || !!res.allowed;
+                });
+                input.on("click", (e) => {
+                    if (wallpaperAllowed === true) {
+                        return;
+                    }
+                    e.preventDefault();
+                    if (wallpaperAllowed === false) {
+                        showCharge();
+                        return;
+                    }
+                    n.helper.dao.call("checkFeature", {feature: "wallpaper"}).then((res) => {
+                        wallpaperAllowed = !res || !!res.allowed;
+                        if (!wallpaperAllowed) {
+                            showCharge();
+                        }
+                    });
+                });
+                input.on("change", (e) => {
+                    const file = e.currentTarget.files && e.currentTarget.files[0];
+                    if (!file) {
+                        return;
+                    }
+                    const reader = new FileReader();
+                    reader.onload = (ev) => {
+                        const url = ev.target.result;
+                        n.setBackground(url);
+                        preview.attr("src", url);
+                        grid.find(".nt-wallpaper").removeClass("is-active");
+                        tile.addClass("is-active").addClass("has-image");
+                    };
+                    reader.readAsDataURL(file);
+                });
+            };
+
+            const choices = (res) => {
+                if (n.helper.operate && typeof n.helper.operate.wallpaperChoices === "function") {
+                    return n.helper.operate.wallpaperChoices(res);
+                }
+                return [];
+            };
+
+            n.helper.dao.call("getValue", {key: "bebeauty"})
+                .then((res) => {
+                    n.getBackground().then((current) => paint(choices(res), current));
+                })
+                .catch(() => {
+                    n.getBackground().then((current) => paint(choices(null), current));
+                });
+
+            grid.on("click", "button.nt-wallpaper", (e) => {
+                e.preventDefault();
+                const btn = $(e.currentTarget);
+                const full = btn.data("full");
+                if (!full) {
+                    return;
+                }
+                grid.find(".nt-wallpaper").removeClass("is-active");
+                btn.addClass("is-active");
+                n.setBackground(full);
+            });
+        };
+
+        // Drag the wallpaper picker by its title bar so the page behind stays visible.
+        const enableWallpaperDrag = () => {
+            const modal = elements.modal[0];
+            const frame = elements.overlay[0];
+            const doc = frame && frame.contentDocument;
+            if (!modal || !doc) {
+                return;
+            }
+            let drag = null;
+            const onMove = (e) => {
+                if (!drag) {
+                    return;
+                }
+                const x = drag.x + (e.clientX - drag.sx);
+                const y = drag.y + (e.clientY - drag.sy);
+                modal.style.transform = "translate(" + x + "px," + y + "px)";
+            };
+            const onUp = () => {
+                drag = null;
+                doc.removeEventListener("mousemove", onMove);
+                doc.removeEventListener("mouseup", onUp);
+            };
+            elements.modal.children("header").on("mousedown", (e) => {
+                if (e.button !== 0 || $(e.target).hasClass($.cl.close)) {
+                    return;
+                }
+                e.preventDefault();
+                const view = frame.contentWindow || window;
+                const matrix = new DOMMatrix(view.getComputedStyle(modal).transform);
+                drag = {sx: e.clientX, sy: e.clientY, x: matrix.m41, y: matrix.m42};
+                modal.style.transition = "none";
+                doc.addEventListener("mousemove", onMove);
+                doc.addEventListener("mouseup", onUp);
+            });
+        };
 
         /**
          * 搜索引擎处理
