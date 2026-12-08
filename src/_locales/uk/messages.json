@@ -809,6 +809,9 @@
     "new_tab_memo_placeholder_3": {
         "message": "Пам'ятати…"
     },
+    "new_tab_convert_title": {
+        "message": "Конвертація"
+    },
     "new_tab_tools_title": {
         "message": "Інструменти"
     },

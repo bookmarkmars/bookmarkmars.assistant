@@ -2,7 +2,7 @@
     "use strict";
 
     /**
-     * Phase B strip: Calendar + Memo + Tool link group (optional, under shortcuts).
+     * Phase B strip: Calendar, Memo, file conversion, and tool links.
      */
     $.WidgetsHelper = function (n) {
 
@@ -25,6 +25,7 @@
 
             renderCalendar();
             await renderMemo();
+            renderConvert();
             await renderTools();
             initEvents();
         };
@@ -274,6 +275,46 @@
                     input[0].value = val;
                 }
             }
+
+        };
+
+        const renderConvert = () => {
+            const box = n.elm.widgets.convert;
+            if (!box || (typeof box.length === "function" ? box.length() < 1 : !box[0])) {
+                return;
+            }
+            box.html("");
+            const convertTitle = n.helper.i18n.get("new_tab_convert_title") || "Convert files";
+            const convert = $("<button></button>")
+                .attr({
+                    type: "button",
+                    title: convertTitle
+                })
+                .addClass("nt-convert-btn")
+                .appendTo(box);
+            $("<span></span>").addClass("nt-convert-title").text(convertTitle).appendTo(convert);
+            $("<span></span>").addClass("nt-convert-mark").html(
+                "<span class=\"doc\">" +
+                    "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" +
+                        "<path d=\"M7 3.5h6.8L18.5 8v12.2A1.3 1.3 0 0 1 17.2 21.5H7A1.5 1.5 0 0 1 5.5 20V5A1.5 1.5 0 0 1 7 3.5z\"/>" +
+                        "<path d=\"M13.5 3.8V8.2H18\"/>" +
+                        "<path d=\"M8.5 12.2h7M8.5 15.6h7\"/>" +
+                    "</svg>" +
+                "</span>" +
+                "<span class=\"arrow\">" +
+                    "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" +
+                        "<path d=\"M4.5 12h13\"/>" +
+                        "<path d=\"M13 7.2 18.8 12 13 16.8\"/>" +
+                    "</svg>" +
+                "</span>" +
+                "<span class=\"pic\">" +
+                    "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">" +
+                        "<rect x=\"4\" y=\"5\" width=\"16\" height=\"14\" rx=\"2\"/>" +
+                        "<circle cx=\"9\" cy=\"10\" r=\"1.3\"/>" +
+                        "<path d=\"M5.2 16.4 9.2 12.8 12 15.1 15.3 11.4 18.8 16.4\"/>" +
+                    "</svg>" +
+                "</span>"
+            ).appendTo(convert);
         };
 
         const loadCatalog = async () => {

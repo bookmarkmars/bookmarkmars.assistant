@@ -809,6 +809,9 @@
     "new_tab_memo_placeholder_3": {
         "message": "Recuerda…"
     },
+    "new_tab_convert_title": {
+        "message": "Convertir"
+    },
     "new_tab_tools_title": {
         "message": "Herramientas"
     },

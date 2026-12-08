@@ -24,6 +24,7 @@
                 wrapper: $("div#nt-widgets"),
                 calendar: $("div#nt-widgets [data-nt-calendar]"),
                 memo: $("div#nt-widgets [data-nt-memo]"),
+                convert: $("div#nt-widgets [data-nt-convert]"),
                 tools: $("div#nt-widgets [data-nt-tools]"),
             },
             toast: $("body > section#content > div.toast"),
