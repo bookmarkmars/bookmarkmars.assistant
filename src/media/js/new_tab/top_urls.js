@@ -8,6 +8,7 @@
          * @returns {Promise}
          */
         this.init = async () => {
+            await n.helper.user.applyCachedHeader();
             this.refreshEntries();
             initEvents();
         };
@@ -61,7 +62,10 @@
                     	if(user!=null && entry.icon.indexOf("ucenter")!==-1){
                     		
                     		elm.addClass($.cl.newtab.isLogin);
-                    		img.attr("src",user.avatar);
+                    		const avatar = n.helper.user.avatarSrc(user.avatar);
+                    		if (avatar) {
+                    			img.attr("src", avatar);
+                    		}
                     		
                     		if(user.vipType>0){
                     			badge=$("<span></span>")

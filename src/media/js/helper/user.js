@@ -8,7 +8,7 @@
     		user:null,
     	};
 
-    	// Sidebar avatar only. Full profile still comes from user-info when the cache is stale.
+    	// Last painted avatar. The new tab and the sidebar both read this before user-info returns.
     	const CACHE_KEY = "sidebarUserView";
     	const CACHE_TTL = 10 * 60 * 1000;
     	let memoryUser = null;
@@ -76,17 +76,36 @@
         
         this.asyUserInfo = ()=>{
     		return new Promise((resolve) => {
-        		ext.helper.dao.call("userInfo").then((res)=>{
-
-        			if(res && res.code === "ok"){
-        				userInfo.user=res.data;
-        				writeCache(res.data);
-        			} else if (!(res && res.codeMsg === "networkFail")) {
-        				userInfo.user=null;
-        				writeCache(null);
-        			}
-        			resolve();
-        		});
+    			const outcome = (res) => {
+    				if (res && res.code === "ok" && res.data) {
+    					return "ok";
+    				}
+    				if (res && typeof res.code !== "undefined" && res.codeMsg !== "networkFail") {
+    					return "out";
+    				}
+    				return "keep";
+    			};
+    			const finish = (res, retried) => {
+    				const state = outcome(res);
+    				if (state === "ok") {
+    					userInfo.user = res.data;
+    					writeCache(res.data);
+    					resolve();
+    					return;
+    				}
+    				if (!retried) {
+    					setTimeout(() => {
+    						ext.helper.dao.call("userInfo").then((again) => finish(again, true));
+    					}, 600);
+    					return;
+    				}
+    				if (state === "out") {
+    					userInfo.user = null;
+    					writeCache(null);
+    				}
+    				resolve();
+    			};
+        		ext.helper.dao.call("userInfo").then((res) => finish(res, false));
         	});
     	}
 
@@ -149,7 +168,7 @@
         		ext.helper.util.removeNoticeFromBall();
         	}
         	ucenter.attr($.attr.title, user.username);
-        	img.attr("src", user.avatar);
+        	img.attr("src", this.avatarSrc(user.avatar));
         	if (user.vipType > 0) {
         		$("<span></span>")
         		.attr($.attr.title, user.vipTypeDesc)
@@ -188,6 +207,23 @@
         this.isVip = () => userInfo && userInfo.user && userInfo.user.vipType > 0;
         
         this.getUser = ()=> userInfo.user;
+
+        /**
+         * Session avatars are sometimes stored as a site path. The new tab cannot load those as-is.
+         */
+        this.avatarSrc = (src) => {
+        	if (!src) {
+        		return "";
+        	}
+        	if (/^https?:\/\//i.test(src) || src.indexOf("data:") === 0) {
+        		return src;
+        	}
+        	const host = ($.opts.website.main.official || "").replace(/\/$/, "");
+        	if (src.charAt(0) === "/" && host) {
+        		return host + src;
+        	}
+        	return src;
+        };
 
         this.isLogin = ()=> userInfo.isLogin;
         

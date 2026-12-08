@@ -69,12 +69,15 @@
 	                {
 	                	method:"POST",
 	                	headers:headers,
+	                	credentials: "include"
 	                },
 	                timeout
                 )
 				.then((res)=>{
 					res.json().then((obj)=>{
 						resolve(obj.data);
+					}).catch(() => {
+						resolve($.opts.netWorkError);
 					});
 	           	}).catch((err)=>{
 	            	resolve($.opts.netWorkError);
@@ -143,6 +146,7 @@
 	                {
 	                	method:"POST",
 	                	headers:headers,
+	                	credentials: "include"
 	                },
 	                timeout
                 )
@@ -154,7 +158,9 @@
 							this.getSubscription({force: true});
 						}
 						resolve(userInfo);
-					})
+					}).catch(() => {
+						resolve($.opts.netWorkError);
+					});
 					
 	           	}).catch((err)=>{
 	            	resolve($.opts.netWorkError);
