@@ -37,35 +37,174 @@
             box.html("");
 
             const now = new Date();
-            const lang = (n.helper.i18n.getLanguage() || "en").replace(/_/g, "-");
+            const pageLang = n.helper.i18n.getLanguage() || "en";
+            const locale = calendarLocale(pageLang);
+            const week = weekInfo(locale);
+            const monthLabel = formatDate(locale, civil({ month: "short", year: "numeric" }), now);
+            const fullLabel = formatDate(locale, civil({ weekday: "long", year: "numeric", month: "long", day: "numeric" }), now);
 
-            let monthLabel = "";
-            let weekday = "";
-            try {
-                monthLabel = now.toLocaleDateString(lang, { month: "short", year: "numeric" });
-                weekday = now.toLocaleDateString(lang, { weekday: "short" });
-            } catch (e) {
-                monthLabel = now.toDateString();
-                weekday = "";
+            if (fullLabel) {
+                box.attr("aria-label", fullLabel);
+            }
+            $("<div></div>").addClass("nt-cal-month").text(monthLabel || now.toDateString()).appendTo(box);
+
+            const extra = extraCalendarLine(pageLang, now);
+            if (extra) {
+                $("<div></div>").addClass("nt-cal-sub").text(extra).appendTo(box);
             }
 
-            const start = new Date(now.getFullYear(), 0, 0);
-            const dayOfYear = Math.floor((now - start) / 86400000);
-            const week = getWeekNumber(now);
+            const grid = $("<div></div>").addClass("nt-cal-grid").appendTo(box);
+            weekdayLabels(locale, week.firstDay).forEach((label, i) => {
+                const intlDay = ((week.firstDay - 1 + i) % 7) + 1;
+                const cell = $("<span></span>").addClass("nt-cal-wd").text(label);
+                if (week.weekend.indexOf(intlDay) !== -1) {
+                    cell.addClass("nt-cal-weekend");
+                }
+                cell.appendTo(grid);
+            });
 
-            $("<div></div>").addClass("nt-cal-month").text(monthLabel).appendTo(box);
-            $("<div></div>").addClass("nt-cal-day").text(String(now.getDate())).appendTo(box);
-            $("<div></div>").addClass("nt-cal-meta")
-                .text((weekday ? weekday + " · " : "") + "D" + dayOfYear + " · W" + week)
-                .appendTo(box);
+            const year = now.getFullYear();
+            const month = now.getMonth();
+            const first = new Date(year, month, 1);
+            const intlFirst = first.getDay() === 0 ? 7 : first.getDay();
+            const offset = (intlFirst - week.firstDay + 7) % 7;
+            const days = new Date(year, month + 1, 0).getDate();
+
+            for (let i = 0; i < offset; i++) {
+                $("<span></span>").addClass("nt-cal-empty").attr("aria-hidden", "true").appendTo(grid);
+            }
+            for (let day = 1; day <= days; day++) {
+                const date = new Date(year, month, day);
+                const intlDay = date.getDay() === 0 ? 7 : date.getDay();
+                const cell = $("<span></span>").text(formatNumber(locale, day));
+                if (week.weekend.indexOf(intlDay) !== -1) {
+                    cell.addClass("nt-cal-weekend");
+                }
+                if (day === now.getDate()) {
+                    cell.addClass("nt-cal-today").attr("aria-current", "date");
+                }
+                cell.appendTo(grid);
+            }
         };
 
-        const getWeekNumber = (d) => {
-            const date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-            const dayNum = date.getUTCDay() || 7;
-            date.setUTCDate(date.getUTCDate() + 4 - dayNum);
-            const yearStart = new Date(Date.UTC(date.getUTCFullYear(), 0, 1));
-            return Math.ceil((((date - yearStart) / 86400000) + 1) / 7);
+        /**
+         * Extension codes mx/cl are not Intl locales. Keep the browser region
+         * when it is the same language, so en follows en-US or en-GB week rules.
+         */
+        const calendarLocale = (pageLang) => {
+            const alias = { mx: "es-MX", cl: "es-CL" };
+            let locale = alias[pageLang] || String(pageLang).replace(/_/g, "-");
+            try {
+                const ui = $.api.i18n.getUILanguage();
+                if (ui) {
+                    const uiTag = String(ui).replace(/_/g, "-");
+                    const pageBase = locale.split("-")[0].toLowerCase();
+                    const uiBase = uiTag.split("-")[0].toLowerCase();
+                    if (pageBase === uiBase && uiTag.length > locale.length) {
+                        locale = uiTag;
+                    }
+                }
+            } catch (e) {
+                // keep the page language
+            }
+            try {
+                if (Intl.DateTimeFormat.supportedLocalesOf(locale).length) {
+                    return locale;
+                }
+            } catch (e) {
+                // invalid tag
+            }
+            return "en";
+        };
+
+        /**
+         * Intl weekInfo: 1 = Monday … 7 = Sunday. Older Chrome gets a regional fallback.
+         */
+        const weekInfo = (locale) => {
+            try {
+                const loc = new Intl.Locale(locale);
+                const info = typeof loc.getWeekInfo === "function" ? loc.getWeekInfo() : loc.weekInfo;
+                if (info && info.firstDay >= 1 && info.firstDay <= 7) {
+                    const weekend = Array.isArray(info.weekend) && info.weekend.length ? info.weekend : [6, 7];
+                    return { firstDay: info.firstDay, weekend: weekend };
+                }
+            } catch (e) {
+                // weekInfo missing
+            }
+            const tag = String(locale || "").toLowerCase();
+            const base = tag.split("-")[0];
+            if (base === "ar" || base === "fa") {
+                return { firstDay: 6, weekend: [5, 6] };
+            }
+            const sundayFirst = base === "ja" || base === "ko" || base === "he" || base === "th"
+                || tag === "en" || tag.indexOf("en-us") === 0 || tag.indexOf("en-ca") === 0 || tag.indexOf("en-ph") === 0
+                || tag.indexOf("zh-tw") === 0 || tag.indexOf("zh-hk") === 0 || tag.indexOf("pt-br") === 0;
+            return { firstDay: sundayFirst ? 7 : 1, weekend: [6, 7] };
+        };
+
+        const weekdayLabels = (locale, firstDay) => {
+            const labels = [];
+            const monday = new Date(2024, 0, 1);
+            for (let i = 0; i < 7; i++) {
+                const intlDay = ((firstDay - 1 + i) % 7) + 1;
+                const date = new Date(monday);
+                date.setDate(monday.getDate() + (intlDay - 1));
+                labels.push(formatDate(locale, civil({ weekday: "narrow" }), date));
+            }
+            return labels;
+        };
+
+        /**
+         * One local-calendar line beside the Gregorian month.
+         * Lunar for Chinese, Hijri for Arabic, Buddhist year for Thai,
+         * Persian, Hebrew, and the Japanese era.
+         */
+        const extraCalendarLine = (pageLang, now) => {
+            const tag = String(pageLang || "").replace(/_/g, "-").toLowerCase();
+            const base = tag.split("-")[0];
+            let spec = null;
+            if (base === "zh") {
+                const trad = tag.indexOf("tw") !== -1 || tag.indexOf("hk") !== -1 || tag.indexOf("mo") !== -1 || tag.indexOf("hant") !== -1;
+                spec = {
+                    locale: trad ? "zh-TW-u-ca-chinese" : "zh-CN-u-ca-chinese",
+                    opt: { month: "long", day: "numeric" }
+                };
+            } else if (base === "ar") {
+                spec = { locale: "ar-SA-u-ca-islamic-umalqura", opt: { day: "numeric", month: "long", year: "numeric" } };
+            } else if (base === "th") {
+                spec = { locale: "th-TH-u-ca-buddhist", opt: { year: "numeric" } };
+            } else if (base === "fa") {
+                spec = { locale: "fa-IR-u-ca-persian", opt: { day: "numeric", month: "long", year: "numeric" } };
+            } else if (base === "he") {
+                spec = { locale: "he-IL-u-ca-hebrew", opt: { day: "numeric", month: "long", year: "numeric" } };
+            } else if (base === "ja") {
+                spec = { locale: "ja-JP-u-ca-japanese", opt: { era: "long", year: "numeric" } };
+            }
+            if (!spec) {
+                return "";
+            }
+            return formatDate(spec.locale, spec.opt, now);
+        };
+
+        const civil = (options) => {
+            options.calendar = "gregory";
+            return options;
+        };
+
+        const formatDate = (locale, options, date) => {
+            try {
+                return new Intl.DateTimeFormat(locale, options).format(date);
+            } catch (e) {
+                return "";
+            }
+        };
+
+        const formatNumber = (locale, value) => {
+            try {
+                return new Intl.NumberFormat(locale).format(value);
+            } catch (e) {
+                return String(value);
+            }
         };
 
         const isBlankMemo = (val) => {

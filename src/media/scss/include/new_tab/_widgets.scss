@@ -1,7 +1,7 @@
 // Phase B strip — glass, quiet, under shortcuts
 .nt-widgets {
   display: grid;
-  grid-template-columns: 160px minmax(240px, 1fr) minmax(200px, 260px);
+  grid-template-columns: 192px minmax(240px, 1fr) minmax(200px, 260px);
   gap: 16px;
   margin: 20px auto 0;
   width: 100%;
@@ -35,30 +35,65 @@
   }
 }
 
-.nt-calendar {
-  // grid column sized by parent
+.nt-widgets > .nt-calendar {
+  padding: 12px 8px 10px;
 
   > .nt-cal-month {
     font-size: 11px;
     font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.55);
-  }
-
-  > .nt-cal-day {
-    margin-top: 4px;
-    font-size: 42px;
-    font-weight: 300;
-    line-height: 1;
     letter-spacing: 0.02em;
-    color: #fff;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.72);
   }
 
-  > .nt-cal-meta {
-    margin-top: 10px;
+  > .nt-cal-sub {
+    margin-top: 2px;
+    font-size: 10px;
+    line-height: 1.2;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.45);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  > .nt-cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 2px 0;
+    margin-top: 8px;
+  }
+
+  > .nt-cal-grid > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 18px;
     font-size: 11px;
-    color: rgba(255, 255, 255, 0.5);
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  > .nt-cal-grid > span.nt-cal-wd {
+    height: 16px;
+    margin-bottom: 2px;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.4);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  > .nt-cal-grid > span.nt-cal-weekend:not(.nt-cal-today) {
+    color: rgba(255, 255, 255, 0.38);
+  }
+
+  > .nt-cal-grid > span.nt-cal-today {
+    width: 18px;
+    justify-self: center;
+    background: rgba(224, 122, 61, 0.92);
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 600;
   }
 }
 
