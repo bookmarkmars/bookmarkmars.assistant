@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "데이터"
     },
-    "new_tab_convert_quota": {
-        "message": "무료는 하루 {1}회입니다."
-    },
     "new_tab_convert_pick": {
         "message": "변환 종류를 선택하세요"
     },

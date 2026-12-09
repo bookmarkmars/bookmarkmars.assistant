@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "データ"
     },
-    "new_tab_convert_quota": {
-        "message": "無料は 1 日 {1} 回です。"
-    },
     "new_tab_convert_pick": {
         "message": "変換の種類を選んでください"
     },

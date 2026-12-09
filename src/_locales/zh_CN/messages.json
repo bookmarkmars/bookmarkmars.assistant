@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "数据"
     },
-    "new_tab_convert_quota": {
-        "message": "免费每天 {1} 次。"
-    },
     "new_tab_convert_pick": {
         "message": "选择一种转换"
     },

@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "Données"
     },
-    "new_tab_convert_quota": {
-        "message": "Gratuit : {1} fichier par jour."
-    },
     "new_tab_convert_pick": {
         "message": "Choisissez une conversion"
     },

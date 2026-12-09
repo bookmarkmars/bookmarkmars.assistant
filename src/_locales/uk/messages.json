@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "Дані"
     },
-    "new_tab_convert_quota": {
-        "message": "Безкоштовно: {1} файл на день."
-    },
     "new_tab_convert_pick": {
         "message": "Виберіть перетворення"
     },

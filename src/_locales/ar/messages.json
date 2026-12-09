@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "بيانات"
     },
-    "new_tab_convert_quota": {
-        "message": "المجاني: {1} ملف يوميًا."
-    },
     "new_tab_convert_pick": {
         "message": "اختر نوع التحويل"
     },

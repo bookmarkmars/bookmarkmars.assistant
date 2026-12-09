@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "Gegevens"
     },
-    "new_tab_convert_quota": {
-        "message": "Gratis: {1} bestand per dag."
-    },
     "new_tab_convert_pick": {
         "message": "Kies een conversie"
     },

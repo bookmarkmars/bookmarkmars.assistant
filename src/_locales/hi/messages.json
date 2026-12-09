@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "डेटा"
     },
-    "new_tab_convert_quota": {
-        "message": "मुफ़्त: दिन में {1} फ़ाइल।"
-    },
     "new_tab_convert_pick": {
         "message": "एक रूपांतरण चुनें"
     },

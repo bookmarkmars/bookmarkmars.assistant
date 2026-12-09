@@ -866,9 +866,6 @@
     "new_tab_convert_cat_data": {
         "message": "Data"
     },
-    "new_tab_convert_quota": {
-        "message": "Free accounts: {1} conversion per day."
-    },
     "new_tab_convert_pick": {
         "message": "Choose a conversion"
     },

@@ -400,8 +400,7 @@
         const handleConvertHtml = () => {
             const MAX_BYTES = 10 * 1024 * 1024;
             const MAX_IMAGES = 50;
-            const FREE_PER_DAY = 1;
-            const apiBase = $.opts.website.main.official + $.opts.website.scope + "api/convert";
+            const apiBase = $.opts.website.main.extension + $.opts.website.scope + $.opts.website.servletMain.convert;
             const tool = (sources, target, label, multiple) => {
                 return {sources: sources, target: target, label: label, multiple: !!multiple};
             };
@@ -485,10 +484,6 @@
             const signedOut = () => n.helper.user && n.helper.user.isLogin() === false;
 
             const scrollBox = $("<div></div>").addClass($.cl.scrollBox.wrapper).appendTo(elements.modal);
-            $("<p></p>")
-                .addClass("nt-convert-quota")
-                .text(text("new_tab_convert_quota", "Free accounts: 1 conversion per day.", [String(FREE_PER_DAY)]))
-                .appendTo(scrollBox);
             const tabs = $("<div></div>").addClass("nt-convert-tabs").appendTo(scrollBox);
             const grid = $("<div></div>").addClass("nt-convert-grid").appendTo(scrollBox);
 
@@ -509,6 +504,7 @@
             let pollTimer = null;
             let busy = false;
             let readyUrl = "";
+            let readyName = "";
 
             const setBusy = (on) => {
                 busy = on;
@@ -556,6 +552,7 @@
             };
             const renderFiles = () => {
                 readyUrl = "";
+                readyName = "";
                 downloadBtn.addClass($.cl.hidden);
                 paintActions();
             };
@@ -595,9 +592,40 @@
                 });
             };
             const showDownload = (task) => {
-                readyUrl = $.opts.website.main.official.replace(/\/$/, "") + task.downloadUrl;
-                status.text(task.resultName || text("new_tab_convert_download", "Download"));
+                readyUrl = $.opts.website.main.extension.replace(/\/$/, "") + task.downloadUrl;
+                readyName = task.resultName || "";
+                status.text(readyName || text("new_tab_convert_download", "Download"));
                 downloadBtn.text(text("new_tab_convert_download", "Download")).removeClass($.cl.hidden);
+            };
+            const saveDownload = (url, name) => {
+                fetch(url, {credentials: "include"}).then((res) => {
+                    if (!res.ok) {
+                        return null;
+                    }
+                    const header = res.headers.get("Content-Disposition") || "";
+                    const encoded = /filename\*=UTF-8''([^;]+)/i.exec(header);
+                    let filename = name || "download";
+                    if (encoded) {
+                        try {
+                            filename = decodeURIComponent(encoded[1]);
+                        } catch (e) {
+                            filename = name || "download";
+                        }
+                    }
+                    return res.blob().then((blob) => ({blob: blob, filename: filename}));
+                }).then((file) => {
+                    if (!file) {
+                        return;
+                    }
+                    const objectUrl = URL.createObjectURL(file.blob);
+                    const link = document.createElement("a");
+                    link.href = objectUrl;
+                    link.download = file.filename;
+                    document.body.appendChild(link);
+                    link.click();
+                    link.remove();
+                    setTimeout(() => URL.revokeObjectURL(objectUrl), 2000);
+                }).catch(() => {});
             };
             const explain = (body) => {
                 const code = body && body.code;
@@ -710,6 +738,7 @@
                 const convertType = sourceExt + "_to_" + selected.target;
                 stopPoll();
                 readyUrl = "";
+                readyName = "";
                 downloadBtn.addClass($.cl.hidden);
                 setBusy(true);
                 status.text(text("new_tab_convert_working", "Converting…"));
@@ -744,7 +773,7 @@
             });
             downloadBtn.on("click", () => {
                 if (readyUrl) {
-                    window.open(readyUrl, "_blank");
+                    saveDownload(readyUrl, readyName);
                 }
             });
             paintActions();
