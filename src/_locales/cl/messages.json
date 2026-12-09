@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Fondo personalizado"
     },
+    "subscribe_f_convert": {
+        "message": "Conversión de archivos"
+    },
     "subscribe_f_linkCheck": {
         "message": "Comprobación de enlaces"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Convertir"
+    },
+    "new_tab_convert_one": {
+        "message": "Un archivo, hasta 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Puede elegir varias imágenes. El orden es el de las páginas del PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Elegir archivo"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Elegir imágenes"
+    },
+    "new_tab_convert_start": {
+        "message": "Convertir"
+    },
+    "new_tab_convert_working": {
+        "message": "Convirtiendo…"
+    },
+    "new_tab_convert_download": {
+        "message": "Descargar"
+    },
+    "new_tab_convert_login": {
+        "message": "Inicie sesión para convertir archivos."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Iniciar sesión"
+    },
+    "new_tab_convert_limit": {
+        "message": "Se alcanzó el límite de conversiones de hoy."
+    },
+    "new_tab_convert_failed": {
+        "message": "Error de conversión"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Cada archivo debe pesar 10 MB o menos."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Puede convertir hasta 50 imágenes a la vez."
+    },
+    "new_tab_convert_empty": {
+        "message": "Elija primero un archivo."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Este archivo no coincide con la conversión."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Imágenes"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Datos"
+    },
+    "new_tab_convert_quota": {
+        "message": "Gratis: {1} archivo al día."
+    },
+    "new_tab_convert_pick": {
+        "message": "Elija una conversión"
     },
     "new_tab_tools_title": {
         "message": "Herramientas"

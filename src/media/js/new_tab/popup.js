@@ -33,6 +33,11 @@
                     handleWallpaperHtml();
                     break;
                 }
+
+                case "convert": {
+                    handleConvertHtml();
+                    break;
+                }
                 
                 case "link": {
                     handleGridHtml();
@@ -217,6 +222,10 @@
          * Closes the overlay
          */
         const closeOverlay = () => {
+            if (typeof elements.onCleanup === "function") {
+                elements.onCleanup();
+                elements.onCleanup = null;
+            }
             n.helper.util.triggerEvent("overlayClosed");
             elements.overlay.removeClass($.cl.page.visible);
 
@@ -382,6 +391,363 @@
                 doc.addEventListener("mousemove", onMove);
                 doc.addEventListener("mouseup", onUp);
             });
+        };
+
+        /**
+         * File conversion. Categories follow the server relation table.
+         * Every tool takes one file, except images merged into one PDF.
+         */
+        const handleConvertHtml = () => {
+            const MAX_BYTES = 10 * 1024 * 1024;
+            const MAX_IMAGES = 50;
+            const FREE_PER_DAY = 1;
+            const apiBase = $.opts.website.main.official + $.opts.website.scope + "api/convert";
+            const tool = (sources, target, label, multiple) => {
+                return {sources: sources, target: target, label: label, multiple: !!multiple};
+            };
+            const catalog = [
+                {title: "PDF", tools: [
+                    tool(["pdf"], "docx", "Word"),
+                    tool(["pdf"], "html", "HTML"),
+                    tool(["pdf"], "jpg", "JPG"),
+                    tool(["pdf"], "png", "PNG"),
+                    tool(["pdf"], "txt", "TXT"),
+                    tool(["pdf"], "md", "Markdown"),
+                    tool(["pdf"], "xlsx", "Excel"),
+                    tool(["pdf"], "pptx", "PowerPoint")
+                ]},
+                {title: "Word", tools: [
+                    tool(["doc", "docx"], "pdf", "PDF"),
+                    tool(["doc", "docx"], "html", "HTML"),
+                    tool(["doc", "docx"], "txt", "TXT"),
+                    tool(["doc", "docx"], "jpg", "JPG"),
+                    tool(["doc", "docx"], "png", "PNG"),
+                    tool(["doc", "docx"], "md", "Markdown"),
+                    tool(["doc", "docx"], "rtf", "RTF")
+                ]},
+                {title: "Excel", tools: [
+                    tool(["xls", "xlsx"], "pdf", "PDF"),
+                    tool(["xls", "xlsx"], "csv", "CSV"),
+                    tool(["xls", "xlsx"], "jpg", "JPG"),
+                    tool(["xls", "xlsx"], "png", "PNG"),
+                    tool(["xls", "xlsx"], "html", "HTML")
+                ]},
+                {title: "PowerPoint", tools: [
+                    tool(["ppt", "pptx"], "pdf", "PDF"),
+                    tool(["ppt", "pptx"], "jpg", "JPG"),
+                    tool(["ppt", "pptx"], "png", "PNG"),
+                    tool(["ppt", "pptx"], "html", "HTML")
+                ]},
+                {titleKey: "new_tab_convert_cat_image", title: "Images", tools: [
+                    tool(["jpg", "jpeg", "png"], "pdf", "PDF", true)
+                ]},
+                {title: "Markdown", tools: [
+                    tool(["md", "markdown"], "pdf", "PDF"),
+                    tool(["md", "markdown"], "docx", "Word")
+                ]},
+                {title: "HTML", tools: [
+                    tool(["html"], "pdf", "PDF"),
+                    tool(["html"], "docx", "Word")
+                ]},
+                {title: "CSV", tools: [
+                    tool(["csv"], "xlsx", "Excel"),
+                    tool(["csv"], "html", "HTML"),
+                    tool(["csv"], "pdf", "PDF")
+                ]},
+                {title: "RTF", tools: [
+                    tool(["rtf"], "docx", "Word"),
+                    tool(["rtf"], "pdf", "PDF"),
+                    tool(["rtf"], "html", "HTML"),
+                    tool(["rtf"], "txt", "TXT")
+                ]},
+                {title: "OFD", tools: [
+                    tool(["ofd"], "pdf", "PDF")
+                ]},
+                {titleKey: "new_tab_convert_cat_data", title: "Data", tools: [
+                    tool(["xml"], "json", "XML → JSON"),
+                    tool(["json"], "xml", "JSON → XML")
+                ]}
+            ];
+
+            const text = (key, fallback, replaces) => {
+                const value = n.helper.i18n.get(key, replaces || []);
+                return value || fallback;
+            };
+            const extOf = (name) => {
+                const dot = String(name || "").lastIndexOf(".");
+                return dot < 0 ? "" : name.slice(dot + 1).toLowerCase();
+            };
+            const plansUrl = () => {
+                const href = n.helper.user.getExtensionReturnUrl("#ucenter_basic");
+                return $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.vip
+                    + "?callback=" + encodeURIComponent(href);
+            };
+            const signedOut = () => n.helper.user && n.helper.user.isLogin() === false;
+
+            const scrollBox = $("<div></div>").addClass($.cl.scrollBox.wrapper).appendTo(elements.modal);
+            $("<p></p>")
+                .addClass("nt-convert-quota")
+                .text(text("new_tab_convert_quota", "Free accounts: 1 conversion per day.", [String(FREE_PER_DAY)]))
+                .appendTo(scrollBox);
+            const tabs = $("<div></div>").addClass("nt-convert-tabs").appendTo(scrollBox);
+            const grid = $("<div></div>").addClass("nt-convert-grid").appendTo(scrollBox);
+
+            const dock = $("<div></div>").addClass("nt-convert-dock").appendTo(elements.modal);
+            const picked = $("<div></div>").addClass("nt-convert-picked").appendTo(dock);
+            const pickedTitle = $("<strong></strong>").appendTo(picked);
+            const pickedFile = $("<span></span>").appendTo(picked);
+            const chooseLabel = $("<label></label>").addClass("nt-convert-choose").appendTo(dock);
+            const input = $("<input />").attr({type: "file"}).addClass("nt-convert-input").appendTo(chooseLabel);
+            const chooseText = $("<span></span>").appendTo(chooseLabel);
+            const startBtn = $("<button></button>").attr({type: "button"}).addClass("nt-convert-start").appendTo(dock);
+            const downloadBtn = $("<button></button>").attr({type: "button"}).addClass("nt-convert-download").addClass($.cl.hidden).appendTo(dock);
+            const status = $("<p></p>").addClass("nt-convert-status").appendTo(dock);
+
+            let selected = null;
+            let activeGroup = 0;
+            let files = [];
+            let pollTimer = null;
+            let busy = false;
+            let readyUrl = "";
+
+            const setBusy = (on) => {
+                busy = on;
+                if (input[0]) {
+                    input[0].disabled = on || !selected;
+                }
+                if (startBtn[0]) {
+                    startBtn[0].disabled = on || !selected || !files.length;
+                }
+            };
+            const stopPoll = () => {
+                if (pollTimer) {
+                    clearTimeout(pollTimer);
+                    pollTimer = null;
+                }
+            };
+            elements.onCleanup = stopPoll;
+
+            const groupTitle = (group) => group.titleKey ? text(group.titleKey, group.title) : group.title;
+            const paintActions = () => {
+                const multi = selected && selected.multiple;
+                pickedTitle.text(selected
+                    ? (selected.groupTitle + " → " + selected.label)
+                    : text("new_tab_convert_pick", "Choose a conversion"));
+                pickedFile.text(files.length
+                    ? files.map((file) => file.name).join(", ")
+                    : text(multi ? "new_tab_convert_images" : "new_tab_convert_one", multi
+                        ? "You can pick several images. The order is the PDF page order."
+                        : "One file, up to 10 MB."));
+                chooseText.text(text(multi ? "new_tab_convert_choose_images" : "new_tab_convert_choose", multi ? "Choose images" : "Choose file"));
+                startBtn.text(signedOut()
+                    ? text("new_tab_convert_sign_in", "Sign in")
+                    : text("new_tab_convert_start", "Convert"));
+                if (input[0]) {
+                    input[0].disabled = busy || !selected;
+                }
+                if (busy || !selected) {
+                    chooseLabel.addClass("is-off");
+                } else {
+                    chooseLabel.removeClass("is-off");
+                }
+                if (startBtn[0]) {
+                    startBtn[0].disabled = busy || !selected || (!signedOut() && !files.length);
+                }
+            };
+            const renderFiles = () => {
+                readyUrl = "";
+                downloadBtn.addClass($.cl.hidden);
+                paintActions();
+            };
+            const renderGrid = () => {
+                const group = catalog[activeGroup];
+                const title = groupTitle(group);
+                grid.html("");
+                tabs.find("button.nt-convert-tab").forEach((node, index) => {
+                    if (index === activeGroup) {
+                        $(node).addClass("is-active");
+                    } else {
+                        $(node).removeClass("is-active");
+                    }
+                });
+                group.tools.forEach((item) => {
+                    item.groupTitle = title;
+                    const card = $("<button></button>").attr({type: "button"}).addClass("nt-convert-card").appendTo(grid);
+                    if (selected === item) {
+                        card.addClass("is-active");
+                    }
+                    $("<strong></strong>").text(item.label).appendTo(card);
+                    $("<span></span>").text(item.sources.map((ext) => ext.toUpperCase()).join(" · ")).appendTo(card);
+                    card.on("click", () => {
+                        selected = item;
+                        files = [];
+                        stopPoll();
+                        setBusy(false);
+                        status.text("");
+                        input.attr("accept", item.sources.map((ext) => "." + ext).join(","));
+                        if (input[0]) {
+                            input[0].multiple = !!item.multiple;
+                            input[0].value = "";
+                        }
+                        renderGrid();
+                        renderFiles();
+                    });
+                });
+            };
+            const showDownload = (task) => {
+                readyUrl = $.opts.website.main.official.replace(/\/$/, "") + task.downloadUrl;
+                status.text(task.resultName || text("new_tab_convert_download", "Download"));
+                downloadBtn.text(text("new_tab_convert_download", "Download")).removeClass($.cl.hidden);
+            };
+            const explain = (body) => {
+                const code = body && body.code;
+                if (code === 40100) {
+                    status.text(text("new_tab_convert_login", "Sign in to convert files."));
+                    startBtn.text(text("new_tab_convert_sign_in", "Sign in"));
+                    if (startBtn[0]) {
+                        startBtn[0].disabled = false;
+                    }
+                    return;
+                }
+                if (code === 40201) {
+                    n.helper.subscribe.show("convert", plansUrl());
+                }
+                if (code === 40201 || code === 40202) {
+                    status.text(text("new_tab_convert_limit", "Today's conversion limit is reached."));
+                    return;
+                }
+                if (code === 41001) {
+                    status.text(text("new_tab_convert_too_big", "Each file must be 10 MB or smaller."));
+                    return;
+                }
+                if (code === 41007) {
+                    status.text(text("new_tab_convert_too_many", "You can convert at most 50 images at once."));
+                    return;
+                }
+                status.text((body && body.message) || text("new_tab_convert_failed", "Conversion failed"));
+            };
+            const readJson = (res) => {
+                if (!res || typeof res.json !== "function") {
+                    return Promise.resolve(null);
+                }
+                return res.json().catch(() => null);
+            };
+            const callApi = (url, opts, timeout) => {
+                return $.fetch(url, Object.assign({credentials: "include"}, opts), timeout).then(readJson, readJson);
+            };
+            const watch = (taskId) => {
+                const tick = () => {
+                    callApi(apiBase + "/task/" + encodeURIComponent(taskId), {method: "GET"}, 10000).then((body) => {
+                        if (!body || body.code !== 0) {
+                            setBusy(false);
+                            explain(body);
+                            return;
+                        }
+                        const task = body.data || {};
+                        if (task.status === "QUEUED" || task.status === "PROCESSING") {
+                            status.text(text("new_tab_convert_working", "Converting…"));
+                            pollTimer = setTimeout(tick, 1000);
+                            return;
+                        }
+                        setBusy(false);
+                        if (task.status === "SUCCESS" && task.downloadUrl) {
+                            showDownload(task);
+                            return;
+                        }
+                        status.text(task.errorMsg || text("new_tab_convert_failed", "Conversion failed"));
+                    });
+                };
+                tick();
+            };
+
+            catalog.forEach((group, index) => {
+                const tab = $("<button></button>")
+                    .attr({type: "button"})
+                    .addClass("nt-convert-tab")
+                    .text(groupTitle(group))
+                    .appendTo(tabs);
+                tab.on("click", () => {
+                    activeGroup = index;
+                    renderGrid();
+                });
+            });
+            renderGrid();
+            input.on("change", (e) => {
+                const picked = (e.currentTarget || e.target).files;
+                files = Array.prototype.slice.call(picked || []);
+                if (!selected || !selected.multiple) {
+                    files = files.slice(0, 1);
+                }
+                status.text("");
+                renderFiles();
+            });
+            startBtn.on("click", () => {
+                if (busy) {
+                    return;
+                }
+                if (signedOut()) {
+                    n.helper.user.login();
+                    return;
+                }
+                if (!selected || !files.length) {
+                    status.text(text("new_tab_convert_empty", "Choose a file first."));
+                    return;
+                }
+                if (files.some((file) => file.size > MAX_BYTES)) {
+                    status.text(text("new_tab_convert_too_big", "Each file must be 10 MB or smaller."));
+                    return;
+                }
+                if (selected.multiple && files.length > MAX_IMAGES) {
+                    status.text(text("new_tab_convert_too_many", "You can convert at most 50 images at once."));
+                    return;
+                }
+                const sourceExt = extOf(files[0].name);
+                const mismatch = files.some((file) => selected.sources.indexOf(extOf(file.name)) < 0);
+                if (!sourceExt || mismatch) {
+                    status.text(text("new_tab_convert_mismatch", "This file does not match the conversion."));
+                    return;
+                }
+                const convertType = sourceExt + "_to_" + selected.target;
+                stopPoll();
+                readyUrl = "";
+                downloadBtn.addClass($.cl.hidden);
+                setBusy(true);
+                status.text(text("new_tab_convert_working", "Converting…"));
+                const form = new FormData();
+                files.forEach((file) => form.append("files[]", file));
+                callApi(apiBase + "/upload", {method: "POST", body: form}, 60000).then((uploaded) => {
+                    if (!uploaded || uploaded.code !== 0 || !uploaded.data) {
+                        setBusy(false);
+                        explain(uploaded);
+                        return;
+                    }
+                    const ids = uploaded.data.map((item) => item.identification);
+                    return callApi(apiBase, {
+                        method: "POST",
+                        headers: {"Content-Type": "application/json;charset=UTF-8", "Accept": "application/json"},
+                        body: JSON.stringify({identifications: ids, convertType: convertType})
+                    }, 20000).then((created) => {
+                        if (!created || created.code !== 0 || !created.data) {
+                            setBusy(false);
+                            explain(created);
+                            return;
+                        }
+                        const task = created.data;
+                        if (task.status === "SUCCESS" && task.downloadUrl) {
+                            setBusy(false);
+                            showDownload(task);
+                            return;
+                        }
+                        watch(task.taskId);
+                    });
+                });
+            });
+            downloadBtn.on("click", () => {
+                if (readyUrl) {
+                    window.open(readyUrl, "_blank");
+                }
+            });
+            paintActions();
         };
 
         /**

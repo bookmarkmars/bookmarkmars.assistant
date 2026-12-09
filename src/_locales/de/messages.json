@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Eigenes Hintergrundbild"
     },
+    "subscribe_f_convert": {
+        "message": "Dateiumwandlung"
+    },
     "subscribe_f_linkCheck": {
         "message": "Linkprüfung"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Dateien wandeln"
+    },
+    "new_tab_convert_one": {
+        "message": "Eine Datei, höchstens 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Mehrere Bilder sind möglich. Die Reihenfolge ist die Seitenfolge der PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Datei wählen"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Bilder wählen"
+    },
+    "new_tab_convert_start": {
+        "message": "Umwandeln"
+    },
+    "new_tab_convert_working": {
+        "message": "Umwandlung läuft…"
+    },
+    "new_tab_convert_download": {
+        "message": "Herunterladen"
+    },
+    "new_tab_convert_login": {
+        "message": "Melden Sie sich an, um Dateien umzuwandeln."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Anmelden"
+    },
+    "new_tab_convert_limit": {
+        "message": "Das heutige Umwandlungslimit ist erreicht."
+    },
+    "new_tab_convert_failed": {
+        "message": "Umwandlung fehlgeschlagen"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Jede Datei darf höchstens 10 MB groß sein."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Höchstens 50 Bilder auf einmal."
+    },
+    "new_tab_convert_empty": {
+        "message": "Wählen Sie zuerst eine Datei."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Diese Datei passt nicht zur gewählten Umwandlung."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Bilder"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Daten"
+    },
+    "new_tab_convert_quota": {
+        "message": "Kostenlos {1} Datei am Tag."
+    },
+    "new_tab_convert_pick": {
+        "message": "Umwandlung wählen"
     },
     "new_tab_tools_title": {
         "message": "Werkzeuge"

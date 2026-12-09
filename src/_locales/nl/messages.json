@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Eigen achtergrond"
     },
+    "subscribe_f_convert": {
+        "message": "Bestanden omzetten"
+    },
     "subscribe_f_linkCheck": {
         "message": "Linkcontrole"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Converteren"
+    },
+    "new_tab_convert_one": {
+        "message": "Eén bestand, maximaal 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Je kunt meerdere afbeeldingen kiezen. De volgorde is de paginavolgorde van de PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Bestand kiezen"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Afbeeldingen kiezen"
+    },
+    "new_tab_convert_start": {
+        "message": "Omzetten"
+    },
+    "new_tab_convert_working": {
+        "message": "Bezig met omzetten…"
+    },
+    "new_tab_convert_download": {
+        "message": "Downloaden"
+    },
+    "new_tab_convert_login": {
+        "message": "Meld je aan om bestanden om te zetten."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Aanmelden"
+    },
+    "new_tab_convert_limit": {
+        "message": "De conversielimiet van vandaag is bereikt."
+    },
+    "new_tab_convert_failed": {
+        "message": "Omzetten mislukt"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Elk bestand moet 10 MB of kleiner zijn."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Hoogstens 50 afbeeldingen tegelijk."
+    },
+    "new_tab_convert_empty": {
+        "message": "Kies eerst een bestand."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Dit bestand past niet bij de gekozen conversie."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Afbeeldingen"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Gegevens"
+    },
+    "new_tab_convert_quota": {
+        "message": "Gratis: {1} bestand per dag."
+    },
+    "new_tab_convert_pick": {
+        "message": "Kies een conversie"
     },
     "new_tab_tools_title": {
         "message": "Hulpmiddelen"

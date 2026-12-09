@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Fond d'écran personnalisé"
     },
+    "subscribe_f_convert": {
+        "message": "Conversion de fichiers"
+    },
     "subscribe_f_linkCheck": {
         "message": "Vérification des liens"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Convertir"
+    },
+    "new_tab_convert_one": {
+        "message": "Un fichier, 10 Mo maximum."
+    },
+    "new_tab_convert_images": {
+        "message": "Vous pouvez choisir plusieurs images. L'ordre choisi est l'ordre des pages PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Choisir un fichier"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Choisir des images"
+    },
+    "new_tab_convert_start": {
+        "message": "Convertir"
+    },
+    "new_tab_convert_working": {
+        "message": "Conversion…"
+    },
+    "new_tab_convert_download": {
+        "message": "Télécharger"
+    },
+    "new_tab_convert_login": {
+        "message": "Connectez-vous pour convertir des fichiers."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Connexion"
+    },
+    "new_tab_convert_limit": {
+        "message": "La limite de conversions du jour est atteinte."
+    },
+    "new_tab_convert_failed": {
+        "message": "Échec de la conversion"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Chaque fichier doit faire 10 Mo ou moins."
+    },
+    "new_tab_convert_too_many": {
+        "message": "50 images au maximum à la fois."
+    },
+    "new_tab_convert_empty": {
+        "message": "Choisissez d'abord un fichier."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Ce fichier ne correspond pas à la conversion."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Images"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Données"
+    },
+    "new_tab_convert_quota": {
+        "message": "Gratuit : {1} fichier par jour."
+    },
+    "new_tab_convert_pick": {
+        "message": "Choisissez une conversion"
     },
     "new_tab_tools_title": {
         "message": "Outils"

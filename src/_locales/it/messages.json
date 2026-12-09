@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Sfondo personalizzato"
     },
+    "subscribe_f_convert": {
+        "message": "Conversione file"
+    },
     "subscribe_f_linkCheck": {
         "message": "Controllo link"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Converti file"
+    },
+    "new_tab_convert_one": {
+        "message": "Un file, fino a 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Puoi scegliere più immagini. L'ordine è quello delle pagine del PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Scegli file"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Scegli immagini"
+    },
+    "new_tab_convert_start": {
+        "message": "Converti"
+    },
+    "new_tab_convert_working": {
+        "message": "Conversione…"
+    },
+    "new_tab_convert_download": {
+        "message": "Scarica"
+    },
+    "new_tab_convert_login": {
+        "message": "Accedi per convertire i file."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Accedi"
+    },
+    "new_tab_convert_limit": {
+        "message": "Hai raggiunto il limite di conversioni di oggi."
+    },
+    "new_tab_convert_failed": {
+        "message": "Conversione non riuscita"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Ogni file deve essere di 10 MB o meno."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Puoi convertire al massimo 50 immagini alla volta."
+    },
+    "new_tab_convert_empty": {
+        "message": "Scegli prima un file."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Questo file non corrisponde alla conversione."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Immagini"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Dati"
+    },
+    "new_tab_convert_quota": {
+        "message": "Gratis: {1} file al giorno."
+    },
+    "new_tab_convert_pick": {
+        "message": "Scegli una conversione"
     },
     "new_tab_tools_title": {
         "message": "Strumenti"

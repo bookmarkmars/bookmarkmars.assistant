@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Wallpaper kustom"
     },
+    "subscribe_f_convert": {
+        "message": "Konversi berkas"
+    },
     "subscribe_f_linkCheck": {
         "message": "Pemeriksaan tautan"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Konversi file"
+    },
+    "new_tab_convert_one": {
+        "message": "Satu berkas, maksimal 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Anda dapat memilih beberapa gambar. Urutannya menjadi urutan halaman PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Pilih berkas"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Pilih gambar"
+    },
+    "new_tab_convert_start": {
+        "message": "Konversi"
+    },
+    "new_tab_convert_working": {
+        "message": "Mengonversi…"
+    },
+    "new_tab_convert_download": {
+        "message": "Unduh"
+    },
+    "new_tab_convert_login": {
+        "message": "Masuk untuk mengonversi berkas."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Masuk"
+    },
+    "new_tab_convert_limit": {
+        "message": "Batas konversi hari ini sudah habis."
+    },
+    "new_tab_convert_failed": {
+        "message": "Konversi gagal"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Setiap berkas harus 10 MB atau lebih kecil."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Paling banyak 50 gambar sekaligus."
+    },
+    "new_tab_convert_empty": {
+        "message": "Pilih berkas terlebih dahulu."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Berkas ini tidak sesuai dengan konversi yang dipilih."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Gambar"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Data"
+    },
+    "new_tab_convert_quota": {
+        "message": "Gratis: {1} berkas sehari."
+    },
+    "new_tab_convert_pick": {
+        "message": "Pilih jenis konversi"
     },
     "new_tab_tools_title": {
         "message": "Alat"

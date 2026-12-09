@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "사용자 배경화면"
     },
+    "subscribe_f_convert": {
+        "message": "파일 변환"
+    },
     "subscribe_f_linkCheck": {
         "message": "링크 검사"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "파일 변환"
+    },
+    "new_tab_convert_one": {
+        "message": "한 번에 파일 1개, 최대 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "이미지는 여러 장 고를 수 있습니다. 고른 순서가 PDF 페이지 순서입니다."
+    },
+    "new_tab_convert_choose": {
+        "message": "파일 선택"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "이미지 선택"
+    },
+    "new_tab_convert_start": {
+        "message": "변환"
+    },
+    "new_tab_convert_working": {
+        "message": "변환하는 중…"
+    },
+    "new_tab_convert_download": {
+        "message": "다운로드"
+    },
+    "new_tab_convert_login": {
+        "message": "파일을 변환하려면 로그인하세요."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "로그인"
+    },
+    "new_tab_convert_limit": {
+        "message": "오늘의 변환 횟수를 모두 사용했습니다."
+    },
+    "new_tab_convert_failed": {
+        "message": "변환 실패"
+    },
+    "new_tab_convert_too_big": {
+        "message": "파일 하나는 10 MB 이하여야 합니다."
+    },
+    "new_tab_convert_too_many": {
+        "message": "한 번에 이미지는 50장까지 변환할 수 있습니다."
+    },
+    "new_tab_convert_empty": {
+        "message": "먼저 파일을 선택하세요."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "이 파일은 선택한 변환과 맞지 않습니다."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "이미지"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "데이터"
+    },
+    "new_tab_convert_quota": {
+        "message": "무료는 하루 {1}회입니다."
+    },
+    "new_tab_convert_pick": {
+        "message": "변환 종류를 선택하세요"
     },
     "new_tab_tools_title": {
         "message": "도구"

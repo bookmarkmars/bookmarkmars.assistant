@@ -166,6 +166,234 @@ div.modal[data-type='wallpaper'] {
   }
 }
 
+div.modal[data-type='convert'] {
+  width: 760px;
+  height: 620px;
+  max-height: 88vh;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f4f1ef;
+
+  > header {
+    padding-left: 18px;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  > div.scroll-box {
+    height: calc(100% - #{$__overlayHeaderHeight} - 158px);
+    padding: 16px 18px 10px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: transparent;
+  }
+
+  p.nt-convert-quota {
+    display: inline-flex;
+    margin: 0 0 14px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(224, 122, 61, 0.14);
+    color: #9a4e24;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  div.nt-convert-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  button.nt-convert-tab {
+    appearance: none;
+    margin: 0;
+    border: 0;
+    border-radius: 999px;
+    padding: 7px 12px;
+    background: #fff;
+    color: #3a3330;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+
+    &.is-active {
+      background: #2a2426;
+      color: #fff;
+    }
+  }
+
+  div.nt-convert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  button.nt-convert-card {
+    appearance: none;
+    margin: 0;
+    padding: 14px 14px 12px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 14px;
+    background: #fff;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+
+    > strong {
+      display: block;
+      color: #2a2426;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    > span {
+      display: block;
+      margin-top: 4px;
+      color: rgba(42, 36, 38, 0.5);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+
+    &:hover {
+      border-color: rgba(224, 122, 61, 0.45);
+    }
+
+    &.is-active {
+      border-color: #e07a3d;
+      box-shadow: 0 0 0 3px rgba(224, 122, 61, 0.18);
+    }
+  }
+
+  > div.nt-convert-dock {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 46px;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    gap: 8px 10px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+  }
+
+  div.nt-convert-picked {
+    min-width: 0;
+
+    > strong {
+      display: block;
+      color: #2a2426;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    > span {
+      display: block;
+      margin-top: 2px;
+      overflow: hidden;
+      color: rgba(42, 36, 38, 0.55);
+      font-size: 12px;
+      line-height: 1.3;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  label.nt-convert-choose {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-width: 108px;
+    height: 36px;
+    margin: 0;
+    padding: 0 14px;
+    border-radius: 10px;
+    background: #2a2426;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    > span {
+      position: relative;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    > input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      opacity: 0;
+      font-size: 0;
+      cursor: pointer;
+    }
+
+    &.is-off {
+      opacity: 0.4;
+      cursor: default;
+    }
+  }
+
+  button.nt-convert-start,
+  button.nt-convert-download {
+    appearance: none;
+    height: 36px;
+    margin: 0;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 10px;
+    background: #e07a3d;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+  }
+
+  button.nt-convert-download.hidden {
+    display: none;
+  }
+
+  p.nt-convert-status {
+    grid-column: 1 / -1;
+    margin: 0;
+    min-height: 0;
+    color: #9a4e24;
+    font-size: 12px;
+    line-height: 1.35;
+
+    &:empty {
+      display: none;
+    }
+  }
+}
+
 div.modal[data-type='searchEngine'],div.modal[data-type='link']{
   
   width: 500px;

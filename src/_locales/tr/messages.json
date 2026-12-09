@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Özel duvar kağıdı"
     },
+    "subscribe_f_convert": {
+        "message": "Dosya dönüştürme"
+    },
     "subscribe_f_linkCheck": {
         "message": "Bağlantı kontrolü"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Dosya dönüştür"
+    },
+    "new_tab_convert_one": {
+        "message": "Tek dosya, en fazla 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Birden fazla görsel seçebilirsiniz. Seçim sırası PDF sayfa sırasıdır."
+    },
+    "new_tab_convert_choose": {
+        "message": "Dosya seç"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Görsel seç"
+    },
+    "new_tab_convert_start": {
+        "message": "Dönüştür"
+    },
+    "new_tab_convert_working": {
+        "message": "Dönüştürülüyor…"
+    },
+    "new_tab_convert_download": {
+        "message": "İndir"
+    },
+    "new_tab_convert_login": {
+        "message": "Dosya dönüştürmek için giriş yapın."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Giriş yap"
+    },
+    "new_tab_convert_limit": {
+        "message": "Bugünkü dönüştürme sınırına ulaşıldı."
+    },
+    "new_tab_convert_failed": {
+        "message": "Dönüştürme başarısız"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Her dosya 10 MB veya daha küçük olmalıdır."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Bir seferde en fazla 50 görsel."
+    },
+    "new_tab_convert_empty": {
+        "message": "Önce bir dosya seçin."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Bu dosya seçilen dönüştürmeyle eşleşmiyor."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Görseller"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Veri"
+    },
+    "new_tab_convert_quota": {
+        "message": "Ücretsiz: günde {1} dosya."
+    },
+    "new_tab_convert_pick": {
+        "message": "Bir dönüştürme seçin"
     },
     "new_tab_tools_title": {
         "message": "Araçlar"

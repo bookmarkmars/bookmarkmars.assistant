@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Custom wallpaper"
     },
+    "subscribe_f_convert": {
+        "message": "File conversion"
+    },
     "subscribe_f_linkCheck": {
         "message": "Link check"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Convert files"
+    },
+    "new_tab_convert_one": {
+        "message": "One file, up to 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "You can pick several images. The order is the PDF page order."
+    },
+    "new_tab_convert_choose": {
+        "message": "Choose file"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Choose images"
+    },
+    "new_tab_convert_start": {
+        "message": "Convert"
+    },
+    "new_tab_convert_working": {
+        "message": "Converting…"
+    },
+    "new_tab_convert_download": {
+        "message": "Download"
+    },
+    "new_tab_convert_login": {
+        "message": "Sign in to convert files."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Sign in"
+    },
+    "new_tab_convert_limit": {
+        "message": "Today's conversion limit is reached."
+    },
+    "new_tab_convert_failed": {
+        "message": "Conversion failed"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Each file must be 10 MB or smaller."
+    },
+    "new_tab_convert_too_many": {
+        "message": "You can convert at most 50 images at once."
+    },
+    "new_tab_convert_empty": {
+        "message": "Choose a file first."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "This file does not match the conversion."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Images"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Data"
+    },
+    "new_tab_convert_quota": {
+        "message": "Free accounts: {1} conversion per day."
+    },
+    "new_tab_convert_pick": {
+        "message": "Choose a conversion"
     },
     "new_tab_tools_title": {
         "message": "Tools"

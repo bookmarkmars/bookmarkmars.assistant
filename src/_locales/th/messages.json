@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "วอลเปเปอร์ที่กำหนดเอง"
     },
+    "subscribe_f_convert": {
+        "message": "แปลงไฟล์"
+    },
     "subscribe_f_linkCheck": {
         "message": "ตรวจสอบลิงก์"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "แปลงไฟล์"
+    },
+    "new_tab_convert_one": {
+        "message": "ครั้งละหนึ่งไฟล์ ไม่เกิน 10 MB"
+    },
+    "new_tab_convert_images": {
+        "message": "เลือกได้หลายรูป ลำดับที่เลือกคือลำดับหน้าของ PDF"
+    },
+    "new_tab_convert_choose": {
+        "message": "เลือกไฟล์"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "เลือกรูป"
+    },
+    "new_tab_convert_start": {
+        "message": "แปลงไฟล์"
+    },
+    "new_tab_convert_working": {
+        "message": "กำลังแปลง…"
+    },
+    "new_tab_convert_download": {
+        "message": "ดาวน์โหลด"
+    },
+    "new_tab_convert_login": {
+        "message": "เข้าสู่ระบบก่อนแปลงไฟล์"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "เข้าสู่ระบบ"
+    },
+    "new_tab_convert_limit": {
+        "message": "ใช้โควตาแปลงไฟล์ของวันนี้ครบแล้ว"
+    },
+    "new_tab_convert_failed": {
+        "message": "แปลงไฟล์ไม่สำเร็จ"
+    },
+    "new_tab_convert_too_big": {
+        "message": "แต่ละไฟล์ต้องไม่เกิน 10 MB"
+    },
+    "new_tab_convert_too_many": {
+        "message": "แปลงได้ครั้งละไม่เกิน 50 รูป"
+    },
+    "new_tab_convert_empty": {
+        "message": "เลือกไฟล์ก่อน"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "ไฟล์นี้ไม่ตรงกับรูปแบบที่เลือก"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "รูปภาพ"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "ข้อมูล"
+    },
+    "new_tab_convert_quota": {
+        "message": "ฟรี {1} ไฟล์ต่อวัน"
+    },
+    "new_tab_convert_pick": {
+        "message": "เลือกรูปแบบการแปลง"
     },
     "new_tab_tools_title": {
         "message": "เครื่องมือ"

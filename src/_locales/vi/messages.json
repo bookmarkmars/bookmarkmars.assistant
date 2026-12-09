@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Hình nền tùy chỉnh"
     },
+    "subscribe_f_convert": {
+        "message": "Chuyển đổi tệp"
+    },
     "subscribe_f_linkCheck": {
         "message": "Kiểm tra liên kết"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Chuyển đổi"
+    },
+    "new_tab_convert_one": {
+        "message": "Một tệp, tối đa 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Bạn có thể chọn nhiều ảnh. Thứ tự chọn là thứ tự trang PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Chọn tệp"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Chọn ảnh"
+    },
+    "new_tab_convert_start": {
+        "message": "Chuyển đổi"
+    },
+    "new_tab_convert_working": {
+        "message": "Đang chuyển đổi…"
+    },
+    "new_tab_convert_download": {
+        "message": "Tải xuống"
+    },
+    "new_tab_convert_login": {
+        "message": "Đăng nhập để chuyển đổi tệp."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Đăng nhập"
+    },
+    "new_tab_convert_limit": {
+        "message": "Đã hết lượt chuyển đổi hôm nay."
+    },
+    "new_tab_convert_failed": {
+        "message": "Chuyển đổi thất bại"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Mỗi tệp phải từ 10 MB trở xuống."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Mỗi lần tối đa 50 ảnh."
+    },
+    "new_tab_convert_empty": {
+        "message": "Hãy chọn tệp trước."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Tệp này không khớp với phép chuyển đã chọn."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Ảnh"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Dữ liệu"
+    },
+    "new_tab_convert_quota": {
+        "message": "Miễn phí: {1} tệp mỗi ngày."
+    },
+    "new_tab_convert_pick": {
+        "message": "Chọn kiểu chuyển đổi"
     },
     "new_tab_tools_title": {
         "message": "Công cụ"

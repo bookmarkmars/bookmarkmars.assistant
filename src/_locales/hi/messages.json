@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "कस्टम वॉलपेपर"
     },
+    "subscribe_f_convert": {
+        "message": "फ़ाइल रूपांतरण"
+    },
     "subscribe_f_linkCheck": {
         "message": "लिंक जाँच"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "फ़ाइल बदलें"
+    },
+    "new_tab_convert_one": {
+        "message": "एक फ़ाइल, अधिकतम 10 MB।"
+    },
+    "new_tab_convert_images": {
+        "message": "कई चित्र चुन सकते हैं। चुनने का क्रम PDF के पृष्ठों का क्रम है।"
+    },
+    "new_tab_convert_choose": {
+        "message": "फ़ाइल चुनें"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "चित्र चुनें"
+    },
+    "new_tab_convert_start": {
+        "message": "बदलें"
+    },
+    "new_tab_convert_working": {
+        "message": "बदला जा रहा है…"
+    },
+    "new_tab_convert_download": {
+        "message": "डाउनलोड"
+    },
+    "new_tab_convert_login": {
+        "message": "फ़ाइल बदलने के लिए साइन इन करें।"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "साइन इन"
+    },
+    "new_tab_convert_limit": {
+        "message": "आज की रूपांतरण सीमा पूरी हो गई है।"
+    },
+    "new_tab_convert_failed": {
+        "message": "रूपांतरण विफल"
+    },
+    "new_tab_convert_too_big": {
+        "message": "हर फ़ाइल 10 MB या उससे छोटी होनी चाहिए।"
+    },
+    "new_tab_convert_too_many": {
+        "message": "एक बार में अधिकतम 50 चित्र।"
+    },
+    "new_tab_convert_empty": {
+        "message": "पहले एक फ़ाइल चुनें।"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "यह फ़ाइल चुने गए रूपांतरण से मेल नहीं खाती।"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "चित्र"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "डेटा"
+    },
+    "new_tab_convert_quota": {
+        "message": "मुफ़्त: दिन में {1} फ़ाइल।"
+    },
+    "new_tab_convert_pick": {
+        "message": "एक रूपांतरण चुनें"
     },
     "new_tab_tools_title": {
         "message": "उपकरण"

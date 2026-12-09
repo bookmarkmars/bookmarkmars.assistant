@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "טפט מותאם אישית"
     },
+    "subscribe_f_convert": {
+        "message": "המרת קבצים"
+    },
     "subscribe_f_linkCheck": {
         "message": "בדיקת קישורים"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "המרת קבצים"
+    },
+    "new_tab_convert_one": {
+        "message": "קובץ אחד, עד 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "אפשר לבחור כמה תמונות. הסדר הוא סדר העמודים ב-PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "בחירת קובץ"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "בחירת תמונות"
+    },
+    "new_tab_convert_start": {
+        "message": "המרה"
+    },
+    "new_tab_convert_working": {
+        "message": "ממיר…"
+    },
+    "new_tab_convert_download": {
+        "message": "הורדה"
+    },
+    "new_tab_convert_login": {
+        "message": "יש להתחבר כדי להמיר קבצים."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "התחברות"
+    },
+    "new_tab_convert_limit": {
+        "message": "מכסת ההמרות להיום נוצלה."
+    },
+    "new_tab_convert_failed": {
+        "message": "ההמרה נכשלה"
+    },
+    "new_tab_convert_too_big": {
+        "message": "כל קובץ חייב להיות עד 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "אפשר להמיר עד 50 תמונות בבת אחת."
+    },
+    "new_tab_convert_empty": {
+        "message": "יש לבחור קובץ תחילה."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "הקובץ הזה לא מתאים להמרה שנבחרה."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "תמונות"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "נתונים"
+    },
+    "new_tab_convert_quota": {
+        "message": "חינם: {1} קובץ ביום."
+    },
+    "new_tab_convert_pick": {
+        "message": "בחרו המרה"
     },
     "new_tab_tools_title": {
         "message": "כלים"

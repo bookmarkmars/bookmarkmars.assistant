@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "カスタム壁紙"
     },
+    "subscribe_f_convert": {
+        "message": "ファイル変換"
+    },
     "subscribe_f_linkCheck": {
         "message": "リンクチェック"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "ファイル変換"
+    },
+    "new_tab_convert_one": {
+        "message": "1 回につき 1 ファイル、10 MB まで。"
+    },
+    "new_tab_convert_images": {
+        "message": "画像は複数選べます。選んだ順が PDF のページ順になります。"
+    },
+    "new_tab_convert_choose": {
+        "message": "ファイルを選択"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "画像を選択"
+    },
+    "new_tab_convert_start": {
+        "message": "変換"
+    },
+    "new_tab_convert_working": {
+        "message": "変換しています…"
+    },
+    "new_tab_convert_download": {
+        "message": "ダウンロード"
+    },
+    "new_tab_convert_login": {
+        "message": "ファイルを変換するにはログインしてください。"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "ログイン"
+    },
+    "new_tab_convert_limit": {
+        "message": "本日の変換回数を使い切りました。"
+    },
+    "new_tab_convert_failed": {
+        "message": "変換に失敗しました"
+    },
+    "new_tab_convert_too_big": {
+        "message": "1 ファイルは 10 MB 以下にしてください。"
+    },
+    "new_tab_convert_too_many": {
+        "message": "一度に変換できる画像は 50 枚までです。"
+    },
+    "new_tab_convert_empty": {
+        "message": "先にファイルを選択してください。"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "このファイルは選んだ変換に合いません。"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "画像"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "データ"
+    },
+    "new_tab_convert_quota": {
+        "message": "無料は 1 日 {1} 回です。"
+    },
+    "new_tab_convert_pick": {
+        "message": "変換の種類を選んでください"
     },
     "new_tab_tools_title": {
         "message": "ツール"

@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "自訂桌布"
     },
+    "subscribe_f_convert": {
+        "message": "檔案轉換"
+    },
     "subscribe_f_linkCheck": {
         "message": "連結檢測"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "檔案轉換"
+    },
+    "new_tab_convert_one": {
+        "message": "每次一個檔案，不超過 10 MB。"
+    },
+    "new_tab_convert_images": {
+        "message": "可以一次選多張圖片，選擇順序就是 PDF 的頁序。"
+    },
+    "new_tab_convert_choose": {
+        "message": "選擇檔案"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "選擇圖片"
+    },
+    "new_tab_convert_start": {
+        "message": "開始轉換"
+    },
+    "new_tab_convert_working": {
+        "message": "正在轉換…"
+    },
+    "new_tab_convert_download": {
+        "message": "下載"
+    },
+    "new_tab_convert_login": {
+        "message": "請先登入，再轉換檔案。"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "登入"
+    },
+    "new_tab_convert_limit": {
+        "message": "今天的轉換次數已經用完。"
+    },
+    "new_tab_convert_failed": {
+        "message": "轉換失敗"
+    },
+    "new_tab_convert_too_big": {
+        "message": "單個檔案不能超過 10 MB。"
+    },
+    "new_tab_convert_too_many": {
+        "message": "一次最多轉換 50 張圖片。"
+    },
+    "new_tab_convert_empty": {
+        "message": "請先選擇檔案。"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "這個檔案和所選轉換不匹配。"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "圖片"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "資料"
+    },
+    "new_tab_convert_quota": {
+        "message": "免費每天 {1} 次。"
+    },
+    "new_tab_convert_pick": {
+        "message": "選擇一種轉換"
     },
     "new_tab_tools_title": {
         "message": "工具"

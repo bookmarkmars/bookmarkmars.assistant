@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "خلفية مخصصة"
     },
+    "subscribe_f_convert": {
+        "message": "تحويل الملفات"
+    },
     "subscribe_f_linkCheck": {
         "message": "فحص الروابط"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "تحويل الملفات"
+    },
+    "new_tab_convert_one": {
+        "message": "ملف واحد، بحد أقصى 10 ميغابايت."
+    },
+    "new_tab_convert_images": {
+        "message": "يمكنك اختيار عدة صور. الترتيب هو ترتيب صفحات PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "اختر ملفًا"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "اختر صورًا"
+    },
+    "new_tab_convert_start": {
+        "message": "تحويل"
+    },
+    "new_tab_convert_working": {
+        "message": "جارٍ التحويل…"
+    },
+    "new_tab_convert_download": {
+        "message": "تنزيل"
+    },
+    "new_tab_convert_login": {
+        "message": "سجّل الدخول لتحويل الملفات."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "تسجيل الدخول"
+    },
+    "new_tab_convert_limit": {
+        "message": "تم بلوغ حد التحويل لهذا اليوم."
+    },
+    "new_tab_convert_failed": {
+        "message": "فشل التحويل"
+    },
+    "new_tab_convert_too_big": {
+        "message": "يجب ألا يتجاوز كل ملف 10 ميغابايت."
+    },
+    "new_tab_convert_too_many": {
+        "message": "يمكن تحويل 50 صورة كحد أقصى في المرة الواحدة."
+    },
+    "new_tab_convert_empty": {
+        "message": "اختر ملفًا أولًا."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "هذا الملف لا يطابق التحويل المحدد."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "صور"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "بيانات"
+    },
+    "new_tab_convert_quota": {
+        "message": "المجاني: {1} ملف يوميًا."
+    },
+    "new_tab_convert_pick": {
+        "message": "اختر نوع التحويل"
     },
     "new_tab_tools_title": {
         "message": "أدوات"

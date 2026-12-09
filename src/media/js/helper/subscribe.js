@@ -9,7 +9,7 @@
      */
     $.SubscribeHelper = function (ext) {
 
-        const PRO_FEATURES = ["sync", "backupExtra", "autoSync", "wallpaper", "linkCheck", "exportHtml"];
+        const PRO_FEATURES = ["sync", "backupExtra", "autoSync", "wallpaper", "convert", "linkCheck", "exportHtml"];
         const ICON_CROWN = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5L3 7z\" fill=\"currentColor\"/><rect x=\"5\" y=\"19.5\" width=\"14\" height=\"2\" rx=\"1\" fill=\"currentColor\"/></svg>";
         const ICON_CHECK = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9.5 16.2L5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z\" fill=\"currentColor\"/></svg>";
 

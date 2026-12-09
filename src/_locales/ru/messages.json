@@ -728,6 +728,9 @@
     "subscribe_f_wallpaper": {
         "message": "Свои обои"
     },
+    "subscribe_f_convert": {
+        "message": "Конвертация файлов"
+    },
     "subscribe_f_linkCheck": {
         "message": "Проверка ссылок"
     },
@@ -811,6 +814,63 @@
     },
     "new_tab_convert_title": {
         "message": "Конвертация"
+    },
+    "new_tab_convert_one": {
+        "message": "Один файл, не больше 10 МБ."
+    },
+    "new_tab_convert_images": {
+        "message": "Можно выбрать несколько изображений. Порядок выбора — это порядок страниц PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Выбрать файл"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Выбрать изображения"
+    },
+    "new_tab_convert_start": {
+        "message": "Конвертировать"
+    },
+    "new_tab_convert_working": {
+        "message": "Конвертация…"
+    },
+    "new_tab_convert_download": {
+        "message": "Скачать"
+    },
+    "new_tab_convert_login": {
+        "message": "Войдите, чтобы конвертировать файлы."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Войти"
+    },
+    "new_tab_convert_limit": {
+        "message": "Дневной лимит конвертаций исчерпан."
+    },
+    "new_tab_convert_failed": {
+        "message": "Не удалось конвертировать"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Каждый файл должен быть не больше 10 МБ."
+    },
+    "new_tab_convert_too_many": {
+        "message": "За раз можно конвертировать не больше 50 изображений."
+    },
+    "new_tab_convert_empty": {
+        "message": "Сначала выберите файл."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Этот файл не подходит для выбранного преобразования."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Изображения"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Данные"
+    },
+    "new_tab_convert_quota": {
+        "message": "Бесплатно: {1} файл в день."
+    },
+    "new_tab_convert_pick": {
+        "message": "Выберите преобразование"
     },
     "new_tab_tools_title": {
         "message": "Инструменты"
