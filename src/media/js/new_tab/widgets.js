@@ -433,10 +433,7 @@
             n.elm.widgets.convert.on("click", "button.nt-convert-btn", (e) => {
                 e.preventDefault();
                 e.stopPropagation();
-                n.helper.popup.create(
-                    "convert",
-                    n.helper.i18n.get("new_tab_convert_title") || "Convert files"
-                );
+                n.helper.popup.openConvert();
             });
 
             n.elm.widgets.tools.on("click", "button.nt-tools-edit, button.nt-tools-empty", (e) => {

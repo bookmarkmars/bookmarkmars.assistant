@@ -67,11 +67,13 @@
          * @param {string|null} callback hash, e.g. "#ucenter_basic"
          */
         this.login = (callback=null) =>{
-        	ext.helper.dao.call("openLogin", {
-        		returnUrl: this.getExtensionReturnUrl(
+        	const given = callback != null ? String(callback) : "";
+        	const returnUrl = /^[a-z][a-z0-9+.-]*:/i.test(given)
+        		? given
+        		: this.getExtensionReturnUrl(
         			callback != null ? callback : (typeof location !== "undefined" ? location.hash : null)
-        		)
-        	});
+        		);
+        	ext.helper.dao.call("openLogin", {returnUrl: returnUrl});
         }
         
         this.asyUserInfo = ()=>{
@@ -89,6 +91,7 @@
     				const state = outcome(res);
     				if (state === "ok") {
     					userInfo.user = res.data;
+    					userInfo.isLogin = true;
     					writeCache(res.data);
     					resolve();
     					return;
@@ -101,6 +104,7 @@
     				}
     				if (state === "out") {
     					userInfo.user = null;
+    					userInfo.isLogin = false;
     					writeCache(null);
     				}
     				resolve();

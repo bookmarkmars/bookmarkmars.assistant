@@ -89,6 +89,11 @@
               	if(this.elm.search.wrapper.hasClass($.cl.hidden) === false) {
                   this.helper.search.focusSearch();
               	}
+
+              	if (location.hash === "#convert") {
+              		history.replaceState(null, "", location.pathname + location.search);
+              		this.helper.popup.openConvert();
+              	}
               	
               	//统计
               	this.helper.dao.call("statistics", {

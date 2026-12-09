@@ -58,6 +58,32 @@
             initEvents();
         };
 
+        const convertReturnUrl = () => $.api.runtime.getURL("html/new_tab.html") + "#convert";
+
+        /**
+         * Open the converter. A signed-out user goes to the site login and returns here.
+         */
+        this.openConvert = () => {
+            const show = () => {
+                this.create("convert", n.helper.i18n.get("new_tab_convert_title") || "Convert files");
+            };
+            if (n.helper.user.getUser() || n.helper.user.isLogin() === true) {
+                show();
+                return;
+            }
+            if (n.helper.user.isLogin() === false) {
+                n.helper.user.login(convertReturnUrl());
+                return;
+            }
+            n.helper.user.asyLoginInfo().then(() => {
+                if (n.helper.user.isLogin() === true) {
+                    show();
+                } else {
+                    n.helper.user.login(convertReturnUrl());
+                }
+            });
+        };
+
         /**
          * Performs the action of the current overlay
          */
@@ -400,7 +426,7 @@
         const handleConvertHtml = () => {
             const MAX_BYTES = 10 * 1024 * 1024;
             const MAX_IMAGES = 50;
-            const apiBase = $.opts.website.main.extension + $.opts.website.scope + $.opts.website.servletMain.convert;
+            const apiBase = $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.convert;
             const tool = (sources, target, label, multiple) => {
                 return {sources: sources, target: target, label: label, multiple: !!multiple};
             };
@@ -481,7 +507,8 @@
                 return $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.vip
                     + "?callback=" + encodeURIComponent(href);
             };
-            const signedOut = () => n.helper.user && n.helper.user.isLogin() === false;
+            let mustSignIn = false;
+            const signedOut = () => mustSignIn || (n.helper.user && n.helper.user.isLogin() === false);
 
             const scrollBox = $("<div></div>").addClass($.cl.scrollBox.wrapper).appendTo(elements.modal);
             const tabs = $("<div></div>").addClass("nt-convert-tabs").appendTo(scrollBox);
@@ -592,7 +619,7 @@
                 });
             };
             const showDownload = (task) => {
-                readyUrl = $.opts.website.main.extension.replace(/\/$/, "") + task.downloadUrl;
+                readyUrl = $.opts.website.main.official.replace(/\/$/, "") + task.downloadUrl;
                 readyName = task.resultName || "";
                 status.text(readyName || text("new_tab_convert_download", "Download"));
                 downloadBtn.text(text("new_tab_convert_download", "Download")).removeClass($.cl.hidden);
@@ -630,11 +657,9 @@
             const explain = (body) => {
                 const code = body && body.code;
                 if (code === 40100) {
+                    mustSignIn = true;
                     status.text(text("new_tab_convert_login", "Sign in to convert files."));
-                    startBtn.text(text("new_tab_convert_sign_in", "Sign in"));
-                    if (startBtn[0]) {
-                        startBtn[0].disabled = false;
-                    }
+                    paintActions();
                     return;
                 }
                 if (code === 40201) {
@@ -714,7 +739,7 @@
                     return;
                 }
                 if (signedOut()) {
-                    n.helper.user.login();
+                    n.helper.user.login(convertReturnUrl());
                     return;
                 }
                 if (!selected || !files.length) {
