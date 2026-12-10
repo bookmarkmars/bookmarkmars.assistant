@@ -843,7 +843,7 @@
         "message": "로그인"
     },
     "new_tab_convert_limit": {
-        "message": "오늘의 변환 횟수를 모두 사용했습니다."
+        "message": "오늘의 변환 횟수를 모두 사용했습니다. (하루 {1}회)"
     },
     "new_tab_convert_failed": {
         "message": "변환 실패"

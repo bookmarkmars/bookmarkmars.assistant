@@ -843,7 +843,7 @@
         "message": "साइन इन"
     },
     "new_tab_convert_limit": {
-        "message": "आज की रूपांतरण सीमा पूरी हो गई है।"
+        "message": "आज की रूपांतरण सीमा पूरी हो गई है। ({1} रूपांतरण/दिन)"
     },
     "new_tab_convert_failed": {
         "message": "रूपांतरण विफल"

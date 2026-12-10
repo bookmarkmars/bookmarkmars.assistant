@@ -666,7 +666,16 @@
                     n.helper.subscribe.show("convert", plansUrl());
                 }
                 if (code === 40201 || code === 40202) {
-                    status.text(text("new_tab_convert_limit", "Today's conversion limit is reached."));
+                    const times = body.data && body.data.allowTimes;
+                    let message = text(
+                        "new_tab_convert_limit",
+                        "Today's conversion limit is reached." + (times ? " ({1} conversion/day)" : ""),
+                        times ? [times] : []
+                    );
+                    if (!times) {
+                        message = message.replace(/\s*[（(][^）)]*\{1\}[^）)]*[）)]/, "");
+                    }
+                    status.text(message);
                     return;
                 }
                 if (code === 41001) {
@@ -814,13 +823,19 @@
 			//搜索提示
             const searchSuggestionWrapper = $("<div></div>").attr($.attr.name, "searchSuggest").appendTo(scrollBox);
 
+            const suggestLabels = {
+                queries: ["new_tab_search_suggest_queries", "Search"],
+                bookmarks: ["new_tab_search_suggest_bookmarks", "Bookmark"],
+                history: ["new_tab_search_suggest_history", "History"]
+            };
             ["queries", "bookmarks", "history"].forEach((name) => {
                 const fieldName = "searchSuggest" + n.helper.util.capitalizeFirstLetter(name);
                 const checkbox = n.helper.checkbox.get(elements.overlay.find("body"), {
                     [$.attr.name]: fieldName
                 }, "checkbox").appendTo(searchSuggestionWrapper);
+                const label = suggestLabels[name];
 
-                $("<span></span>").html(n.helper.i18n.get("new_tab_search_suggest_" + name)).insertAfter(checkbox);
+                $("<span></span>").text(n.helper.i18n.get(label[0]) || label[1]).insertAfter(checkbox);
 
                 if (n.helper.dao.getData("n/" + fieldName)) {
                     checkbox.trigger("click");

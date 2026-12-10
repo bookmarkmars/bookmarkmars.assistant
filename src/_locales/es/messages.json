@@ -843,7 +843,7 @@
         "message": "Iniciar sesión"
     },
     "new_tab_convert_limit": {
-        "message": "Se alcanzó el límite de conversiones de hoy."
+        "message": "Se alcanzó el límite de conversiones de hoy. ({1} conversiones/día)"
     },
     "new_tab_convert_failed": {
         "message": "Error de conversión"

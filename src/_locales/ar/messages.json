@@ -843,7 +843,7 @@
         "message": "تسجيل الدخول"
     },
     "new_tab_convert_limit": {
-        "message": "تم بلوغ حد التحويل لهذا اليوم."
+        "message": "تم بلوغ حد التحويل لهذا اليوم. ({1} تحويل/يوم)"
     },
     "new_tab_convert_failed": {
         "message": "فشل التحويل"

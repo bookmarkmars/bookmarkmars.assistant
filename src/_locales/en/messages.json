@@ -843,7 +843,7 @@
         "message": "Sign in"
     },
     "new_tab_convert_limit": {
-        "message": "Today's conversion limit is reached."
+        "message": "Today's conversion limit is reached. ({1} conversion/day)"
     },
     "new_tab_convert_failed": {
         "message": "Conversion failed"

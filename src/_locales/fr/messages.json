@@ -843,7 +843,7 @@
         "message": "Connexion"
     },
     "new_tab_convert_limit": {
-        "message": "La limite de conversions du jour est atteinte."
+        "message": "La limite de conversions du jour est atteinte. ({1} conversions/jour)"
     },
     "new_tab_convert_failed": {
         "message": "Échec de la conversion"

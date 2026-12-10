@@ -843,7 +843,7 @@
         "message": "Anmelden"
     },
     "new_tab_convert_limit": {
-        "message": "Das heutige Umwandlungslimit ist erreicht."
+        "message": "Das heutige Umwandlungslimit ist erreicht. ({1} Umwandlungen/Tag)"
     },
     "new_tab_convert_failed": {
         "message": "Umwandlung fehlgeschlagen"

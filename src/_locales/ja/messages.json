@@ -843,7 +843,7 @@
         "message": "ログイン"
     },
     "new_tab_convert_limit": {
-        "message": "本日の変換回数を使い切りました。"
+        "message": "本日の変換回数を使い切りました。（1日 {1} 回）"
     },
     "new_tab_convert_failed": {
         "message": "変換に失敗しました"

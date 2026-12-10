@@ -622,34 +622,35 @@ div.modal[data-type='searchEngine'] {
   > div.scroll-box {
       
     > div[data-name='searchSuggest'] {
-      
-      position: absolute;
-      top: 15px;
-      width: 100%;
-      text-align: left;
-      margin-left: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 18px;
+      margin: 14px 30px 0;
       padding-bottom: 10px;
       border-bottom: 1px solid #d4cdcd;
+      color: #2a2426;
 
       > div.checkbox {
-        display: inline-block;
+        display: inline-flex;
+        flex: 0 0 auto;
 
         &::before {
           -webkit-mask-size: 18px;
         }
 
         + span {
+          color: #2a2426;
           font-size: 90%;
           font-weight: $__fontWeightMedium;
-          vertical-align: top;
-          display: inline-block;
-          margin: 3px 20px 0 5px;
+          line-height: 20px;
+          margin: 0;
         }
       }
     }
 
     > ul {
-      margin: 50px 30px 0 30px;
+      margin: 12px 30px 0 30px;
 
       > li {
            

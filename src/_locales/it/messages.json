@@ -843,7 +843,7 @@
         "message": "Accedi"
     },
     "new_tab_convert_limit": {
-        "message": "Hai raggiunto il limite di conversioni di oggi."
+        "message": "Hai raggiunto il limite di conversioni di oggi. ({1} conversioni/giorno)"
     },
     "new_tab_convert_failed": {
         "message": "Conversione non riuscita"

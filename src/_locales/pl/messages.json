@@ -843,7 +843,7 @@
         "message": "Zaloguj się"
     },
     "new_tab_convert_limit": {
-        "message": "Dzienny limit konwersji został wyczerpany."
+        "message": "Dzienny limit konwersji został wyczerpany. ({1} konwersji/dzień)"
     },
     "new_tab_convert_failed": {
         "message": "Konwersja nie powiodła się"

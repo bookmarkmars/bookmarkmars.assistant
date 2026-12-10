@@ -843,7 +843,7 @@
         "message": "Đăng nhập"
     },
     "new_tab_convert_limit": {
-        "message": "Đã hết lượt chuyển đổi hôm nay."
+        "message": "Đã hết lượt chuyển đổi hôm nay. ({1} lần/ngày)"
     },
     "new_tab_convert_failed": {
         "message": "Chuyển đổi thất bại"

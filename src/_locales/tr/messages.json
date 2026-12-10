@@ -843,7 +843,7 @@
         "message": "Giriş yap"
     },
     "new_tab_convert_limit": {
-        "message": "Bugünkü dönüştürme sınırına ulaşıldı."
+        "message": "Bugünkü dönüştürme sınırına ulaşıldı. (günde {1} dönüştürme)"
     },
     "new_tab_convert_failed": {
         "message": "Dönüştürme başarısız"

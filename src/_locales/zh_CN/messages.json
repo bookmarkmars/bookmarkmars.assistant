@@ -843,7 +843,7 @@
         "message": "登录"
     },
     "new_tab_convert_limit": {
-        "message": "今天的转换次数已经用完。"
+        "message": "今天的转换次数已经用完。（每天 {1} 次）"
     },
     "new_tab_convert_failed": {
         "message": "转换失败"

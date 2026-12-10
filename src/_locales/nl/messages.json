@@ -843,7 +843,7 @@
         "message": "Aanmelden"
     },
     "new_tab_convert_limit": {
-        "message": "De conversielimiet van vandaag is bereikt."
+        "message": "De conversielimiet van vandaag is bereikt. ({1} conversies/dag)"
     },
     "new_tab_convert_failed": {
         "message": "Omzetten mislukt"

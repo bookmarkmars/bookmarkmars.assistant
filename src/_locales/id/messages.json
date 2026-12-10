@@ -843,7 +843,7 @@
         "message": "Masuk"
     },
     "new_tab_convert_limit": {
-        "message": "Batas konversi hari ini sudah habis."
+        "message": "Batas konversi hari ini sudah habis. ({1} konversi/hari)"
     },
     "new_tab_convert_failed": {
         "message": "Konversi gagal"

@@ -843,7 +843,7 @@
         "message": "התחברות"
     },
     "new_tab_convert_limit": {
-        "message": "מכסת ההמרות להיום נוצלה."
+        "message": "מכסת ההמרות להיום נוצלה. ({1} המרות ליום)"
     },
     "new_tab_convert_failed": {
         "message": "ההמרה נכשלה"
