@@ -535,6 +535,11 @@
 
             const setBusy = (on) => {
                 busy = on;
+                if (on) {
+                    elements.modal.addClass("is-busy");
+                } else {
+                    elements.modal.removeClass("is-busy");
+                }
                 if (input[0]) {
                     input[0].disabled = on || !selected;
                 }

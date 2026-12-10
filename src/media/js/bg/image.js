@@ -93,15 +93,18 @@
             }
         };
         
-        const ICON_SIZE = 32;
+        const ICON_SIZE = 64;
+        const FAVICON_CACHE = "favicon64";
         const FAVICON_FETCH_TIMEOUT = 4000;
+        // s2/favicons only honors 16, 32, 64, 128, 256. The tile is 32 CSS px, so 64 stays sharp on a high-density screen.
+        const GOOGLE_FAVICON_SIZE = 64;
 
         this.getFaviconUrl=(url) => {
 		  
 		  const faviconUrl = new URL("chrome-extension://"+$.api.runtime.id+"/_favicon/");
 
 		  faviconUrl.searchParams.append('pageUrl', url);
-		  faviconUrl.searchParams.append('size', String(ICON_SIZE));
+		  faviconUrl.searchParams.append('size', String(GOOGLE_FAVICON_SIZE));
 		  
 		  return faviconUrl.href;
 		}
@@ -122,20 +125,21 @@
                     return [];
                 }
                 const hostWithWww = u.hostname;
-                const encodedHost = encodeURIComponent(hostWithWww);
+                const domain = encodeURIComponent(host);
+                const page = encodeURIComponent(u.origin + "/");
+                const px = size >= GOOGLE_FAVICON_SIZE ? GOOGLE_FAVICON_SIZE : size;
                 return [
-                    // Reliable PNG in many regions including CN
-                    "https://favicon.yandex.net/favicon/" + hostWithWww + "?size=" + size,
-                    "https://favicon.yandex.net/favicon/" + host + "?size=" + size,
-                    // Proxies site favicon
+                    // Google's current favicon endpoint. size is the pixel size of the PNG.
+                    "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=" + page + "&size=" + px,
+                    // Older Google endpoint. sz must be 16, 32, 64, 128 or 256; domain is the bare host.
+                    "https://www.google.com/s2/favicons?domain=" + domain + "&sz=" + px,
+                    "https://favicon.yandex.net/favicon/" + hostWithWww + "?size=" + px,
+                    "https://favicon.yandex.net/favicon/" + host + "?size=" + px,
                     "https://favicon.im/" + hostWithWww,
                     "https://favicon.im/" + host,
-                    // Site itself
                     u.origin + "/favicon.ico",
                     u.origin + "/favicon.png",
                     u.origin + "/apple-touch-icon.png",
-                    // May be blocked — short timeout + parallel so they cannot stall the rest
-                    "https://www.google.com/s2/favicons?domain=" + encodedHost + "&sz=" + size,
                     "https://icons.duckduckgo.com/ip3/" + hostWithWww + ".ico"
                 ];
             } catch (e) {
@@ -258,7 +262,7 @@
          * @param {number} size
          * @returns {Promise<string|null>}
          */
-        const blobToPngDataUrl = async (blob, size = ICON_SIZE) => {
+        const blobToPngDataUrl = async (blob, size = ICON_SIZE, minWidth = 0) => {
             if (!blob || blob.size < 20) {
                 return null;
             }
@@ -268,7 +272,7 @@
                 const bitmap = await createImageBitmap(blob);
                 const w = bitmap.width || size;
                 const h = bitmap.height || size;
-                if (w < 1 || h < 1) {
+                if (w < 1 || h < 1 || (minWidth && w < minWidth)) {
                     if (bitmap.close) {
                         bitmap.close();
                     }
@@ -323,6 +327,12 @@
                     const bitmap = await createImageBitmap(typed);
                     const w = bitmap.width || size;
                     const h = bitmap.height || size;
+                    if (minWidth && w < minWidth) {
+                        if (bitmap.close) {
+                            bitmap.close();
+                        }
+                        return null;
+                    }
                     const cw = Math.min(Math.max(w, 1), 128);
                     const ch = Math.min(Math.max(h, 1), 128);
                     const canvas = new OffscreenCanvas(cw, ch);
@@ -368,31 +378,46 @@
             return new Promise((resolve) => {
                 let pending = candidates.length;
                 let done = false;
+                let best = null;
 
-                const finishNull = () => {
+                const finishOne = () => {
                     pending--;
                     if (!done && pending <= 0) {
                         done = true;
-                        resolve(null);
+                        if (best) {
+                            updateImageCache(FAVICON_CACHE, pageUrl, best.dataUrl);
+                            resolve({img: best.dataUrl});
+                        } else {
+                            resolve(null);
+                        }
                     }
                 };
 
                 candidates.forEach((iconUrl) => {
                     fetchBlobWithTimeout(iconUrl, FAVICON_FETCH_TIMEOUT)
-                        .then((blob) => blobToPngDataUrl(blob, size))
-                        .then((dataUrl) => {
-                            if (!dataUrl) {
-                                finishNull();
+                        .then(async (blob) => {
+                            const bitmap = await createImageBitmap(blob);
+                            const width = bitmap.width || 0;
+                            if (bitmap.close) {
+                                bitmap.close();
+                            }
+                            const dataUrl = await blobToPngDataUrl(blob, size);
+                            return dataUrl ? {dataUrl: dataUrl, width: width} : null;
+                        })
+                        .then((picked) => {
+                            if (picked && (!best || picked.width > best.width)) {
+                                best = picked;
+                            }
+                            if (!done && best && best.width >= GOOGLE_FAVICON_SIZE) {
+                                done = true;
+                                updateImageCache(FAVICON_CACHE, pageUrl, best.dataUrl);
+                                resolve({img: best.dataUrl});
                                 return;
                             }
-                            if (!done) {
-                                done = true;
-                                updateImageCache("favicon", pageUrl, dataUrl);
-                                resolve({img: dataUrl});
-                            }
+                            finishOne();
                         })
                         .catch(() => {
-                            finishNull();
+                            finishOne();
                         });
                 });
             });
@@ -484,11 +509,11 @@
         this.fetchBase64Img = (opts)=>{
         	
         	return new Promise((resolve) => {
-                const size = (opts.icon && opts.icon.size) || ICON_SIZE;
+                const size = Math.max((opts.icon && opts.icon.size) || ICON_SIZE, GOOGLE_FAVICON_SIZE);
 	        	const imgUrl=this.getFaviconUrl(opts.url);
 
                 fetchBlobWithTimeout(imgUrl, FAVICON_FETCH_TIMEOUT)
-                    .then((blob) => blobToPngDataUrl(blob, size))
+                    .then((blob) => blobToPngDataUrl(blob, size, GOOGLE_FAVICON_SIZE))
                     .then((dataUrl) => {
                         if (!dataUrl) {
                             return fetchRemoteFaviconAsBase64(opts.url, size).then((remote) => {
@@ -499,7 +524,7 @@
                                 }
                             });
                         }
-                        updateImageCache("favicon", opts.url, dataUrl);
+                        updateImageCache(FAVICON_CACHE, opts.url, dataUrl);
                         resolve({img: dataUrl});
                     })
                     .catch(() => {
@@ -527,14 +552,14 @@
                 	resolveWithCharacterFallback(opts, res).then(resolve);
                 };
 
-                const cached = getCachedValue("favicon", opts.url);
+                const cached = getCachedValue(FAVICON_CACHE, opts.url);
                 if (cached && !isLikelyPlaceholderDataUrl(cached)) {
                     finish({img: cached});
                     return;
                 }
                 // Drop blank placeholders stuck in cache from earlier fetches
-                if (cached && cache["favicon_" + opts.url]) {
-                    delete cache["favicon_" + opts.url];
+                if (cached && cache[FAVICON_CACHE + "_" + opts.url]) {
+                    delete cache[FAVICON_CACHE + "_" + opts.url];
                     if (isSaving === false) {
                         isSaving = true;
                         $.api.storage.local.set({imageCache: cache}, () => {
@@ -543,7 +568,7 @@
                     }
                 }
 
-                const size = (opts.icon && opts.icon.size) || ICON_SIZE;
+                const size = Math.max((opts.icon && opts.icon.size) || ICON_SIZE, GOOGLE_FAVICON_SIZE);
 
                 const preferCatalogIcon = () => {
                 	const iconUrl = opts.iconUrl;
@@ -556,7 +581,7 @@
                 			if (!dataUrl) {
                 				return null;
                 			}
-                			updateImageCache("favicon", opts.url, dataUrl);
+                			updateImageCache(FAVICON_CACHE, opts.url, dataUrl);
                 			return {img: dataUrl};
                 		})
                 		.catch(() => null);
