@@ -897,14 +897,11 @@
         };
 
         const paintShortcutIcon = (entryLink, page) => {
-            const icon = { size: 32, title: page.title || page.url };
-            const iconUrl = (page.icon && String(page.icon).indexOf("http") === 0)
-            	? n.helper.util.normalizeRemoteIconUrl(page.icon)
-            	: "";
+            const iconUrl = n.helper.util.remoteIconUrl(page.icon);
             $("<div></div>")
                 .append($("<img />").attr({
                 	alt: page.title || "",
-                	src: iconUrl || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                	src: n.helper.util.emptyIcon
                 }))
                 .prependTo(entryLink);
 
@@ -912,30 +909,22 @@
                 return;
             }
 
-            n.helper.dao.call("getFavicon", {
-                url: page.url,
-                iconUrl: iconUrl,
-                icon: icon,
-                query: true
-            }).then((response) => {
-                const el = liveIconImg(entryLink);
-                if (response && response.img && el) {
-                    el.src = response.img;
-                }
-            });
+            n.helper.util.loadShortcutIcon(
+                n.helper.dao,
+                {url: page.url, title: page.title, iconUrl: iconUrl},
+                () => liveIconImg(entryLink)
+            );
         };
 
         const renderFolderTile = (entryLink, page) => {
             const preview = $("<div></div>").addClass("nt-folder-preview");
             const kids = (page.children || []).filter((c) => c && c.selected !== false).slice(0, 4);
             kids.forEach((child, idx) => {
-                const childIcon = (child.icon && String(child.icon).indexOf("http") === 0)
-                	? n.helper.util.normalizeRemoteIconUrl(child.icon)
-                	: "";
+                const childIcon = n.helper.util.remoteIconUrl(child.icon);
                 const imgAttrs = {
                     alt: child.title || "",
                     "data-folder-icon": String(idx),
-                    src: childIcon || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    src: n.helper.util.emptyIcon
                 };
                 const cell = $("<div></div>");
                 if (child.url) {
@@ -951,22 +940,15 @@
                 }
                 const childUrl = child.url;
                 const childIdx = idx;
-                n.helper.dao.call("getFavicon", {
-                    url: childUrl,
-                    iconUrl: childIcon,
-                    icon: { size: 32, title: child.title || childUrl },
-                    query: true
-                }).then((response) => {
-                    if (!response || !response.img) {
-                        return;
+                n.helper.util.loadShortcutIcon(
+                    n.helper.dao,
+                    {url: childUrl, title: child.title, iconUrl: childIcon},
+                    () => {
+                        const livePreview = entryLink.find("div.nt-folder-preview");
+                        const liveImg = livePreview.find("img[data-folder-icon='" + childIdx + "']");
+                        return liveImg && liveImg[0] ? liveImg[0] : null;
                     }
-                    // Resolve live img after preview was prependTo'd (cloned into DOM)
-                    const livePreview = entryLink.find("div.nt-folder-preview");
-                    const liveImg = livePreview.find("img[data-folder-icon='" + childIdx + "']");
-                    if (liveImg && liveImg[0]) {
-                        liveImg[0].src = response.img;
-                    }
-                });
+                );
             });
             while (preview.children().length() < 4) {
                 $("<div></div>").addClass("nt-folder-empty").appendTo(preview);

@@ -57,18 +57,17 @@
 	        });
         };
         
-        const createBookmark = (id,title,url,li) =>{	
-  	    	return new Promise((resolve) => {
-        		let img="";
-            	s.helper.dao.call("getFavicon",{url: url,icon:{size:32,title:title}}).then((response) => {
-                    if (response && response.img) {
-                        img="<img src='"+response.img+"'/>";
-                    }
-                    let ret=addCheckbox(id)+"<a target='_blank' href='"+url+"'>"+img+title+"</a>";
-                    li.attr($.attr.type,"bookmark").html(ret);	
-                    resolve();
-                });
-           });
+        const createBookmark = (id,title,url,li) =>{
+            const ret = addCheckbox(id) + "<a target='_blank' href='" + url + "'><img alt=''/>" + title + "</a>";
+            li.attr($.attr.type, "bookmark").html(ret);
+            return s.helper.util.loadShortcutIcon(
+                s.helper.dao,
+                {url: url, title: title, query: false},
+                () => {
+                    const live = li.find("a img");
+                    return live && live[0] ? live[0] : null;
+                }
+            );
         }
         
   	    const addCheckbox = (id) =>{

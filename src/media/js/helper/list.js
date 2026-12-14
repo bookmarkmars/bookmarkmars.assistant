@@ -464,21 +464,26 @@
          * @returns {Promise}
          */
         const addFavicon = (elm, url) => {
-        	
             elm.children("img").remove();
-            
-            const title=elm.attr($.attr.title);
-            const favicon = $("<img />").prependTo(elm);
+            const title = elm.attr($.attr.title);
+            $("<img />").prependTo(elm);
 
-            return new Promise((resolve) => {
-                ext.helper.dao.call("getFavicon",{url: url,icon:{size:32,title:title}}).then((response) => {
-                    if (response && response.img) { // favicon found -> add to entry
+            return ext.helper.util.loadShortcutIcon(
+                ext.helper.dao,
+                {
+                    url: url,
+                    title: title,
+                    query: false,
+                    apply: (el, img) => {
                         const sidebarOpen = ext.elm.iframe.hasClass($.cl.sidebar.extLoaded);
-                        favicon.attr(sidebarOpen ? "src" : $.attr.src, response.img);
+                        $(el).attr(sidebarOpen ? "src" : $.attr.src, img);
                     }
-                    resolve();
-                });
-            });
+                },
+                () => {
+                    const live = elm.children("img");
+                    return live && live[0] ? live[0] : null;
+                }
+            );
         };
            
 

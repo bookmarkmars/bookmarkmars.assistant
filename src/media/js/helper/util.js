@@ -78,6 +78,71 @@
         };
 
         /**
+         * 1×1 placeholder. A real icon is a base64 picture from getFavicon, never a remote address.
+         */
+        this.emptyIcon = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+
+        /**
+         * Catalog icon address, or "" when the value is already a local file.
+         *
+         * @param {string} icon
+         * @returns {string}
+         */
+        this.remoteIconUrl = (icon) => {
+            if (!icon || String(icon).indexOf("http") !== 0) {
+                return "";
+            }
+            return this.normalizeRemoteIconUrl(String(icon));
+        };
+
+        /**
+         * The one painter for a site icon.
+         * It does not build the picture. Both the letter and the saved icon come from getFavicon.
+         * A saved base64 picture is used at once. Otherwise the first letter shows immediately,
+         * and a later fetch may replace it.
+         *
+         * @param {object|function} daoOrRequest dao.call, or (name, payload) => Promise
+         * @param {object} opts
+         * @param {function} getEl returns the live img element
+         * @returns {Promise}
+         */
+        this.loadShortcutIcon = (daoOrRequest, opts, getEl) => {
+            const request = (typeof daoOrRequest === "function")
+                ? daoOrRequest
+                : (daoOrRequest && typeof daoOrRequest.call === "function"
+                    ? (name, payload) => daoOrRequest.call(name, payload)
+                    : null);
+            if (!opts || !opts.url || typeof request !== "function" || typeof getEl !== "function") {
+                return Promise.resolve();
+            }
+            const payload = {
+                url: opts.url,
+                iconUrl: opts.iconUrl || "",
+                icon: opts.icon || {size: 32, title: opts.title || opts.url},
+                query: opts.query !== false
+            };
+            const paint = (response) => {
+                const el = getEl();
+                if (!el || !response || !response.img) {
+                    return;
+                }
+                if (response.fallback && el.getAttribute("data-icon-ready") === "1") {
+                    return;
+                }
+                if (typeof opts.apply === "function") {
+                    opts.apply(el, response.img, response);
+                } else {
+                    el.src = response.img;
+                }
+                if (!response.fallback) {
+                    el.setAttribute("data-icon-ready", "1");
+                }
+            };
+            request("getFavicon", {url: payload.url, icon: payload.icon, letterOnly: true}).then(paint);
+            return request("getFavicon", payload).then(paint).catch(() => {});
+        };
+
+        /**
          * Stable key for shortcut URL compare (host + path, ignore trailing slash / case).
          *
          * @param {string} url

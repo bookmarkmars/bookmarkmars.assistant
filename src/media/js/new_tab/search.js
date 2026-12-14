@@ -182,21 +182,37 @@
 
                 const label = searchEngine.name === "custom" && searchEngine.title ? searchEngine.title : searchEngineList[name].label;
                 n.elm.search.field.attr("placeholder", n.helper.i18n.get("new_tab_search_placeholder", [label]));
-                
-                const favicon=$("<img />")
-                .attr({
-                	"src":!!entry.favicon?entry.favicon:$.api.runtime.getURL("media/img/icon/newtab/icon-custom.png"),
-                	[$.attr.href]:entry.queryUrl,
-                	"title":entry.name
+
+                const remoteIcon = entry.favicon && entry.favicon.indexOf("http") === 0;
+                const favicon = $("<img />").attr({
+                	"src": remoteIcon
+                		? n.helper.util.emptyIcon
+                		: (entry.favicon || $.api.runtime.getURL("media/img/icon/newtab/icon-custom.png")),
+                	[$.attr.href]: entry.queryUrl,
+                	"title": entry.name
                 });
 
-				//先踢出再添加
 				n.elm.search.engine.find("img").remove();
 				n.elm.search.engine.find("span.angle").remove();
 				
             	n.elm.search.engine
             	.append(favicon)
             	.append($("<span></span>").addClass("angle"));
+
+            	if (remoteIcon && entry.url) {
+            		n.helper.util.loadShortcutIcon(
+            			n.helper.dao,
+            			{
+            				url: entry.url,
+            				title: name === "custom" ? (searchEngine.title || entry.name) : name,
+            				iconUrl: entry.favicon
+            			},
+            			() => {
+            				const live = n.elm.search.engine.find("img");
+            				return live && live[0] ? live[0] : null;
+            			}
+            		);
+            	}
             }
         };
 

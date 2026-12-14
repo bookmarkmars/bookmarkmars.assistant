@@ -455,11 +455,15 @@
             
             //$("<a></a>").addClass($.cl.confirm.urlCheckHide).appendTo(resultEntry);
             
-            s.helper.dao.call("getFavicon",{url: entry.url,icon:{size:32,title:entry.label}}).then((response) => {
-                if (response && response.img) {
-                    $("<img src='" + response.img + "' />").insertBefore(title);
+            $("<img />").insertBefore(title);
+            s.helper.util.loadShortcutIcon(
+                s.helper.dao,
+                {url: entry.url, title: entry.label, query: false},
+                () => {
+                    const live = resultEntry.children("img");
+                    return live && live[0] ? live[0] : null;
                 }
-            });
+            );
         };
 
         /**
@@ -488,11 +492,15 @@
 			//不要hidden，直接删除
             $("<a></a>").addClass($.cl.confirm.urlCheckAction).appendTo(resultEntry);
 
-            s.helper.dao.call("getFavicon",{url: entry.url,icon:{size:32,title:entry.title}}).then((response) => {
-                if (response && response.img) { // favicon found -> add to entry
-                    $("<img src='" + response.img + "' />").insertAfter(resultEntry.children("div." + $.cl.checkbox.box));
+            $("<img />").insertAfter(resultEntry.children("div." + $.cl.checkbox.box));
+            s.helper.util.loadShortcutIcon(
+                s.helper.dao,
+                {url: entry.url, title: entry.title, query: false},
+                () => {
+                    const live = resultEntry.children("img");
+                    return live && live[0] ? live[0] : null;
                 }
-            });
+            );
             
         };
         

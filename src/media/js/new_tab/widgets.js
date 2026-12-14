@@ -374,13 +374,11 @@
             const grid = $("<div></div>").addClass("nt-tools-grid").appendTo(box);
             // Four icons stay in view. The rest scroll inside the card.
             tools.forEach((tool, idx) => {
-                const toolIcon = (tool.icon && String(tool.icon).indexOf("http") === 0)
-                    ? n.helper.util.normalizeRemoteIconUrl(tool.icon)
-                    : "";
+                const toolIcon = n.helper.util.remoteIconUrl(tool.icon);
                 const imgAttrs = {
                     alt: tool.title,
                     "data-tool-icon": String(idx),
-                    src: toolIcon || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    src: n.helper.util.emptyIcon
                 };
 
                 const a = $("<a></a>")
@@ -390,20 +388,14 @@
                 a.append($("<span></span>").text(tool.title));
                 a.appendTo(grid);
 
-                n.helper.dao.call("getFavicon", {
-                    url: tool.url,
-                    iconUrl: toolIcon,
-                    icon: { size: 32, title: tool.title },
-                    query: true
-                }).then((response) => {
-                    if (!response || !response.img) {
-                        return;
+                n.helper.util.loadShortcutIcon(
+                    n.helper.dao,
+                    {url: tool.url, title: tool.title, iconUrl: toolIcon},
+                    () => {
+                        const live = grid.find("img[data-tool-icon='" + idx + "']");
+                        return live && live[0] ? live[0] : null;
                     }
-                    const live = grid.find("img[data-tool-icon='" + idx + "']");
-                    if (live && live[0]) {
-                        live[0].src = response.img;
-                    }
-                });
+                );
             });
         };
 

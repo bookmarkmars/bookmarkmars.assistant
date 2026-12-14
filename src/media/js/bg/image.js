@@ -5,6 +5,35 @@
 
         let cache = {};
         let isSaving = false;
+        let saveQueued = false;
+
+        const persistImageCache = () => {
+            if (isSaving) {
+                saveQueued = true;
+                return;
+            }
+            isSaving = true;
+            saveQueued = false;
+            const now = +new Date();
+            Object.keys(cache).forEach((key) => {
+                const maxAge = key.indexOf("favicon_") === 0
+                    ? 1000 * 60 * 60 * 24 * 30
+                    : 1000 * 60 * 60 * 24 * 5;
+                if (!cache[key] || now - cache[key].t > maxAge) {
+                    delete cache[key];
+                }
+            });
+            const snapshot = {};
+            Object.keys(cache).forEach((key) => {
+                snapshot[key] = cache[key];
+            });
+            $.api.storage.local.set({imageCache: snapshot}, () => {
+                isSaving = false;
+                if (saveQueued) {
+                    persistImageCache();
+                }
+            });
+        };
         
         const colorArray=[
         	{
@@ -67,30 +96,7 @@
          */
         const updateImageCache = (type, url, data) => {
             cache[type + "_" + url] = {t: +new Date(), d: data};
-
-            if (isSaving === false) {
-                isSaving = true;
-                const now = +new Date();
-
-                Object.keys(cache).forEach((key) => {
-                    // Favicons keep longer for offline NTP; other images 5 days
-                    const maxAge = key.indexOf("favicon_") === 0
-                        ? 1000 * 60 * 60 * 24 * 30
-                        : 1000 * 60 * 60 * 24 * 5;
-                    if (now - cache[key].t > maxAge) {
-                        delete cache[key];
-                    }
-                });
-
-                return new Promise((resolve) => {
-                    $.api.storage.local.set({
-                        imageCache: cache
-                    }, () => {
-                        isSaving = false;
-                        resolve();
-                    });
-                });
-            }
+            persistImageCache();
         };
         
         const ICON_SIZE = 64;
@@ -396,13 +402,19 @@
                 candidates.forEach((iconUrl) => {
                     fetchBlobWithTimeout(iconUrl, FAVICON_FETCH_TIMEOUT)
                         .then(async (blob) => {
-                            const bitmap = await createImageBitmap(blob);
-                            const width = bitmap.width || 0;
-                            if (bitmap.close) {
-                                bitmap.close();
+                            let width = 0;
+                            try {
+                                const bitmap = await createImageBitmap(blob);
+                                width = bitmap.width || 0;
+                                if (bitmap.close) {
+                                    bitmap.close();
+                                }
+                            } catch (e) {
+                                width = 0;
                             }
                             const dataUrl = await blobToPngDataUrl(blob, size);
-                            return dataUrl ? {dataUrl: dataUrl, width: width} : null;
+                            // An ICO that the first decode rejected can still become a PNG below.
+                            return dataUrl ? {dataUrl: dataUrl, width: width || 32} : null;
                         })
                         .then((picked) => {
                             if (picked && (!best || picked.width > best.width)) {
@@ -437,7 +449,12 @@
             if (!iconOpts.title) {
             	iconOpts.title = (opts && opts.url) ? opts.url : "N";
             }
-            return b.helper.icon.writeCharacterOnImage(this.getCustomIcon(iconOpts));
+            return b.helper.icon.writeCharacterOnImage(this.getCustomIcon(iconOpts)).then((res) => {
+            	if (res && res.img) {
+            		res.fallback = true;
+            	}
+            	return res;
+            });
         };
         
         /**
@@ -473,8 +490,15 @@
         	]
         	
         	let c="N";
-        	const title = (opts && opts.title) ? String(opts.title) : "";
-        	const tArray = title.split("");
+        	let source = (opts && opts.title) ? String(opts.title) : "";
+        	if (/^https?:\/\//i.test(source)) {
+        		try {
+        			source = new URL(source).hostname.replace(/^www\./i, "");
+        		} catch (e) {
+        			// Keep the original text when it is not a usable address.
+        		}
+        	}
+        	const tArray = source.split("");
         	for(let a of tArray){
         		if(a && !specialCharacters.includes(a) && a.trim() !== ""){
         			c=a;
@@ -487,17 +511,17 @@
         	}
 			
 			let index=0;
-			if(title){
-				if(title.length>=5 && title.length < 9){
+			if(source){
+				if(source.length>=5 && source.length < 9){
 					index=1
 				}
-				else if(title.length>=9  && title.length < 13){
+				else if(source.length>=9  && source.length < 13){
 					index=2;
 				}
-				else if(title.length>=13  && title.length < 17){
+				else if(source.length>=13  && source.length < 17){
 					index=3;
 				}
-				else if(title.length>=17){
+				else if(source.length>=17){
 					index=4;
 				}
 			}
@@ -513,7 +537,7 @@
 	        	const imgUrl=this.getFaviconUrl(opts.url);
 
                 fetchBlobWithTimeout(imgUrl, FAVICON_FETCH_TIMEOUT)
-                    .then((blob) => blobToPngDataUrl(blob, size, GOOGLE_FAVICON_SIZE))
+                    .then((blob) => blobToPngDataUrl(blob, size, 16))
                     .then((dataUrl) => {
                         if (!dataUrl) {
                             return fetchRemoteFaviconAsBase64(opts.url, size).then((remote) => {
@@ -554,18 +578,22 @@
 
                 const cached = getCachedValue(FAVICON_CACHE, opts.url);
                 if (cached && !isLikelyPlaceholderDataUrl(cached)) {
+                    if (opts.letterOnly) {
+                        resolve({img: cached});
+                        return;
+                    }
                     finish({img: cached});
                     return;
                 }
                 // Drop blank placeholders stuck in cache from earlier fetches
                 if (cached && cache[FAVICON_CACHE + "_" + opts.url]) {
                     delete cache[FAVICON_CACHE + "_" + opts.url];
-                    if (isSaving === false) {
-                        isSaving = true;
-                        $.api.storage.local.set({imageCache: cache}, () => {
-                            isSaving = false;
-                        });
-                    }
+                    persistImageCache();
+                }
+
+                if (opts.letterOnly) {
+                    resolveCharacterIcon(opts).then(resolve);
+                    return;
                 }
 
                 const size = Math.max((opts.icon && opts.icon.size) || ICON_SIZE, GOOGLE_FAVICON_SIZE);

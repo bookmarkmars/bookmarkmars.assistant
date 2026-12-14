@@ -211,11 +211,15 @@
                 preview.prepend("<span class='" + $.cl.sidebar.dirIcon + "'></span>");
             }else {
 
-                ext.helper.dao.call("getFavicon",{url: data.url,icon:{size:32,title:data.title}}).then((response) => {
-                    if (response && response.img) {
-                       preview.prepend("<img src='" + response.img + "' />");
+                preview.prepend("<img alt='' />");
+                ext.helper.util.loadShortcutIcon(
+                    ext.helper.dao,
+                    {url: data.url, title: data.title, query: false},
+                    () => {
+                        const live = preview.children("img");
+                        return live && live[0] ? live[0] : null;
                     }
-                });
+                );
             }
 
             if (addUrl && addUrl === true && data.isDir !== true) {

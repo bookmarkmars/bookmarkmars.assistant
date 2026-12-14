@@ -295,13 +295,12 @@
                     		img.removeAttr($.attr.src);
 	                    	img.attr("src", src);
                     	}else if(url){
-                    		//重新获取赋值
-                    		this.helper.dao.call("getFavicon",{url: url,icon:{size:32,title:title}}).then((response) => {
-                    			if (response && response.img) {
-                    				img.removeAttr($.attr.src);
-	                    			img.attr("src", response.img);
-                    			}
-                    		});
+                    		img.removeAttr($.attr.src);
+                    		this.helper.util.loadShortcutIcon(
+                    			this.helper.dao,
+                    			{url: url, title: title, query: false},
+                    			() => img[0]
+                    		);
                     	}
 	                });
 	            }

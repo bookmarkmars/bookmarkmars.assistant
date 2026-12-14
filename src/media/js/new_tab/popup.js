@@ -865,8 +865,25 @@
                     .append("<a>" + info.name + "</a>")
                     .appendTo(list);
 
-                if (info.favicon) {
+                if (info.favicon && info.favicon.indexOf("http") !== 0) {
                     $("<img />").attr("src", info.favicon).prependTo(entry.children("a"));
+                } else if (info.url) {
+                    $("<img />").attr({
+                        alt: info.name || "",
+                        src: n.helper.util.emptyIcon
+                    }).prependTo(entry.children("a"));
+                    n.helper.util.loadShortcutIcon(
+                        n.helper.dao,
+                        {
+                            url: info.url,
+                            title: value === "custom" ? (info.name || value) : value,
+                            iconUrl: info.favicon || ""
+                        },
+                        () => {
+                            const found = entry.find("a img");
+                            return found && found[0] ? found[0] : null;
+                        }
+                    );
                 }
 
                 if (currentSearchEngine.name === value) {
@@ -1035,25 +1052,20 @@
             	placeNewEditorRow(list, entry);
             }
 
-            const iconUrl = (item.icon && String(item.icon).indexOf("http") === 0)
-            	? n.helper.util.normalizeRemoteIconUrl(item.icon)
-            	: "";
-            const favicon = $("<img />").attr({
+            const iconUrl = n.helper.util.remoteIconUrl(item.icon);
+            $("<img />").attr({
             	alt: item.title || "",
-            	src: iconUrl || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-            });
-            const liveIcon = favicon.prependTo(entry.children("a"));
+            	src: n.helper.util.emptyIcon
+            }).prependTo(entry.children("a"));
             if (item.url) {
-            	n.helper.dao.call("getFavicon", {
-            		url: item.url,
-            		iconUrl: iconUrl,
-            		icon: {size: 32, title: item.title || item.url},
-            		query: true
-            	}).then((response) => {
-            		if (response && response.img && liveIcon && liveIcon[0]) {
-            			liveIcon[0].src = response.img;
+            	n.helper.util.loadShortcutIcon(
+            		n.helper.dao,
+            		{url: item.url, title: item.title, iconUrl: iconUrl},
+            		() => {
+            			const live = entry.find("a img");
+            			return live && live[0] ? live[0] : null;
             		}
-            	});
+            	);
             }
         }
         
@@ -1278,13 +1290,11 @@
                 const kids = (working.children || []).filter((item) => item && item.selected !== false);
                 kids.forEach((item, idx) => {
                     // jsu clones on append — set img src (+ data attr) BEFORE any insert
-                    const folderIcon = (item.icon && String(item.icon).indexOf("http") === 0)
-                    	? n.helper.util.normalizeRemoteIconUrl(item.icon)
-                    	: "";
+                    const folderIcon = n.helper.util.remoteIconUrl(item.icon);
                     const imgAttrs = {
                         alt: item.title || "",
                         "data-folder-open-icon": String(idx),
-                        src: folderIcon || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                        src: n.helper.util.emptyIcon
                     };
 
                     const tile = $("<a></a>")
@@ -1316,20 +1326,14 @@
                         return;
                     }
                     const childIdx = idx;
-                    n.helper.dao.call("getFavicon", {
-                        url: item.url,
-                        iconUrl: folderIcon,
-                        icon: {size: 32, title: item.title || item.url},
-                        query: true
-                    }).then((response) => {
-                        if (!response || !response.img) {
-                            return;
+                    n.helper.util.loadShortcutIcon(
+                        n.helper.dao,
+                        {url: item.url, title: item.title, iconUrl: folderIcon},
+                        () => {
+                            const live = grid.find("img[data-folder-open-icon='" + childIdx + "']");
+                            return live && live[0] ? live[0] : null;
                         }
-                        const live = grid.find("img[data-folder-open-icon='" + childIdx + "']");
-                        if (live && live[0]) {
-                            live[0].src = response.img;
-                        }
-                    });
+                    );
                 });
                 fillPicker();
             };
@@ -1723,13 +1727,11 @@
                     if (!item || item.selected === false) {
                         return;
                     }
-                    const folderIcon = (item.icon && String(item.icon).indexOf("http") === 0)
-                    	? n.helper.util.normalizeRemoteIconUrl(item.icon)
-                    	: "";
+                    const folderIcon = n.helper.util.remoteIconUrl(item.icon);
                     const imgAttrs = {
                         alt: item.title || "",
                         "data-folder-open-icon": String(idx),
-                        src: folderIcon || "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                        src: n.helper.util.emptyIcon
                     };
 
                     const tile = $("<a></a>")
@@ -1759,20 +1761,14 @@
                         return;
                     }
                     const childIdx = idx;
-                    n.helper.dao.call("getFavicon", {
-                        url: item.url,
-                        iconUrl: folderIcon,
-                        icon: {size: 32, title: item.title || item.url},
-                        query: true
-                    }).then((response) => {
-                        if (!response || !response.img) {
-                            return;
+                    n.helper.util.loadShortcutIcon(
+                        n.helper.dao,
+                        {url: item.url, title: item.title, iconUrl: folderIcon},
+                        () => {
+                            const live = grid.find("img[data-folder-open-icon='" + childIdx + "']");
+                            return live && live[0] ? live[0] : null;
                         }
-                        const live = grid.find("img[data-folder-open-icon='" + childIdx + "']");
-                        if (live && live[0]) {
-                            live[0].src = response.img;
-                        }
-                    });
+                    );
                 });
                 fillPicker();
             };
@@ -2453,31 +2449,13 @@
                 const title = (titleInput && titleInput.value) || url;
                 const fallbackTitle = title || url || "N";
                 const reqId = ++previewReq;
+                const target = /^https?:\/\//i.test(url) ? url : (url || "https://local.invalid/");
 
-                if (!/^https?:\/\//i.test(url)) {
-                    n.helper.dao.call("getFavicon", {
-                    	url: url || "https://local.invalid/",
-                    	icon: {size: 32, title: fallbackTitle},
-                    	query: true
-                    }).then((response) => {
-                    	if (reqId !== previewReq) {
-                    		return;
-                    	}
-                    	if (response && response.img) {
-                    		previewImg.attr("src", response.img);
-                    	}
-                    });
-                    return;
-                }
-
-                n.helper.dao.call("getFavicon", {url: url, icon: {size: 32, title: fallbackTitle}, query: true}).then((response) => {
-                    if (reqId !== previewReq) {
-                        return;
-                    }
-                    if (response && response.img) {
-                        previewImg.attr("src", response.img);
-                    }
-                });
+                n.helper.util.loadShortcutIcon(
+                    n.helper.dao,
+                    {url: target, title: fallbackTitle},
+                    () => reqId === previewReq && previewImg && previewImg[0] ? previewImg[0] : null
+                );
             };
 
             const scheduleFaviconPreview = () => {
