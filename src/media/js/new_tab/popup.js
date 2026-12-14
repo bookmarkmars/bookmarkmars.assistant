@@ -629,8 +629,15 @@
                 status.text(readyName || text("new_tab_convert_download", "Download"));
                 downloadBtn.text(text("new_tab_convert_download", "Download")).removeClass($.cl.hidden);
             };
+            const withConvertLang = (url) => {
+                const lang = n.helper.i18n.getLanguage();
+                if (!lang || !url) {
+                    return url;
+                }
+                return url + (url.indexOf("?") >= 0 ? "&" : "?") + "uiLang=" + encodeURIComponent(lang);
+            };
             const saveDownload = (url, name) => {
-                fetch(url, {credentials: "include"}).then((res) => {
+                fetch(withConvertLang(url), {credentials: "include"}).then((res) => {
                     if (!res.ok) {
                         return null;
                     }
@@ -700,7 +707,7 @@
                 return res.json().catch(() => null);
             };
             const callApi = (url, opts, timeout) => {
-                return $.fetch(url, Object.assign({credentials: "include"}, opts), timeout).then(readJson, readJson);
+                return $.fetch(withConvertLang(url), Object.assign({credentials: "include"}, opts), timeout).then(readJson, readJson);
             };
             const watch = (taskId) => {
                 const tick = () => {
