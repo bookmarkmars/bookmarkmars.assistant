@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Asistent"
+    },
+    "extension_short_name": {
+        "message": "BM Asistent"
+    },
+    "extension_version": {
+        "message": "Versiunea V"
+    },
+    "extension_new_version": {
+        "message": "Versiune nouă V"
+    },
+    "extension_need_upgrade": {
+        "message": "Versiune nouă"
+    },
+    "extension_upgrade_address": {
+        "message": "Adresă de actualizare"
+    },
+    "extension_upgrade": {
+        "message": "Nou"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Politica de confidențialitate"
+    },
+    "extension_ball_reset": {
+        "message": "Resetare bilă de invocare"
+    },
+    "extension_ball_not_open": {
+        "message": "Bila de invocare nu este deschisă. Deschideți-o din setări"
+    },
+    "extension_desc": {
+        "message": "Instrument multifuncțional de gestionare a marcajelor din browser, cu căutare locală și la distanță, sincronizare manuală și automată, export și import, setări ale interfeței de administrare, adăugare, ștergere și modificare a marcajelor, înfrumusețarea filei noi și alte funcții"
+    },
+    "extension_last_update": {
+        "message": "Ultima actualizare la {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Ascunde temporar bila de invocare"
+    },
+    "header_bookmarks": {
+        "message": "Marcaje"
+    },
+    "header_toolbox_official": {
+        "message": "Site oficial"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Ale mele"
+    },
+    "header_toolbox_tool": {
+        "message": "Instrumente"
+    },
+    "header_toolbox_setting": {
+        "message": "Setări"
+    },
+    "header_search_box_local": {
+        "message": "Local"
+    },
+    "header_search_box_server": {
+        "message": "La distanță"
+    },
+    "header_search_box_remote_search": {
+        "message": "Căutare la distanță"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Caută local, {1} marcaje"
+    },
+    "sidebar_search_no_results": {
+        "message": "Niciun rezultat"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Linkul a fost copiat"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Dosar gol"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Folosite des ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Editează"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Mută"
+    },
+    "sidebar_opreate_add": {
+        "message": "Adaugă"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Reîmprospătează"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Niciun marcaj"
+    },
+    "sidebar_filter": {
+        "message": "Filtru"
+    },
+    "sidebar_filter_default": {
+        "message": "Implicit"
+    },
+    "sidebar_filter_create": {
+        "message": "Data creării"
+    },
+    "sidebar_filter_used": {
+        "message": "Ultima accesare"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Frecvența accesărilor"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Descrescător"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Crescător"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Implicit"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Editează marcajul"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Editează directorul"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Editează separatorul"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Șterge marcajul"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Șterge directorul"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Șterge separatorul"
+    },
+    "contextmenu_copy": {
+        "message": "Copiază linkul"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Adaugă marcaj"
+    },
+    "contextmenu_add_pin": {
+        "message": "Adaugă la frecvente"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Elimină din frecvente"
+    },
+    "contextmenu_add": {
+        "message": "Adaugă {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Deschide BookmarkMars Asistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Închide BookmarkMars Asistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Deschide sau închide asistentul"
+    },
+    "contextmenu_add_website": {
+        "message": "Salvează pagina la favorite"
+    },
+    "contextmenu_add_folder": {
+        "message": "Adaugă dosar de favorite"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Editează dosarul de favorite"
+    },
+    "overlay_bookmark_title": {
+        "message": "Titlu"
+    },
+    "overlay_bookmark_url": {
+        "message": "Link"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Alte informații"
+    },
+    "overlay_cancel": {
+        "message": "Anulează"
+    },
+    "overlay_close": {
+        "message": "Închide"
+    },
+    "overlay_save": {
+        "message": "Salvează"
+    },
+    "overlay_delete": {
+        "message": "Șterge"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Sigur doriți să deschideți toate cele {1} marcaje, inclusiv marcajele din subdosarele dosarului selectat?"
+    },
+    "overlay_open_children": {
+        "message": "Deschide tot"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Sigur doriți să deschideți toate cele {1} marcaje din subdosare?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Ascunde din bara laterală"
+    },
+    "overlay_label_bookmark": {
+        "message": "Marcaj"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Rețineți: unele linkuri ne pot aduce comision"
+    },
+    "overlay_label_dir": {
+        "message": "Director"
+    },
+    "overlay_label_separator": {
+        "message": "Separator"
+    },
+    "overlay_add_position": {
+        "message": "Poziție"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Inserează la început"
+    },
+    "overlay_add_position_append": {
+        "message": "Inserează la sfârșit"
+    },
+    "overlay_delete_selected": {
+        "message": "Șterge elementele selectate"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Sigur ștergeți elementele selectate? Toate marcajele din subdosarele dosarului selectat vor fi șterse."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Browserul {1} acceptă doar modul doar citire. Puteți salva cu Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Favorite"
+    },
+    "overlay_collect_title": {
+        "message": "Titlul paginii"
+    },
+    "overlay_collect_url": {
+        "message": "Link"
+    },
+    "overlay_collect_folder": {
+        "message": "Alege dosarul de favorite"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Adaugă dosar de favorite"
+    },
+    "overlay_collect_confirm": {
+        "message": "Confirmă"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Editează"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Numele dosarului de favorite"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Descrierea dosarului de favorite"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Public (vizibil pentru toți)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privat (vizibil doar pentru dvs.)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Gata"
+    },
+    "overlay_add_folder_return": {
+        "message": "Înapoi"
+    },
+    "onboarding_title": {
+        "message": "Panou lateral"
+    },
+    "onboarding_declaration": {
+        "message": "*Declarație: această extensie conține linkuri de marketing afiliat, iar accesarea lor ne poate aduce comision"
+    },
+    "onboarding_headline": {
+        "message": "Bun venit la BookmarkMars Asistent"
+    },
+    "onboarding_config_size": {
+        "message": "Configurează mărimea bilei de invocare"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Setare filă nouă"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Recomandăm autorizarea, fila nouă va fi mai frumoasă"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Fără autorizare"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Autorizare"
+    },
+    "onboarding_auth_or": {
+        "message": "sau"
+    },
+    "onboarding_size_tip": {
+        "message": "Alege mărimea bilei de invocare"
+    },
+    "onboarding_finished": {
+        "message": "Începe experiența"
+    },
+    "onboarding_moon": {
+        "message": "Lună magică"
+    },
+    "onboarding_water": {
+        "message": "Unde line"
+    },
+    "onboarding_sun": {
+        "message": "Lumină de dimineață"
+    },
+    "onboarding_desc": {
+        "message": "Deschideți marcajele de pe marginea stângă a browserului."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Mutați mouse-ul pe marginea stângă pentru a deschide"
+    },
+    "panel_guide_right": {
+        "message": "Mutați mouse-ul pe marginea dreaptă și faceți clic pentru a deschide marcajele."
+    },
+    "panel_guide_left": {
+        "message": "Mutați mouse-ul pe marginea stângă și faceți clic pentru a deschide marcajele."
+    },
+    "panel_guide_from": {
+        "message": "De la {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Faceți clic pe <strong>Păstrează modificările</strong> pentru a folosi fila nouă."
+    },
+    "manage_title": {
+        "message": "Administrare"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Aveți conținut nesalvat. Sigur doriți să plecați?"
+    },
+    "manage_menu_setting": {
+        "message": "Setări"
+    },
+    "manage_need_login": {
+        "message": "Această funcție necesită autentificare. Faceți clic pentru a vă conecta"
+    },
+    "manage_menu_tool": {
+        "message": "Instrumente"
+    },
+    "manage_menu_ucenter": {
+        "message": "Ale mele"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Informații de bază"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Centrul extensiilor"
+    },
+    "manage_menu_about": {
+        "message": "Despre"
+    },
+    "manage_menu_about_intro": {
+        "message": "Prezentare"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Confidențialitate"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Deschidere"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Bilă mică {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Alegeți un stil de bilă de invocare care vă place"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Bilă medie {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Bilă mare {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Vă recomandăm să setați bila de invocare sub 60px și să o trageți într-un colț al paginii, ca să nu o atingeți din greșeală în timp ce navigați"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funcții"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Sincronizare date"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Funcție simplă"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Sincronizarea trimite marcajele dvs. pe serverul nostru. Nu le modificăm și nu le facem publice. Vă rugăm să rețineți"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Beneficii: membrii non-VIP, la fiecare {1} zile, pot sincroniza de {2} ori și pot păstra cel mult {3} copii recente. Membrii VIP au sincronizări nelimitate și pot păstra {4} copii"
+    },
+    "manage_tool_backup_right": {
+        "message": "Descrierea beneficiilor"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Autorizarea funcției"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Sincronizare manuală a marcajelor"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Clic pentru sincronizare"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Sincronizare automată a marcajelor"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Rezultatul sincronizării"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Eșuat"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Această funcție este doar pentru membrii VIP"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Nu sunteți autentificat. Vă rugăm să vă conectați mai întâi"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Sincronizarea automată necesită autorizarea funcției"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Asistent: nu ați activat sincronizarea automată a marcajelor. Pentru siguranță, vă recomandăm să o activați!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Sincronizarea automată acceptă doar sub {1} marcaje. Sincronizați manual"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Această operație necesită autorizarea funcției"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Se exportă marcajele"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Se încarcă marcajele"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Se pot sincroniza marcaje de cel mult {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Marcajele au fost sincronizate"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Sincronizarea marcajelor a eșuat"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Verificare linkuri"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import și export"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informații"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Marcajele mele"
+    },
+    "manage_setting_ball_style": {
+        "message": "Stilul bilei de invocare"
+    },
+    "manage_setting_ball_size": {
+        "message": "Mărimea bilei de invocare"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Alegeți modul de deschidere"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Toate modurile"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Deschidere cu bila de invocare"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Deschidere cu panoul de invocare"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Implicit se deschide din panoul lateral. La nevoie, puteți activa aici bila de invocare."
+    },
+    "manage_setting_panel_width": {
+        "message": "Lățimea panoului de invocare"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Aici puteți alege o lățime potrivită a panoului de invocare, ca să deschideți mai ușor asistentul"
+    },
+    "manage_setting_style": {
+        "message": "Stil"
+    },
+    "manage_setting_style_default": {
+        "message": "Implicit"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Clasic"
+    },
+    "manage_setting_style_young": {
+        "message": "Proaspăt"
+    },
+    "manage_setting_style_happy": {
+        "message": "Festiv"
+    },
+    "manage_setting_linkaction": {
+        "message": "Deschidere marcaj"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Pagina curentă"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Filă nouă"
+    },
+    "manage_setting_font_family": {
+        "message": "Setări font"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Implicit"
+    },
+    "manage_save": {
+        "message": "Salvează modificările"
+    },
+    "manage_saved_message": {
+        "message": "Modificările au fost salvate"
+    },
+    "manage_recovery": {
+        "message": "Restabilește implicit"
+    },
+    "manage_restore_confirm": {
+        "message": "Restabiliți configurația implicită?"
+    },
+    "manage_restored_message": {
+        "message": "Configurația a fost restabilită"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Selectează tot"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Inversează selecția"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Aveți peste {1} marcaje. Se vor afișa doar directoarele și viteza poate fi afectată"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Reîmprospătează arborele de marcaje"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Import marcaje"
+    },
+    "manage_tool_export": {
+        "message": "Export marcaje"
+    },
+    "manage_check_powerful": {
+        "message": "Verificare universală"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Când răsfoiți versiunea web BookmarkMars, asistentul verifică din timp linkurile nefuncționale, ca să nu deschideți conținut invalid. Sistemul este optimizat și nu consumă multă performanță sau bandă"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Toate dosarele mele de marcaje"
+    },
+    "manage_check_directions": {
+        "message": "Faceți clic pe dosar pentru verificare"
+    },
+    "manage_check_modal_name": {
+        "message": "Verificare-{1}/Rezultate de referință"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Redirecționare"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Nefuncțional"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Duplicat"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Director gol"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} marcaje verificate"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Actualizează selecția"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Șterge selecția"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Niciun rezultat"
+    },
+    "manage_tool_backup_name": {
+        "message": "Sincronizare BookmarkMars Asistent"
+    },
+    "manage_setting_newtab": {
+        "message": "Pagină înfrumusețată (autorizare recomandată)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Autorizare"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Fără autorizare"
+    },
+    "manage_switch_close_tag": {
+        "message": "Oprit"
+    },
+    "manage_switch_open_tag": {
+        "message": "Pornit"
+    },
+    "manage_setting_language": {
+        "message": "Limbă"
+    },
+    "manage_language_default": {
+        "message": "Urmează browserul"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Copie de rezervă în cloud a traseului de vizite"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Trebuie să înțelegeți bine această funcție. După activare, traseul vizitelor va fi copiat în cloud. Datele nu vor fi făcute publice. Decideți singur dacă permiteți"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Despre BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars este o platformă pentru partajarea marcajelor din browser. Marcajele adună de obicei site-urile pe care fiecare le găsește utile și le așază pe categorii. După această idee, propriile marcaje pot fi utile și altora. Dacă vor fi primite rămâne o încercare îndrăzneață."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Asistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Gestionare puternică a marcajelor, inclusiv adăugare, ștergere și modificare"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Căutare puternică în marcajele locale"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Sincronizare puternică, ca marcajele să nu se piardă"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Export și partajare puternică a marcajelor, de folosit împreună cu site-ul"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Verificare puternică a linkurilor, care recunoaște din timp linkurile invalide"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Anunț public al platformelor de rețea interzise"
+    },
+    "search_context_menus_title": {
+        "message": "Căutare marcaje"
+    },
+    "user_vip_type1": {
+        "message": "VIP avansat"
+    },
+    "user_vip_type2": {
+        "message": "VIP super pe viață"
+    },
+    "user_vip_suggestion": {
+        "message": "Clic pentru a activa abonamentul VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Clic pentru a reînnoi abonamentul VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars nu poate fi folosit pe această pagină"
+    },
+    "not_found_fallback_desc": {
+        "message": "Poate fi din cauza limitărilor de permisiuni ale browserului însuși sau pentru că o parte din conținutul paginii a fost trecută pe lista neagră"
+    },
+    "more_link": {
+        "message": "Clic pentru a afla mai multe"
+    },
+    "friendly_suggestion": {
+        "message": "Vă recomandăm insistent să faceți clic pentru a autoriza pagina înfrumusețată BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Nu sunteți autentificat, așa că informațiile personale nu pot fi afișate"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Clic pentru conectare"
+    },
+    "ucenter_motto_today": {
+        "message": "Tot ce spui tu e corect; cine te-ar face pe tine cel care greșește?"
+    },
+    "ucenter_welcome": {
+        "message": "Bun venit la BookmarkMars Asistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Vechime înregistrare"
+    },
+    "subscribe_title": {
+        "message": "Deblochează BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}” este o funcție doar pentru abonați."
+    },
+    "subscribe_desc": {
+        "message": "După abonare puteți folosi toate funcțiile Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Vezi planurile"
+    },
+    "subscribe_later": {
+        "message": "Nu acum"
+    },
+    "subscribe_f_sync": {
+        "message": "Sincronizare în cloud"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Mai multe copii cloud"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Sincronizare automată"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Fundal personalizat"
+    },
+    "subscribe_f_convert": {
+        "message": "Conversie de fișiere"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Detectare linkuri"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Export ca HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} zile rămase"
+    },
+    "subscription_free_desc": {
+        "message": "Deblocați sincronizarea în cloud, sincronizarea automată, verificarea linkurilor și altele."
+    },
+    "subscription_renew": {
+        "message": "Reînnoiește"
+    },
+    "subscribe_required": {
+        "message": "Aceasta este o funcție doar pentru abonați. Abonați-vă pentru a o folosi."
+    },
+    "subscribe_button": {
+        "message": "Abonează-te acum"
+    },
+    "subscription_manage": {
+        "message": "Gestionează abonamentul"
+    },
+    "ucenter_subscription": {
+        "message": "Stare abonament"
+    },
+    "subscription_free": {
+        "message": "Versiune gratuită"
+    },
+    "subscription_until": {
+        "message": "Abonat, valabil până la {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Abonament pe viață"
+    },
+    "subscription_all_free": {
+        "message": "Toate funcțiile sunt acum gratuite"
+    },
+    "ucenter_account_type": {
+        "message": "Tip de cont"
+    },
+    "ucenter_open_vip": {
+        "message": "Clic pentru a activa VIP și a primi privilegii"
+    },
+    "ucenter_greeting": {
+        "message": "Bună, "
+    },
+    "ucenter_logout": {
+        "message": "Deconectare"
+    },
+    "network_error": {
+        "message": "Rețeaua nu răspunde sau serverul are o eroare"
+    },
+    "not_login_notice": {
+        "message": "Neconectat"
+    },
+    "backup_success_notice": {
+        "message": "Asistent: sincronizarea automată a marcajelor a reușit"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Comenzile rapide au fost restabilite din cloud"
+    },
+    "new_tab_memo_title": {
+        "message": "Notițe"
+    },
+    "new_tab_memo_hint": {
+        "message": "Clic pe un rând pentru editare · Salvare automată"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "O notiță scurtă…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Ideea de azi…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "De văzut mai târziu…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Nu uita…"
+    },
+    "new_tab_convert_title": {
+        "message": "Conversie de fișiere"
+    },
+    "new_tab_convert_one": {
+        "message": "Un fișier pe rând, cel mult 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Puteți alege mai multe imagini deodată. Ordinea alegerii este ordinea paginilor PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Alege fișier"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Alege imagini"
+    },
+    "new_tab_convert_start": {
+        "message": "Începe conversia"
+    },
+    "new_tab_convert_working": {
+        "message": "Se convertește…"
+    },
+    "new_tab_convert_download": {
+        "message": "Descarcă"
+    },
+    "new_tab_convert_login": {
+        "message": "Conectați-vă înainte de a converti fișiere."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Conectare"
+    },
+    "new_tab_convert_limit": {
+        "message": "Conversiile de azi s-au terminat. ({1} pe zi)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Conversia a eșuat"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Un fișier nu poate depăși 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Cel mult 50 de imagini odată."
+    },
+    "new_tab_convert_empty": {
+        "message": "Selectați mai întâi un fișier."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Acest fișier nu se potrivește cu conversia aleasă."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Imagine"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Date"
+    },
+    "new_tab_convert_pick": {
+        "message": "Alegeți o conversie"
+    },
+    "new_tab_tools_title": {
+        "message": "Instrumente"
+    },
+    "new_tab_tools_organize": {
+        "message": "Organizare instrumente"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Organizare instrumente"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Trageți pentru ordine · × elimină · adăugați dedesubt · închiderea aplică"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Adaugă din director"
+    },
+    "new_tab_tools_remove": {
+        "message": "Elimină"
+    },
+    "new_tab_tools_empty": {
+        "message": "Niciun instrument încă"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Apăsați Organizare pentru a adăuga"
+    },
+    "new_tab_category_pin": {
+        "message": "Fixează sus"
+    },
+    "new_tab_folder_tip": {
+        "message": "Clic pentru a deschide · apăsați „Organizare” pentru editare"
+    },
+    "new_tab_folder_edit": {
+        "message": "Editează comenzile rapide"
+    },
+    "new_tab_folder_organize": {
+        "message": "Organizare"
+    },
+    "new_tab_folder_done": {
+        "message": "Gata"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Trageți pentru ordine · × mută înapoi acasă · adăugați dedesubt · închiderea aplică"
+    },
+    "new_tab_folder_name": {
+        "message": "Nume dosar"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Nume dosar"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Dosar nou"
+    },
+    "new_tab_folder_add": {
+        "message": "Adaugă"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Adaugă de pe această pagină"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Sau adaugă un link personalizat"
+    },
+    "new_tab_folder_pick": {
+        "message": "Alegeți o comandă rapidă…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Mută înapoi acasă"
+    },
+    "new_tab_add_folder": {
+        "message": "Adaugă dosar"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Trageți o comandă rapidă pe rândul dosarului ca să o puneți înăuntru. Puteți deschide dosarul pe pagina principală și apăsa „Organizare”."
+    },
+    "new_tab_title": {
+        "message": "Filă nouă BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Bună dimineața — gata de explorare"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Bună ziua — păstrează-ți curiozitatea"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Bună seara — găsește ce e important"
+    },
+    "new_tab_greeting_night": {
+        "message": "E noapte târziu, răsfoiește liniștit"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Căutare personalizată"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Implicitul browserului"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Se recunoaște vocea"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Căutarea vocală nu este acceptată"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Scrie ceva..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Marcaje"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Configurare căutare"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Căutare"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Marcaje"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Istoric"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nume"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Pagina principală"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Link de căutare"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Doar utilizatorii VIP pot schimba fundalul"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Această funcție necesită autentificare"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Editare comenzi rapide"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Trageți pe un rând ca să ocupați locul. Rândul inițial se mută cu o poziție înapoi."
+    },
+    "new_tab_setting": {
+        "message": "Setări"
+    },
+    "new_tab_link_edit": {
+        "message": "Editează comenzile rapide"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Schimbă fundalul"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Încarcă fundal"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Adăugare personalizată"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nume"
+    },
+    "new_tab_navigation_url": {
+        "message": "Link"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Adaugă"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Conectați-vă înainte de utilizare"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Numele nu poate fi gol și are cel mult {1} caractere"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Descrierea are cel mult {1} caractere"
+    },
+    "collect_create_folder_first": {
+        "message": "Creați mai întâi cel puțin un dosar de favorite"
+    },
+    "collect_choose_folder_please": {
+        "message": "Alegeți un dosar de favorite"
+    },
+    "collect_successfully": {
+        "message": "Adăugat la favorite"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

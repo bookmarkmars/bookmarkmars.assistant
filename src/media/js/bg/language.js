@@ -25,19 +25,43 @@
             he: "עברית",
             hi: "हिन्दी",
             mx: "Español (México)",
+            pt_BR: "Português (Brasil)",
+            pt_PT: "Português (Portugal)",
+            ms: "Bahasa Melayu",
+            fil: "Filipino",
+            bn: "বাংলা",
+            fa: "فارسی",
+            ro: "Română",
+            cs: "Čeština",
+            sv: "Svenska",
+            el: "Ελληνικά",
+            hu: "Magyar",
+            ur: "اردو",
+            ta: "தமிழ்",
+            te: "తెలుగు",
+            da: "Dansk",
+            fi: "Suomi",
+            no: "Norsk",
+            bg: "Български",
+            sk: "Slovenčina",
+            hr: "Hrvatski",
+            sr: "Српски",
+            lt: "Lietuvių",
+            lv: "Latviešu",
+            et: "Eesti",
+            ca: "Català",
             zh_CN: "中文(简体)",
             zh_TW: "中文(繁體)",
         };
 
-        const rtlLangs = ["ar", "fa", "he"];
-        // Map browser / regional codes to our locale folders
+        const rtlLangs = ["ar", "fa", "he", "ur"];
+        // Map browser / regional codes to our locale folders.
+        // pt_BR and pt_PT are their own folders, not the generic pt folder.
         const aliasLangs = {
             en_US: "en",
             en_GB: "en",
             en_AU: "en",
             en_CA: "en",
-            pt_PT: "pt",
-            pt_BR: "pt",
             es_MX: "mx",
             es_CL: "cl",
             es_419: "es",
@@ -53,9 +77,11 @@
             zh_MO: "zh_TW",
             hi_IN: "hi",
             id_ID: "id",
-            nb: "en",
-            nn: "en",
-            no: "en",
+            nb: "no",
+            nn: "no",
+            nb_NO: "no",
+            nn_NO: "no",
+            no_NO: "no",
         };
         let language = null;
         let langVars = {};

@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Assistent"
+    },
+    "extension_short_name": {
+        "message": "BM Assistent"
+    },
+    "extension_version": {
+        "message": "Version V"
+    },
+    "extension_new_version": {
+        "message": "Ny version V"
+    },
+    "extension_need_upgrade": {
+        "message": "Ny version findes"
+    },
+    "extension_upgrade_address": {
+        "message": "Opdateringsadresse"
+    },
+    "extension_upgrade": {
+        "message": "Ny"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Privatlivsbetingelser"
+    },
+    "extension_ball_reset": {
+        "message": "Nulstil tilkaldekugle"
+    },
+    "extension_ball_not_open": {
+        "message": "Tilkaldekuglen er ikke åbnet. Gå til indstillinger for at åbne den."
+    },
+    "extension_desc": {
+        "message": "Multifunktionelt værktøj til browserbogmærker med lokal og fjernsøgning, manuel og automatisk synkronisering, eksport og import, indstillinger for administrationsfladen, tilføjelse, sletning og redigering af bogmærker samt forskønnelse af den nye fane."
+    },
+    "extension_last_update": {
+        "message": "Senest opdateret {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Skjul tilkaldekuglen midlertidigt"
+    },
+    "header_bookmarks": {
+        "message": "Bogmærker"
+    },
+    "header_toolbox_official": {
+        "message": "Officiel side"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Mine"
+    },
+    "header_toolbox_tool": {
+        "message": "Værktøjer"
+    },
+    "header_toolbox_setting": {
+        "message": "Indstillinger"
+    },
+    "header_search_box_local": {
+        "message": "Lokal"
+    },
+    "header_search_box_server": {
+        "message": "Fjern"
+    },
+    "header_search_box_remote_search": {
+        "message": "Fjernsøgning"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Søg lokalt, {1} bogmærker i alt"
+    },
+    "sidebar_search_no_results": {
+        "message": "Ingen resultater"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Linket er kopieret"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tom mappe"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Ofte brugt ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Rediger"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Flyt"
+    },
+    "sidebar_opreate_add": {
+        "message": "Tilføj"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Opdater"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Ingen bogmærker"
+    },
+    "sidebar_filter": {
+        "message": "Filter"
+    },
+    "sidebar_filter_default": {
+        "message": "Standard"
+    },
+    "sidebar_filter_create": {
+        "message": "Oprettelsestid"
+    },
+    "sidebar_filter_used": {
+        "message": "Seneste besøg"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Besøgshyppighed"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Faldende"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Stigende"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Standard"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Rediger bogmærke"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Rediger katalog"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Rediger adskiller"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Slet bogmærke"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Slet katalog"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Slet adskiller"
+    },
+    "contextmenu_copy": {
+        "message": "Kopiér link"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Tilføj bogmærke"
+    },
+    "contextmenu_add_pin": {
+        "message": "Føj til ofte brugte"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Fjern fra ofte brugte"
+    },
+    "contextmenu_add": {
+        "message": "Tilføj {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Åbn BookmarkMars Assistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Luk BookmarkMars Assistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Åbn og luk assistenten"
+    },
+    "contextmenu_add_website": {
+        "message": "Saml side"
+    },
+    "contextmenu_add_folder": {
+        "message": "Tilføj samling"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Rediger samling"
+    },
+    "overlay_bookmark_title": {
+        "message": "Titel"
+    },
+    "overlay_bookmark_url": {
+        "message": "Link"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Andre oplysninger"
+    },
+    "overlay_cancel": {
+        "message": "Annuller"
+    },
+    "overlay_close": {
+        "message": "Luk"
+    },
+    "overlay_save": {
+        "message": "Gem"
+    },
+    "overlay_delete": {
+        "message": "Slet"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Vil du virkelig åbne alle {1} bogmærker, inklusive bogmærker i undermapper i den valgte mappe?"
+    },
+    "overlay_open_children": {
+        "message": "Åbn alle"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Vil du virkelig åbne alle {1} bogmærker i undermapper?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Skjul fra sidepanelet"
+    },
+    "overlay_label_bookmark": {
+        "message": "Bogmærke"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Bemærk: Nogle links kan give os provision"
+    },
+    "overlay_label_dir": {
+        "message": "Katalog"
+    },
+    "overlay_label_separator": {
+        "message": "Adskiller"
+    },
+    "overlay_add_position": {
+        "message": "Placering"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Indsæt forrest"
+    },
+    "overlay_add_position_append": {
+        "message": "Indsæt bagerst"
+    },
+    "overlay_delete_selected": {
+        "message": "Slet valgte elementer"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Er du sikker på, at du vil slette de valgte elementer? Alle bogmærker i undermapper i den valgte mappe slettes også."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1}-browseren understøtter kun skrivebeskyttet tilstand. Du kan trykke på Ctrl+D for at bogmærke."
+    },
+    "overlay_collect": {
+        "message": "Saml"
+    },
+    "overlay_collect_title": {
+        "message": "Sidetitel"
+    },
+    "overlay_collect_url": {
+        "message": "Link"
+    },
+    "overlay_collect_folder": {
+        "message": "Vælg samling"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Tilføj samling"
+    },
+    "overlay_collect_confirm": {
+        "message": "OK"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Rediger"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Samlingens navn"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Samlingens beskrivelse"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Offentlig (synlig for alle)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privat (kun synlig for dig)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Færdig"
+    },
+    "overlay_add_folder_return": {
+        "message": "Tilbage"
+    },
+    "onboarding_title": {
+        "message": "Sidepanel"
+    },
+    "onboarding_declaration": {
+        "message": "*Erklæring: Denne udvidelse indeholder affilierede links. Klik på dem kan give os provision."
+    },
+    "onboarding_headline": {
+        "message": "Velkommen til BookmarkMars Assistent"
+    },
+    "onboarding_config_size": {
+        "message": "Konfigurer tilkaldekuglens størrelse"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Indstil ny fane"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Vi anbefaler at give tilladelse, så den nye fane bliver smukkere"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Giv ikke tilladelse"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Giv tilladelse"
+    },
+    "onboarding_auth_or": {
+        "message": "eller"
+    },
+    "onboarding_size_tip": {
+        "message": "Vælg tilkaldekuglens størrelse"
+    },
+    "onboarding_finished": {
+        "message": "Begynd at bruge"
+    },
+    "onboarding_moon": {
+        "message": "Magisk måneskin"
+    },
+    "onboarding_water": {
+        "message": "Blide krusninger"
+    },
+    "onboarding_sun": {
+        "message": "Morgensol"
+    },
+    "onboarding_desc": {
+        "message": "Åbn bogmærker fra browserens venstre kant."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Flyt musen til venstre kant for at åbne"
+    },
+    "panel_guide_right": {
+        "message": "Flyt musen til højre kant og klik for at åbne bogmærker."
+    },
+    "panel_guide_left": {
+        "message": "Flyt musen til venstre kant og klik for at åbne bogmærker."
+    },
+    "panel_guide_from": {
+        "message": "Fra {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Klik på <strong>Behold ændringer</strong> for at bruge den nye fane."
+    },
+    "manage_title": {
+        "message": "Administration"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Du har indhold, der ikke er gemt. Er du sikker på, at du vil forlade siden?"
+    },
+    "manage_menu_setting": {
+        "message": "Indstillinger"
+    },
+    "manage_need_login": {
+        "message": "Denne funktion kræver login. Klik her for at logge ind"
+    },
+    "manage_menu_tool": {
+        "message": "Værktøjer"
+    },
+    "manage_menu_ucenter": {
+        "message": "Mine"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Grundlæggende oplysninger"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Udvidelsescenter"
+    },
+    "manage_menu_about": {
+        "message": "Om"
+    },
+    "manage_menu_about_intro": {
+        "message": "Introduktion"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privatliv"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Åbn"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Lille kugle {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Vælg en tilkaldekugle-stil, du kan lide"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Mellemstor kugle {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Stor kugle {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Vi anbefaler at sætte tilkaldekuglen til under 60px og trække den til et hjørne af siden, så du ikke kommer til at røre den, når du besøger websider."
+    },
+    "manage_menu_setting_function": {
+        "message": "Funktioner"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Datasynkronisering"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Enkle funktioner"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Bogmærkesynkronisering synkroniserer dine bogmærker til vores server. Vi ændrer dem ikke og offentliggør dem ikke. Vær opmærksom på dette."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Fordele: Ikke-VIP-medlemmer kan synkronisere {2} gange hver {1}. dag og beholde højst {3} nyeste kopier. VIP-medlemmer kan synkronisere ubegrænset og beholde {4} kopier."
+    },
+    "manage_tool_backup_right": {
+        "message": "Beskrivelse af fordele"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Funktionstilladelse"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Synkroniser bogmærker manuelt"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Klik for at synkronisere"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Synkroniser bogmærker automatisk"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Synkroniseringsresultat"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Mislykkedes"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Denne funktion er kun tilgængelig for VIP-medlemmer"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Du er ikke logget ind. Log venligst ind først."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automatisk synkronisering kræver funktionstilladelse"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Assistent: Du har ikke slået automatisk bogmærkesynkronisering til. Af sikkerhedshensyn anbefaler vi at slå den til!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automatisk synkronisering understøtter kun færre end {1} bogmærker. Synkroniser manuelt."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Denne handling kræver din funktionstilladelse"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Eksporterer bogmærker"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Uploader bogmærker"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Der kan højst synkroniseres {1}M bogmærker"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Bogmærker synkroniseret"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Synkronisering af bogmærker mislykkedes"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Linkkontrol"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import og eksport"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Oplysninger"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Mine bogmærker"
+    },
+    "manage_setting_ball_style": {
+        "message": "Tilkaldekuglens stil"
+    },
+    "manage_setting_ball_size": {
+        "message": "Tilkaldekuglens størrelse"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Vælg åbningsmåde"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Alle måder"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Åbn med tilkaldekugle"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Åbn med tilkaldepanel"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Åbner som standard med sidepanelet. Du kan slå tilkaldekuglen til her, når du har brug for den."
+    },
+    "manage_setting_panel_width": {
+        "message": "Bredde på tilkaldepanelet"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Her kan du vælge en panelbredde, der passer dig, så det er nemmere at åbne assistenten."
+    },
+    "manage_setting_style": {
+        "message": "Stil"
+    },
+    "manage_setting_style_default": {
+        "message": "Standard"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klassisk"
+    },
+    "manage_setting_style_young": {
+        "message": "Frisk"
+    },
+    "manage_setting_style_happy": {
+        "message": "Festlig"
+    },
+    "manage_setting_linkaction": {
+        "message": "Åbning af bogmærke"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Aktuel side"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Ny fane"
+    },
+    "manage_setting_font_family": {
+        "message": "Skrifttype"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Standard"
+    },
+    "manage_save": {
+        "message": "Gem ændringer"
+    },
+    "manage_saved_message": {
+        "message": "Ændringerne er gemt"
+    },
+    "manage_recovery": {
+        "message": "Gendan standard"
+    },
+    "manage_restore_confirm": {
+        "message": "Vil du gendanne standardkonfigurationen?"
+    },
+    "manage_restored_message": {
+        "message": "Konfigurationen er gendannet"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Vælg alle"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Omvend markering"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Du har mere end {1} bogmærker. Kun kataloger vises, og det kan påvirke hastigheden."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Opdater bogmærketræ"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importér bogmærker"
+    },
+    "manage_tool_export": {
+        "message": "Eksportér bogmærker"
+    },
+    "manage_check_powerful": {
+        "message": "Universel kontrol"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Når du gennemser BookmarkMars-webversionen, tjekker assistenten ugyldige links på forhånd, så du undgår at klikke på ugyldigt indhold. Systemet er optimeret og bruger ikke meget ydelse eller båndbredde."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Alle mine bogmærkemapper"
+    },
+    "manage_check_directions": {
+        "message": "Klik på en mappe for at tjekke"
+    },
+    "manage_check_modal_name": {
+        "message": "Tjek-{1}/Referenceresultat"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Omdirigering"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Ugyldig"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Dublet"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tomt katalog"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} bogmærker tjekket i alt"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Opdater valgte"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Ryd valgte"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Ingen resultater"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars Assistent-synkronisering"
+    },
+    "manage_setting_newtab": {
+        "message": "Forskønnet side (tilladelse anbefales)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Giv tilladelse"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Giv ikke tilladelse"
+    },
+    "manage_switch_close_tag": {
+        "message": "Fra"
+    },
+    "manage_switch_open_tag": {
+        "message": "Til"
+    },
+    "manage_setting_language": {
+        "message": "Sprog"
+    },
+    "manage_language_default": {
+        "message": "Følg browseren"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Sikkerhedskopi af besøgsspor i skyen"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Du skal forstå denne funktion fuldt ud. Når den er slået til, sikkerhedskopieres dit besøgsspor i skyen. Disse data offentliggøres ikke. Du bestemmer selv, om du vil tillade det."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Om BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars er en platform til deling af browserbogmærker. Browserbogmærker samler typisk de websteder, som den enkelte finder nyttige, og sorterer dem i kategorier. Ud fra den tanke kan dine egne bogmærker også være nyttige for andre. Om det bliver taget godt imod, er stadig et dristigt forsøg."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Assistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Effektiv bogmærkehåndtering, herunder tilføjelse, sletning og redigering"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Effektiv søgning, der kan finde lokale bogmærker"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Effektiv bogmærkesynkronisering, så dine bogmærker ikke går tabt"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Effektiv eksport og deling af bogmærker, som kan bruges sammen med webstedet"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Effektiv linkkontrol, der tidligt finder ugyldige links"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Offentliggørelse af blokerede webplatforme"
+    },
+    "search_context_menus_title": {
+        "message": "Bogmærkesøgning"
+    },
+    "user_vip_type1": {
+        "message": "Avanceret VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super livstid VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Klik for at blive VIP-medlem"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Klik for at forny VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars kan ikke bruges på denne side"
+    },
+    "not_found_fallback_desc": {
+        "message": "Det kan skyldes browserens egne tilladelsesbegrænsninger, eller at noget webindhold er sat på blokeringslisten."
+    },
+    "more_link": {
+        "message": "Klik for at få mere at vide"
+    },
+    "friendly_suggestion": {
+        "message": "Vi anbefaler kraftigt, at du klikker for at godkende BookmarkMars-forskønningssiden"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Du er ikke logget ind, så personlige oplysninger kan ikke vises"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Klik for at logge ind"
+    },
+    "ucenter_motto_today": {
+        "message": "Du har ret i alt. Det er bare dig, der tager fejl."
+    },
+    "ucenter_welcome": {
+        "message": "Velkommen til BookmarkMars Assistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Registreringstid"
+    },
+    "subscribe_title": {
+        "message": "Lås BookmarkMars Pro op"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» er kun for abonnenter."
+    },
+    "subscribe_desc": {
+        "message": "Efter abonnement kan du bruge alle Pro-funktioner:"
+    },
+    "subscribe_view_plans": {
+        "message": "Se abonnementsplaner"
+    },
+    "subscribe_later": {
+        "message": "Ikke nu"
+    },
+    "subscribe_f_sync": {
+        "message": "Skysynkronisering"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Flere sikkerhedskopier i skyen"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatisk synkronisering"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Brugerdefineret baggrund"
+    },
+    "subscribe_f_convert": {
+        "message": "Filkonvertering"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Linkkontrol"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Eksportér som HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} dage tilbage"
+    },
+    "subscription_free_desc": {
+        "message": "Lås skysynkronisering, automatisk synkronisering, linkkontrol og flere funktioner op."
+    },
+    "subscription_renew": {
+        "message": "Forny"
+    },
+    "subscribe_required": {
+        "message": "Dette er kun for abonnenter. Abonnér for at bruge det."
+    },
+    "subscribe_button": {
+        "message": "Abonnér nu"
+    },
+    "subscription_manage": {
+        "message": "Administrer abonnement"
+    },
+    "ucenter_subscription": {
+        "message": "Abonnementsstatus"
+    },
+    "subscription_free": {
+        "message": "Gratisversion"
+    },
+    "subscription_until": {
+        "message": "Abonneret, gyldigt til {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Livstidsabonnement"
+    },
+    "subscription_all_free": {
+        "message": "Alle funktioner er i øjeblikket gratis"
+    },
+    "ucenter_account_type": {
+        "message": "Kontotype"
+    },
+    "ucenter_open_vip": {
+        "message": "Klik for at få VIP og få fordelene"
+    },
+    "ucenter_greeting": {
+        "message": "Hej, "
+    },
+    "ucenter_logout": {
+        "message": "Log ud"
+    },
+    "network_error": {
+        "message": "Netværket virker ikke, eller serveren har en fejl"
+    },
+    "not_login_notice": {
+        "message": "Ikke logget ind"
+    },
+    "backup_success_notice": {
+        "message": "Assistent: bogmærker synkroniseret automatisk"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Genveje gendannet fra skyen"
+    },
+    "new_tab_memo_title": {
+        "message": "Notat"
+    },
+    "new_tab_memo_hint": {
+        "message": "Klik på en linje for at redigere · Gemmes automatisk"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Skriv en note…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Dagens tanker…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Se senere…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Glem ikke…"
+    },
+    "new_tab_convert_title": {
+        "message": "Filkonvertering"
+    },
+    "new_tab_convert_one": {
+        "message": "Én fil ad gangen, højst 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Du kan vælge flere billeder på én gang. Valgrækkefølgen bliver PDF-sidernes rækkefølge."
+    },
+    "new_tab_convert_choose": {
+        "message": "Vælg fil"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Vælg billeder"
+    },
+    "new_tab_convert_start": {
+        "message": "Start konvertering"
+    },
+    "new_tab_convert_working": {
+        "message": "Konverterer…"
+    },
+    "new_tab_convert_download": {
+        "message": "Download"
+    },
+    "new_tab_convert_login": {
+        "message": "Log ind, før du konverterer filer."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Log ind"
+    },
+    "new_tab_convert_limit": {
+        "message": "Dagens konverteringer er brugt op. ({1} gange om dagen)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Konvertering mislykkedes"
+    },
+    "new_tab_convert_too_big": {
+        "message": "En enkelt fil må ikke overstige 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Højst 50 billeder ad gangen."
+    },
+    "new_tab_convert_empty": {
+        "message": "Vælg først en fil."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Denne fil passer ikke til den valgte konvertering."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Billede"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Data"
+    },
+    "new_tab_convert_pick": {
+        "message": "Vælg en konvertering"
+    },
+    "new_tab_tools_title": {
+        "message": "Værktøjer"
+    },
+    "new_tab_tools_organize": {
+        "message": "Organiser værktøjer"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Organiser værktøjer"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Træk for at sortere · × fjern · tilføj nedenfor · klik luk for at gemme"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Tilføj fra katalog"
+    },
+    "new_tab_tools_remove": {
+        "message": "Fjern"
+    },
+    "new_tab_tools_empty": {
+        "message": "Ingen værktøjer endnu"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Klik på Organiser for at tilføje"
+    },
+    "new_tab_category_pin": {
+        "message": "Fastgør øverst"
+    },
+    "new_tab_folder_tip": {
+        "message": "Klik for at åbne · klik på «Organiser» for at redigere"
+    },
+    "new_tab_folder_edit": {
+        "message": "Rediger genveje"
+    },
+    "new_tab_folder_organize": {
+        "message": "Organiser"
+    },
+    "new_tab_folder_done": {
+        "message": "Færdig"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Træk for at sortere · × flyt tilbage til startsiden · tilføj nedenfor · klik luk for at gemme"
+    },
+    "new_tab_folder_name": {
+        "message": "Mappenavn"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Mappenavn"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Ny mappe"
+    },
+    "new_tab_folder_add": {
+        "message": "Tilføj"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Tilføj fra denne side"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Eller tilføj et brugerdefineret link"
+    },
+    "new_tab_folder_pick": {
+        "message": "Vælg en genvej…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Flyt tilbage til startsiden"
+    },
+    "new_tab_add_folder": {
+        "message": "Tilføj mappe"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Træk en genvej hen på mapperækken for at lægge den i. Du kan også åbne mappen på startsiden og klikke på «Organiser»."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars ny fane"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Godmorgen — klar til at udforske"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "God eftermiddag — bliv ved med at være nysgerrig"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Godaften — find det vigtige"
+    },
+    "new_tab_greeting_night": {
+        "message": "Det er sent, gennemse i ro"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Brugerdefineret søgning"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Browserstandard"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Talegenkendelse i gang"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Stemmesøgning understøttes ikke"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Skriv noget..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Bogmærker"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Søgeindstillinger"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Søgning"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Bogmærker"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Historik"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Navn"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Startside"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Søgelink"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Kun VIP-brugere kan skifte baggrund"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Denne funktion kræver login"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Redigering af genveje"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Træk hen på en række for at tage pladsen; den oprindelige række rykker én plads tilbage."
+    },
+    "new_tab_setting": {
+        "message": "Indstillinger"
+    },
+    "new_tab_link_edit": {
+        "message": "Rediger genveje"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Skift baggrund"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Upload baggrund"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Tilføj brugerdefineret"
+    },
+    "new_tab_navigation_title": {
+        "message": "Navn"
+    },
+    "new_tab_navigation_url": {
+        "message": "Link"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Tilføj"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Log ind før brug"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Navnet må ikke være tomt og højst {1} tegn"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Beskrivelsen må højst være {1} tegn"
+    },
+    "collect_create_folder_first": {
+        "message": "Opret mindst én samling først"
+    },
+    "collect_choose_folder_please": {
+        "message": "Vælg en samling"
+    },
+    "collect_successfully": {
+        "message": "Samlet"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

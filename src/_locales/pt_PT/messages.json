@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Assistente"
+    },
+    "extension_short_name": {
+        "message": "BM Assistente"
+    },
+    "extension_version": {
+        "message": "Versão V"
+    },
+    "extension_new_version": {
+        "message": "Nova versão V"
+    },
+    "extension_need_upgrade": {
+        "message": "Versão nova disponível"
+    },
+    "extension_upgrade_address": {
+        "message": "Endereço da atualização"
+    },
+    "extension_upgrade": {
+        "message": "Novo"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Termos de privacidade"
+    },
+    "extension_ball_reset": {
+        "message": "Repor a bola de invocação"
+    },
+    "extension_ball_not_open": {
+        "message": "A bola de invocação não está ligada. Vá às Definições para a ligar."
+    },
+    "extension_desc": {
+        "message": "Ferramenta multifuncional para gerir marcadores do navegador, com pesquisa local e remota, sincronização manual e automática, exportação e importação, definições da interface de gestão, adição, eliminação e edição de marcadores, embelezamento do novo separador e outras funcionalidades."
+    },
+    "extension_last_update": {
+        "message": "Última atualização a {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Ocultar temporariamente a bola de invocação"
+    },
+    "header_bookmarks": {
+        "message": "Marcadores"
+    },
+    "header_toolbox_official": {
+        "message": "Sítio oficial"
+    },
+    "header_toolbox_ucenter": {
+        "message": "O meu"
+    },
+    "header_toolbox_tool": {
+        "message": "Ferramentas"
+    },
+    "header_toolbox_setting": {
+        "message": "Definições"
+    },
+    "header_search_box_local": {
+        "message": "Local"
+    },
+    "header_search_box_server": {
+        "message": "Remoto"
+    },
+    "header_search_box_remote_search": {
+        "message": "Pesquisa remota"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Pesquisar em {1} marcadores locais"
+    },
+    "sidebar_search_no_results": {
+        "message": "Sem resultados"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Ligação copiada"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Pasta vazia"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Mais usados ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Editar"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Mover"
+    },
+    "sidebar_opreate_add": {
+        "message": "Adicionar"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Atualizar"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Nenhum marcador"
+    },
+    "sidebar_filter": {
+        "message": "Filtrar"
+    },
+    "sidebar_filter_default": {
+        "message": "Predefinição"
+    },
+    "sidebar_filter_create": {
+        "message": "Data de criação"
+    },
+    "sidebar_filter_used": {
+        "message": "Último acesso"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Frequência de acesso"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Descendente"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Ascendente"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Predefinição"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Editar marcador"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Editar diretório"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Editar separador"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Eliminar marcador"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Eliminar diretório"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Eliminar separador"
+    },
+    "contextmenu_copy": {
+        "message": "Copiar ligação"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Adicionar marcador"
+    },
+    "contextmenu_add_pin": {
+        "message": "Adicionar aos mais usados"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Retirar dos mais usados"
+    },
+    "contextmenu_add": {
+        "message": "Adicionar {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Abrir o BookmarkMars Assistente"
+    },
+    "contextmenu_close_helper": {
+        "message": "Fechar o BookmarkMars Assistente"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Abrir e fechar o assistente"
+    },
+    "contextmenu_add_website": {
+        "message": "Guardar página"
+    },
+    "contextmenu_add_folder": {
+        "message": "Adicionar coleção"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Editar coleção"
+    },
+    "overlay_bookmark_title": {
+        "message": "Título"
+    },
+    "overlay_bookmark_url": {
+        "message": "Ligação"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Outras informações"
+    },
+    "overlay_cancel": {
+        "message": "Cancelar"
+    },
+    "overlay_close": {
+        "message": "Fechar"
+    },
+    "overlay_save": {
+        "message": "Guardar"
+    },
+    "overlay_delete": {
+        "message": "Eliminar"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Quer mesmo abrir todos os {1} marcadores, incluindo os das subpastas da pasta selecionada?"
+    },
+    "overlay_open_children": {
+        "message": "Abrir tudo"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Quer mesmo abrir todos os {1} marcadores das subpastas?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Ocultar da barra lateral"
+    },
+    "overlay_label_bookmark": {
+        "message": "Marcador"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Nota: algumas ligações podem gerar-nos comissão"
+    },
+    "overlay_label_dir": {
+        "message": "Diretório"
+    },
+    "overlay_label_separator": {
+        "message": "Separador"
+    },
+    "overlay_add_position": {
+        "message": "Posição"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Inserir no início"
+    },
+    "overlay_add_position_append": {
+        "message": "Inserir no final"
+    },
+    "overlay_delete_selected": {
+        "message": "Eliminar itens selecionados"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Tem a certeza de que quer eliminar os itens selecionados? Todos os marcadores das subpastas da pasta selecionada também serão eliminados."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "O navegador {1} apenas suporta o modo só de leitura. Pode premir Ctrl+D para guardar."
+    },
+    "overlay_collect": {
+        "message": "Guardar"
+    },
+    "overlay_collect_title": {
+        "message": "Título da página"
+    },
+    "overlay_collect_url": {
+        "message": "Ligação"
+    },
+    "overlay_collect_folder": {
+        "message": "Escolher coleção"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Adicionar coleção"
+    },
+    "overlay_collect_confirm": {
+        "message": "Confirmar"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Editar"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Nome da coleção"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Descrição da coleção"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Público (visível para toda a gente)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privado (visível apenas para si)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Concluído"
+    },
+    "overlay_add_folder_return": {
+        "message": "Voltar"
+    },
+    "onboarding_title": {
+        "message": "Painel lateral"
+    },
+    "onboarding_declaration": {
+        "message": "*Aviso: esta extensão contém ligações de afiliados. Clicar nestas ligações pode gerar-nos comissão."
+    },
+    "onboarding_headline": {
+        "message": "Bem-vindo ao BookmarkMars Assistente"
+    },
+    "onboarding_config_size": {
+        "message": "Definir o tamanho da bola de invocação"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Definir o novo separador"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Convém autorizar: o novo separador fica mais bonito"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Não autorizar"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Autorizar"
+    },
+    "onboarding_auth_or": {
+        "message": "ou"
+    },
+    "onboarding_size_tip": {
+        "message": "Escolha o tamanho da bola de invocação"
+    },
+    "onboarding_finished": {
+        "message": "Começar a experimentar"
+    },
+    "onboarding_moon": {
+        "message": "Luar mágico"
+    },
+    "onboarding_water": {
+        "message": "Ondulação suave"
+    },
+    "onboarding_sun": {
+        "message": "Sol da manhã"
+    },
+    "onboarding_desc": {
+        "message": "Abra os marcadores pela margem esquerda do navegador."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Mova o rato até à margem esquerda para abrir"
+    },
+    "panel_guide_right": {
+        "message": "Mova o rato até à margem direita e clique para abrir os marcadores."
+    },
+    "panel_guide_left": {
+        "message": "Mova o rato até à margem esquerda e clique para abrir os marcadores."
+    },
+    "panel_guide_from": {
+        "message": "De {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Clique em <strong>Manter alterações</strong> para utilizar o novo separador."
+    },
+    "manage_title": {
+        "message": "Gerir"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Tem conteúdo não guardado. Tem a certeza de que quer sair?"
+    },
+    "manage_menu_setting": {
+        "message": "Definições"
+    },
+    "manage_need_login": {
+        "message": "Esta funcionalidade exige que inicie sessão. Clique aqui para iniciar sessão"
+    },
+    "manage_menu_tool": {
+        "message": "Ferramentas"
+    },
+    "manage_menu_ucenter": {
+        "message": "O meu"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Informações básicas"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Centro de plugins"
+    },
+    "manage_menu_about": {
+        "message": "Sobre"
+    },
+    "manage_menu_about_intro": {
+        "message": "Introdução"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privacidade"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Abrir"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Bola pequena {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Escolha um estilo de bola de invocação de que goste"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Bola média {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Bola grande {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Sugerimos que deixe a bola de invocação abaixo de 60px e a arraste para um canto do ecrã, para evitar toques acidentais ao visitar páginas."
+    },
+    "manage_menu_setting_function": {
+        "message": "Funcionalidades"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Sincronização de dados"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Funcionalidades simples"
+    },
+    "manage_tool_backup_desc": {
+        "message": "A sincronização envia os seus marcadores para os nossos servidores. Não os alteraremos nem os publicaremos. Tenha isto em conta."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Vantagens: quem não é membro VIP pode sincronizar {2} vezes a cada {1} dias e manter no máximo {3} cópias mais recentes. Os membros VIP não têm limite de vezes e podem manter {4} cópias."
+    },
+    "manage_tool_backup_right": {
+        "message": "Detalhes das vantagens"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Autorização da funcionalidade"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Sincronizar marcadores manualmente"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Clique para sincronizar"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Sincronizar marcadores automaticamente"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Resultado da sincronização"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Falhou"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Só membros VIP podem utilizar esta funcionalidade"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Detetámos que não iniciou sessão. Inicie sessão primeiro."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "A sincronização automática precisa da autorização da funcionalidade"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Assistente: não ativou a sincronização automática de marcadores. Para a sua segurança, recomendamos que a ative!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "A sincronização automática só suporta menos de {1} marcadores. Sincronize manualmente."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Precisa de autorizar a funcionalidade para fazer isto"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "A exportar marcadores"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "A carregar marcadores"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "O máximo para sincronizar é {1}M de marcadores"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Marcadores sincronizados"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Falha ao sincronizar marcadores"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Verificar ligações"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Importar e exportar"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informações"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Os meus marcadores"
+    },
+    "manage_setting_ball_style": {
+        "message": "Estilo da bola de invocação"
+    },
+    "manage_setting_ball_size": {
+        "message": "Tamanho da bola de invocação"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Escolher como abrir"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Todos os modos"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Abrir pela bola de invocação"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Abrir pelo painel de invocação"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Por predefinição, abre pelo painel lateral. Se precisar, pode ligar a bola de invocação aqui."
+    },
+    "manage_setting_panel_width": {
+        "message": "Largura do painel de invocação"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Aqui pode escolher uma largura do painel de invocação que facilite abrir o assistente."
+    },
+    "manage_setting_style": {
+        "message": "Estilo"
+    },
+    "manage_setting_style_default": {
+        "message": "Predefinição"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Clássico"
+    },
+    "manage_setting_style_young": {
+        "message": "Fresco"
+    },
+    "manage_setting_style_happy": {
+        "message": "Festivo"
+    },
+    "manage_setting_linkaction": {
+        "message": "Abertura do marcador"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Página atual"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Novo separador"
+    },
+    "manage_setting_font_family": {
+        "message": "Tipo de letra"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Predefinição"
+    },
+    "manage_save": {
+        "message": "Guardar alterações"
+    },
+    "manage_saved_message": {
+        "message": "Alterações guardadas"
+    },
+    "manage_recovery": {
+        "message": "Repor predefinição"
+    },
+    "manage_restore_confirm": {
+        "message": "Repor as definições predefinidas?"
+    },
+    "manage_restored_message": {
+        "message": "Definições repostas"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Selecionar tudo"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Inverter seleção"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Tem mais de {1} marcadores. Só os diretórios serão mostrados, e a velocidade pode ser afetada."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Atualizar a árvore de marcadores"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importar marcadores"
+    },
+    "manage_tool_export": {
+        "message": "Exportar marcadores"
+    },
+    "manage_check_powerful": {
+        "message": "Verificação universal"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Ao utilizar a versão web do BookmarkMars, o assistente verifica antes as ligações inválidas, para não clicar em conteúdo inútil. O sistema foi otimizado e não gasta muito desempenho nem largura de banda."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Todas as minhas pastas de marcadores"
+    },
+    "manage_check_directions": {
+        "message": "Clique na pasta para verificar"
+    },
+    "manage_check_modal_name": {
+        "message": "Verificação-{1}/resultado de referência"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Reencaminhado"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Inativo"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Repetido"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Diretório vazio"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} marcadores verificados no total"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Atualizar selecionados"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Eliminar selecionados"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Sem resultados"
+    },
+    "manage_tool_backup_name": {
+        "message": "Sincronização do BookmarkMars Assistente"
+    },
+    "manage_setting_newtab": {
+        "message": "Página embelezada (recomendamos autorizar)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Autorizar"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Não autorizar"
+    },
+    "manage_switch_close_tag": {
+        "message": "Desativado"
+    },
+    "manage_switch_open_tag": {
+        "message": "Ativado"
+    },
+    "manage_setting_language": {
+        "message": "Idioma"
+    },
+    "manage_language_default": {
+        "message": "Seguir o navegador"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Cópia de segurança na nuvem do histórico de visitas"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Deve compreender bem esta funcionalidade. Ao ativá-la, o seu histórico de visitas fica numa cópia de segurança na nuvem. Estes dados não serão publicados. A decisão é sua."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Sobre o BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "O BookmarkMars é uma plataforma para partilhar marcadores do navegador. Os marcadores costumam reunir sites que cada pessoa considera úteis, organizados por categoria. Por essa lógica, os seus marcadores também podem ser úteis para outras pessoas. Se isto será aceite por todos, ainda é uma tentativa ousada."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Assistente"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Gestão poderosa de marcadores, incluindo adicionar, eliminar e editar"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Pesquisa poderosa, para consultar marcadores locais"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Sincronização poderosa de marcadores, para não os perder"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Exportação e partilha poderosas de marcadores, que podem ser utilizadas em conjunto com o sítio"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Verificação poderosa de ligações, que identifica cedo as ligações inválidas"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Lista pública de plataformas banidas"
+    },
+    "search_context_menus_title": {
+        "message": "Pesquisar marcadores"
+    },
+    "user_vip_type1": {
+        "message": "VIP avançado"
+    },
+    "user_vip_type2": {
+        "message": "Super VIP vitalício"
+    },
+    "user_vip_suggestion": {
+        "message": "Clique para aderir ao VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Clique para renovar o VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "O BookmarkMars não pode ser utilizado nesta página"
+    },
+    "not_found_fallback_desc": {
+        "message": "Isto pode acontecer por limites de permissão do próprio navegador ou porque parte do conteúdo foi colocada na lista de bloqueio."
+    },
+    "more_link": {
+        "message": "Clique para saber mais"
+    },
+    "friendly_suggestion": {
+        "message": "Recomendamos vivamente que autorize a página embelezada do BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Ainda não iniciou sessão, por isso não é possível mostrar as suas informações pessoais."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Clique para iniciar sessão"
+    },
+    "ucenter_motto_today": {
+        "message": "Tens razão em tudo. Afinal, quem te deixaria estar errado?"
+    },
+    "ucenter_welcome": {
+        "message": "Bem-vindo ao BookmarkMars Assistente"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Tempo de registo"
+    },
+    "subscribe_title": {
+        "message": "Desbloqueie o BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» é uma funcionalidade exclusiva para subscritores."
+    },
+    "subscribe_desc": {
+        "message": "Subscreva para desfrutar de todas as funcionalidades Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Ver planos de subscrição"
+    },
+    "subscribe_later": {
+        "message": "Não preciso agora"
+    },
+    "subscribe_f_sync": {
+        "message": "Sincronização na nuvem"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Mais cópias de segurança na nuvem"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Sincronização automática"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Fundo de ecrã personalizado"
+    },
+    "subscribe_f_convert": {
+        "message": "Conversão de ficheiros"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Verificação de ligações"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Exportar como HTML"
+    },
+    "subscription_days_left": {
+        "message": "Faltam {1} dias"
+    },
+    "subscription_free_desc": {
+        "message": "Desbloqueie a sincronização na nuvem, a sincronização automática, a verificação de ligações e mais."
+    },
+    "subscription_renew": {
+        "message": "Renovar"
+    },
+    "subscribe_required": {
+        "message": "Esta funcionalidade é exclusiva para subscritores. Subscreva para utilizar."
+    },
+    "subscribe_button": {
+        "message": "Subscrever agora"
+    },
+    "subscription_manage": {
+        "message": "Gerir subscrição"
+    },
+    "ucenter_subscription": {
+        "message": "Estado da subscrição"
+    },
+    "subscription_free": {
+        "message": "Versão gratuita"
+    },
+    "subscription_until": {
+        "message": "Subscrito, válido até {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Subscrição vitalícia"
+    },
+    "subscription_all_free": {
+        "message": "De momento, todas as funcionalidades estão gratuitas"
+    },
+    "ucenter_account_type": {
+        "message": "Tipo de conta"
+    },
+    "ucenter_open_vip": {
+        "message": "Clique para ativar o VIP e desfrutar dos privilégios"
+    },
+    "ucenter_greeting": {
+        "message": "Hi,"
+    },
+    "ucenter_logout": {
+        "message": "Terminar sessão"
+    },
+    "network_error": {
+        "message": "Sem rede ou avaria no servidor"
+    },
+    "not_login_notice": {
+        "message": "Sessão não iniciada"
+    },
+    "backup_success_notice": {
+        "message": "Assistente: marcadores sincronizados automaticamente"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Atalhos repostos a partir da nuvem"
+    },
+    "new_tab_memo_title": {
+        "message": "Notas"
+    },
+    "new_tab_memo_hint": {
+        "message": "Clique numa linha para editar · gravação automática"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Escreva uma nota…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Ideia de hoje…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Ver depois…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Não te esqueças…"
+    },
+    "new_tab_convert_title": {
+        "message": "Conversão de ficheiros"
+    },
+    "new_tab_convert_one": {
+        "message": "Um ficheiro de cada vez, com no máximo 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Pode escolher várias imagens de uma vez. A ordem da escolha é a ordem das páginas do PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Escolher ficheiro"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Escolher imagens"
+    },
+    "new_tab_convert_start": {
+        "message": "Iniciar conversão"
+    },
+    "new_tab_convert_working": {
+        "message": "A converter…"
+    },
+    "new_tab_convert_download": {
+        "message": "Descarregar"
+    },
+    "new_tab_convert_login": {
+        "message": "Inicie sessão primeiro e só depois converta o ficheiro."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Iniciar sessão"
+    },
+    "new_tab_convert_limit": {
+        "message": "As conversões de hoje esgotaram-se. ({1} vezes por dia)"
+    },
+    "new_tab_convert_failed": {
+        "message": "A conversão falhou"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Cada ficheiro não pode ultrapassar 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "No máximo 50 imagens de cada vez."
+    },
+    "new_tab_convert_empty": {
+        "message": "Escolha primeiro um ficheiro."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Este ficheiro não corresponde à conversão escolhida."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Imagem"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Dados"
+    },
+    "new_tab_convert_pick": {
+        "message": "Escolha uma conversão"
+    },
+    "new_tab_tools_title": {
+        "message": "Ferramentas"
+    },
+    "new_tab_tools_organize": {
+        "message": "Organizar ferramentas"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Organizar ferramentas"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Arraste para ordenar · × remover · adicione abaixo · clique em Fechar para aplicar"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Adicionar a partir do diretório"
+    },
+    "new_tab_tools_remove": {
+        "message": "Remover"
+    },
+    "new_tab_tools_empty": {
+        "message": "Sem ferramentas por agora"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Clique em Organizar para adicionar"
+    },
+    "new_tab_category_pin": {
+        "message": "Afixar no topo"
+    },
+    "new_tab_folder_tip": {
+        "message": "Clique para abrir · clique em Organizar para editar"
+    },
+    "new_tab_folder_edit": {
+        "message": "Editar atalhos"
+    },
+    "new_tab_folder_organize": {
+        "message": "Organizar"
+    },
+    "new_tab_folder_done": {
+        "message": "Concluído"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Arraste para ordenar · × voltar à página principal · adicione abaixo · clique em Fechar para aplicar"
+    },
+    "new_tab_folder_name": {
+        "message": "Nome da pasta"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Nome da pasta"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Nova pasta"
+    },
+    "new_tab_folder_add": {
+        "message": "Adicionar"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Adicionar desta página"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Ou adicionar uma ligação personalizada"
+    },
+    "new_tab_folder_pick": {
+        "message": "Escolha um atalho…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Voltar à página principal"
+    },
+    "new_tab_add_folder": {
+        "message": "Adicionar pasta"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Arraste o atalho até à linha da pasta para o colocar dentro. Na página principal, também pode abrir a pasta e clicar em Organizar."
+    },
+    "new_tab_title": {
+        "message": "Novo separador do BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Bom dia — pronto a explorar"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Boa tarde — mantenha a curiosidade"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Boa noite — encontre o que importa"
+    },
+    "new_tab_greeting_night": {
+        "message": "É tarde — navegue em sossego"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Pesquisa personalizada"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Predefinição do navegador"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "A reconhecer a voz"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Pesquisa por voz não suportada"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Escreva algo..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Marcadores"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Configuração da pesquisa"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Pesquisa"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Marcadores"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Histórico"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nome"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Página principal"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Ligação da consulta"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Só os utilizadores VIP podem mudar o fundo do ecrã"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Inicie sessão para utilizar esta funcionalidade"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Edição de atalhos"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Arraste para uma linha para ocupar esse lugar. A linha que estava ali recua uma posição."
+    },
+    "new_tab_setting": {
+        "message": "Definições"
+    },
+    "new_tab_link_edit": {
+        "message": "Editar atalhos"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Mudar o fundo"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Carregar fundo"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Adição personalizada"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nome"
+    },
+    "new_tab_navigation_url": {
+        "message": "Ligação"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Adicionar"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Inicie sessão antes de utilizar"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "O nome não pode ficar vazio e aceita no máximo {1} caracteres"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "A descrição aceita no máximo {1} caracteres"
+    },
+    "collect_create_folder_first": {
+        "message": "Crie primeiro pelo menos uma coleção"
+    },
+    "collect_choose_folder_please": {
+        "message": "Escolha uma coleção"
+    },
+    "collect_successfully": {
+        "message": "Guardado com sucesso"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

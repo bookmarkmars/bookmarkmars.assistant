@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars assistent"
+    },
+    "extension_short_name": {
+        "message": "BM assistent"
+    },
+    "extension_version": {
+        "message": "Versió V"
+    },
+    "extension_new_version": {
+        "message": "Versió nova V"
+    },
+    "extension_need_upgrade": {
+        "message": "Hi ha una versió nova"
+    },
+    "extension_upgrade_address": {
+        "message": "Adreça d'actualització"
+    },
+    "extension_upgrade": {
+        "message": "Nou"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Condicions de privadesa"
+    },
+    "extension_ball_reset": {
+        "message": "Restableix la bola d'invocació"
+    },
+    "extension_ball_not_open": {
+        "message": "La bola d'invocació no està activada. Aneu a la configuració per activar-la"
+    },
+    "extension_desc": {
+        "message": "Eina multifunció per gestionar les adreces d'interès del navegador: cerca local i remota, sincronització manual i automàtica, exportació i importació, configuració de la interfície de gestió, afegir, suprimir i modificar adreces d'interès, embelliment de la pestanya nova i altres funcions"
+    },
+    "extension_last_update": {
+        "message": "Darrera actualització: {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Amaga temporalment la bola d'invocació"
+    },
+    "header_bookmarks": {
+        "message": "Adreces d'interès"
+    },
+    "header_toolbox_official": {
+        "message": "Lloc oficial"
+    },
+    "header_toolbox_ucenter": {
+        "message": "El meu"
+    },
+    "header_toolbox_tool": {
+        "message": "Eines"
+    },
+    "header_toolbox_setting": {
+        "message": "Configuració"
+    },
+    "header_search_box_local": {
+        "message": "Local"
+    },
+    "header_search_box_server": {
+        "message": "Remota"
+    },
+    "header_search_box_remote_search": {
+        "message": "Cerca remota"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Cerca en local, {1} adreces d'interès en total"
+    },
+    "sidebar_search_no_results": {
+        "message": "Cap resultat"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "L'enllaç s'ha copiat"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Carpeta buida"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Usat sovint ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Edita"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Mou"
+    },
+    "sidebar_opreate_add": {
+        "message": "Afegeix"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Actualitza"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "No hi ha adreces d'interès"
+    },
+    "sidebar_filter": {
+        "message": "Filtre"
+    },
+    "sidebar_filter_default": {
+        "message": "Per defecte"
+    },
+    "sidebar_filter_create": {
+        "message": "Data de creació"
+    },
+    "sidebar_filter_used": {
+        "message": "Darrera visita"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Freqüència de visites"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Descendent"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Ascendent"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Per defecte"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Edita l'adreça d'interès"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Edita el directori"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Edita el separador"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Suprimeix l'adreça d'interès"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Suprimeix el directori"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Suprimeix el separador"
+    },
+    "contextmenu_copy": {
+        "message": "Copia l'enllaç"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Afegeix una adreça d'interès"
+    },
+    "contextmenu_add_pin": {
+        "message": "Afegeix als més usats"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Treu dels més usats"
+    },
+    "contextmenu_add": {
+        "message": "Afegeix {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Obre BookmarkMars assistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Tanca BookmarkMars assistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Obre o tanca l'assistent"
+    },
+    "contextmenu_add_website": {
+        "message": "Afegeix la pàgina als preferits"
+    },
+    "contextmenu_add_folder": {
+        "message": "Afegeix una carpeta de preferits"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Edita la carpeta de preferits"
+    },
+    "overlay_bookmark_title": {
+        "message": "Títol"
+    },
+    "overlay_bookmark_url": {
+        "message": "Enllaç"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Altra informació"
+    },
+    "overlay_cancel": {
+        "message": "Cancel·la"
+    },
+    "overlay_close": {
+        "message": "Tanca"
+    },
+    "overlay_save": {
+        "message": "Desa"
+    },
+    "overlay_delete": {
+        "message": "Suprimeix"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Segur que voleu obrir totes les {1} adreces d'interès, incloses les de les subcarpetes de la carpeta seleccionada?"
+    },
+    "overlay_open_children": {
+        "message": "Obre-ho tot"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Segur que voleu obrir totes les {1} adreces d'interès de les subcarpetes?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Amaga de la barra lateral"
+    },
+    "overlay_label_bookmark": {
+        "message": "Adreça d'interès"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Tingueu en compte: alguns enllaços ens poden aportar una comissió"
+    },
+    "overlay_label_dir": {
+        "message": "Directori"
+    },
+    "overlay_label_separator": {
+        "message": "Separador"
+    },
+    "overlay_add_position": {
+        "message": "Posició"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Insereix al principi"
+    },
+    "overlay_add_position_append": {
+        "message": "Insereix al final"
+    },
+    "overlay_delete_selected": {
+        "message": "Suprimeix els elements seleccionats"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Segur que voleu suprimir els elements seleccionats? També se suprimiran totes les adreces d'interès de les subcarpetes de les carpetes seleccionades."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "El navegador {1} només admet el mode de només lectura. Podeu desar amb Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Preferit"
+    },
+    "overlay_collect_title": {
+        "message": "Títol de la pàgina"
+    },
+    "overlay_collect_url": {
+        "message": "Enllaç"
+    },
+    "overlay_collect_folder": {
+        "message": "Trieu una carpeta de preferits"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Afegeix una carpeta de preferits"
+    },
+    "overlay_collect_confirm": {
+        "message": "D'acord"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Edita"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Nom de la carpeta de preferits"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Descripció de la carpeta de preferits"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Públic (visible per a tothom)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privat (visible només per a mi)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Fet"
+    },
+    "overlay_add_folder_return": {
+        "message": "Enrere"
+    },
+    "onboarding_title": {
+        "message": "Panell lateral"
+    },
+    "onboarding_declaration": {
+        "message": "*Avís: aquesta extensió conté enllaços d'afiliació. En fer-hi clic podem rebre una comissió"
+    },
+    "onboarding_headline": {
+        "message": "Us donem la benvinguda a BookmarkMars assistent"
+    },
+    "onboarding_config_size": {
+        "message": "Configureu la mida de la bola d'invocació"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Configureu la pestanya nova"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Us recomanem autoritzar-ho: la pestanya nova serà més bonica"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "No autoritzis"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Autoritza"
+    },
+    "onboarding_auth_or": {
+        "message": "o"
+    },
+    "onboarding_size_tip": {
+        "message": "Trieu la mida de la bola d'invocació"
+    },
+    "onboarding_finished": {
+        "message": "Comença"
+    },
+    "onboarding_moon": {
+        "message": "Clar de lluna màgic"
+    },
+    "onboarding_water": {
+        "message": "Onades suaus"
+    },
+    "onboarding_sun": {
+        "message": "Llum del matí"
+    },
+    "onboarding_desc": {
+        "message": "Obriu les adreces d'interès des de la vora esquerra del navegador."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Moveu el ratolí a la vora esquerra per obrir"
+    },
+    "panel_guide_right": {
+        "message": "Moveu el ratolí a la vora dreta i feu clic per obrir les adreces d'interès."
+    },
+    "panel_guide_left": {
+        "message": "Moveu el ratolí a la vora esquerra i feu clic per obrir les adreces d'interès."
+    },
+    "panel_guide_from": {
+        "message": "De {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Feu clic a <strong>«Conserva els canvis»</strong> per utilitzar la pestanya nova."
+    },
+    "manage_title": {
+        "message": "Gestió"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Teniu contingut sense desar. Segur que voleu sortir?"
+    },
+    "manage_menu_setting": {
+        "message": "Configuració"
+    },
+    "manage_need_login": {
+        "message": "Aquesta funció requereix iniciar la sessió. Feu clic per iniciar-la"
+    },
+    "manage_menu_tool": {
+        "message": "Eines"
+    },
+    "manage_menu_ucenter": {
+        "message": "El meu"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Informació bàsica"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Centre de complements"
+    },
+    "manage_menu_about": {
+        "message": "Quant a"
+    },
+    "manage_menu_about_intro": {
+        "message": "Introducció"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privadesa"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Obre"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Bola petita {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Trieu un estil de bola d'invocació que us agradi"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Bola mitjana {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Bola gran {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Us recomanem configurar la bola d'invocació per sota de 60px i arrossegar-la a una cantonada de la pàgina, per no tocar-la sense voler en visitar pàgines web"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funcions"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Sincronització de dades"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Funcions senzilles"
+    },
+    "manage_tool_backup_desc": {
+        "message": "La sincronització d'adreces d'interès envia les vostres adreces als nostres servidors. No les modificarem ni les publicarem. Tingueu-ho present"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Avantatges: els usuaris que no són VIP poden sincronitzar {2} vegades cada {1} dies i conservar com a màxim {3} còpies més recents. Els membres VIP no tenen límit de vegades i poden conservar {4} còpies"
+    },
+    "manage_tool_backup_right": {
+        "message": "Descripció dels avantatges"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Autorització de la funció"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Sincronització manual d'adreces d'interès"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Feu clic per sincronitzar"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Sincronització automàtica d'adreces d'interès"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Resultat de la sincronització"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Ha fallat"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Aquesta funció només està disponible per als membres VIP"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "No heu iniciat la sessió. Inicieu-la primer"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "La sincronització automàtica requereix l'autorització de la funció"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars assistent: no heu activat la sincronització automàtica d'adreces d'interès. Per seguretat, us recomanem activar-la!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "La sincronització automàtica només admet menys de {1} adreces d'interès. Sincronitzeu manualment"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Aquesta acció requereix la vostra autorització de la funció"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "S'estan exportant les adreces d'interès"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "S'estan pujant les adreces d'interès"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "La mida màxima de les adreces d'interès que es poden sincronitzar és {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Les adreces d'interès s'han sincronitzat correctament"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "No s'han pogut sincronitzar les adreces d'interès"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Comprovació d'enllaços"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Importació i exportació"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informació"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Les meves adreces d'interès"
+    },
+    "manage_setting_ball_style": {
+        "message": "Estil de la bola d'invocació"
+    },
+    "manage_setting_ball_size": {
+        "message": "Mida de la bola d'invocació"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Trieu la manera d'obrir"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Totes les maneres"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Obre amb la bola d'invocació"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Obre amb el panell d'invocació"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Per defecte s'obre el panell lateral. Quan calgui, podeu activar la bola d'invocació aquí."
+    },
+    "manage_setting_panel_width": {
+        "message": "Configuració de l'amplada del panell d'invocació"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Aquí podeu triar una amplada del panell d'invocació que us vagi bé per obrir l'assistent més fàcilment"
+    },
+    "manage_setting_style": {
+        "message": "Estil"
+    },
+    "manage_setting_style_default": {
+        "message": "Per defecte"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Clàssic"
+    },
+    "manage_setting_style_young": {
+        "message": "Fresc"
+    },
+    "manage_setting_style_happy": {
+        "message": "Festiu"
+    },
+    "manage_setting_linkaction": {
+        "message": "Obertura d'adreces d'interès"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Pàgina actual"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Pestanya nova"
+    },
+    "manage_setting_font_family": {
+        "message": "Configuració del tipus de lletra"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Per defecte"
+    },
+    "manage_save": {
+        "message": "Desa els canvis"
+    },
+    "manage_saved_message": {
+        "message": "Els canvis s'han desat correctament"
+    },
+    "manage_recovery": {
+        "message": "Restaura els valors per defecte"
+    },
+    "manage_restore_confirm": {
+        "message": "Voleu restaurar la configuració per defecte?"
+    },
+    "manage_restored_message": {
+        "message": "La configuració s'ha restaurat correctament"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Selecciona-ho tot"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Inverteix la selecció"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Teniu més de {1} adreces d'interès. Només es mostraran els directoris i això pot alentir el funcionament"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Actualitza l'arbre d'adreces d'interès"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importa adreces d'interès"
+    },
+    "manage_tool_export": {
+        "message": "Exporta adreces d'interès"
+    },
+    "manage_check_powerful": {
+        "message": "Comprovació universal"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Quan navegueu per la versió web de BookmarkMars, l'assistent comprova per endavant tots els enllaços trencats perquè no feu clic en contingut no vàlid. El sistema està optimitzat i no consumirà gaire rendiment ni amplada de banda"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Totes les meves carpetes d'adreces d'interès"
+    },
+    "manage_check_directions": {
+        "message": "Feu clic en una carpeta per comprovar-la"
+    },
+    "manage_check_modal_name": {
+        "message": "Comprovació-{1}/resultats de referència"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Redirecció"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "No vàlid"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Duplicat"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Directori buit"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "S'han comprovat {1} adreces d'interès en total"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Actualitza la selecció"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Esborra la selecció"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Cap resultat"
+    },
+    "manage_tool_backup_name": {
+        "message": "Sincronització de BookmarkMars assistent"
+    },
+    "manage_setting_newtab": {
+        "message": "Pàgina embellida (recomanem autoritzar)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Autoritza"
+    },
+    "manage_setting_newtab_no": {
+        "message": "No autoritzis"
+    },
+    "manage_switch_close_tag": {
+        "message": "Desactiva"
+    },
+    "manage_switch_open_tag": {
+        "message": "Activa"
+    },
+    "manage_setting_language": {
+        "message": "Llengua"
+    },
+    "manage_language_default": {
+        "message": "Segueix el navegador"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Còpia de seguretat al núvol de l'historial de visites"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Heu d'entendre bé aquesta funció. Un cop activada, el vostre historial de visites es desarà com a còpia de seguretat al núvol. Aquestes dades no es publicaran. Decidiu vosaltres si ho permeteu"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Quant a BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars és una plataforma per compartir adreces d'interès del navegador. Les adreces d'interès solen recollir els llocs web que algú considera útils i els classifiquen per categories. Segons aquesta idea, les vostres adreces també poden ser útils per a altres persones. Si la comunitat les acceptarà, encara és un intent agosarat."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars assistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Gestió potent d'adreces d'interès, incloent-hi afegir, suprimir i modificar"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Cerca potent d'adreces d'interès locals"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Sincronització potent d'adreces d'interès perquè no les perdeu"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Exportació i compartició potents d'adreces d'interès, que es poden usar juntament amb el lloc web"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Comprovació potent d'enllaços, que detecta per endavant els enllaços no vàlids"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Publicació de les plataformes de xarxa prohibides"
+    },
+    "search_context_menus_title": {
+        "message": "Cerca d'adreces d'interès"
+    },
+    "user_vip_type1": {
+        "message": "VIP prèmium"
+    },
+    "user_vip_type2": {
+        "message": "VIP super de per vida"
+    },
+    "user_vip_suggestion": {
+        "message": "Feu clic per activar la pertinença VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Feu clic per renovar la pertinença VIP"
+    },
+    "not_found_title": {
+        "message": "404 No s'ha trobat"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars no es pot utilitzar en aquesta pàgina"
+    },
+    "not_found_fallback_desc": {
+        "message": "Això pot ser a causa de les limitacions de permisos del mateix navegador o perquè part del contingut de la pàgina s'ha afegit a la llista negra"
+    },
+    "more_link": {
+        "message": "Feu clic per saber-ne més"
+    },
+    "friendly_suggestion": {
+        "message": "Us recomanem encaridament que feu clic i autoritzeu la pàgina embellida de BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "No heu iniciat la sessió, així que no podem mostrar la informació personal"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Feu clic per iniciar la sessió"
+    },
+    "ucenter_motto_today": {
+        "message": "Tot el que dius és cert — qui diria que t'equivoques"
+    },
+    "ucenter_welcome": {
+        "message": "Us donem la benvinguda a BookmarkMars assistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Temps des del registre"
+    },
+    "subscribe_title": {
+        "message": "Desbloquegeu BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» és una funció exclusiva per a subscriptors."
+    },
+    "subscribe_desc": {
+        "message": "Després de subscriure-us podreu gaudir de totes les funcions Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Consulteu els plans de subscripció"
+    },
+    "subscribe_later": {
+        "message": "Ara no cal"
+    },
+    "subscribe_f_sync": {
+        "message": "Sincronització al núvol"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Més còpies de seguretat al núvol"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Sincronització automàtica"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Fons de pantalla personalitzat"
+    },
+    "subscribe_f_convert": {
+        "message": "Conversió de fitxers"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Comprovació d'enllaços"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Exporta com a HTML"
+    },
+    "subscription_days_left": {
+        "message": "Queden {1} dies"
+    },
+    "subscription_free_desc": {
+        "message": "Desbloquegeu la sincronització al núvol, la sincronització automàtica, la comprovació d'enllaços i altres funcions."
+    },
+    "subscription_renew": {
+        "message": "Renova"
+    },
+    "subscribe_required": {
+        "message": "Aquesta és una funció exclusiva per a subscriptors. Podreu utilitzar-la després de subscriure-us."
+    },
+    "subscribe_button": {
+        "message": "Subscriviu-vos ara"
+    },
+    "subscription_manage": {
+        "message": "Gestiona la subscripció"
+    },
+    "ucenter_subscription": {
+        "message": "Estat de la subscripció"
+    },
+    "subscription_free": {
+        "message": "Versió gratuïta"
+    },
+    "subscription_until": {
+        "message": "Subscrit, vàlid fins al {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Subscripció de per vida"
+    },
+    "subscription_all_free": {
+        "message": "Actualment totes les funcions són gratuïtes"
+    },
+    "ucenter_account_type": {
+        "message": "Tipus de compte"
+    },
+    "ucenter_open_vip": {
+        "message": "Feu clic per activar el VIP i gaudir dels avantatges"
+    },
+    "ucenter_greeting": {
+        "message": "Hola, "
+    },
+    "ucenter_logout": {
+        "message": "Tanca la sessió"
+    },
+    "network_error": {
+        "message": "No hi ha connexió de xarxa o el servidor ha fallat"
+    },
+    "not_login_notice": {
+        "message": "Sense sessió"
+    },
+    "backup_success_notice": {
+        "message": "Assistent: les adreces d'interès s'han sincronitzat automàticament"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Les dreceres s'han restaurat des del núvol"
+    },
+    "new_tab_memo_title": {
+        "message": "Notes"
+    },
+    "new_tab_memo_hint": {
+        "message": "Feu clic en una línia per editar-la · Es desa automàticament"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Una nota ràpida…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "La idea d'avui…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Mira-ho més tard…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "No ho oblidis…"
+    },
+    "new_tab_convert_title": {
+        "message": "Conversió de fitxers"
+    },
+    "new_tab_convert_one": {
+        "message": "Un fitxer cada vegada, no més de 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Podeu seleccionar diverses imatges alhora. L'ordre de selecció és l'ordre de les pàgines del PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Trieu un fitxer"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Trieu imatges"
+    },
+    "new_tab_convert_start": {
+        "message": "Comença la conversió"
+    },
+    "new_tab_convert_working": {
+        "message": "S'està convertint…"
+    },
+    "new_tab_convert_download": {
+        "message": "Baixa"
+    },
+    "new_tab_convert_login": {
+        "message": "Inicieu la sessió abans de convertir fitxers."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Inicia la sessió"
+    },
+    "new_tab_convert_limit": {
+        "message": "S'han esgotat les conversions d'avui. ({1} vegades al dia)"
+    },
+    "new_tab_convert_failed": {
+        "message": "La conversió ha fallat"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Un sol fitxer no pot superar els 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Es poden convertir com a màxim 50 imatges alhora."
+    },
+    "new_tab_convert_empty": {
+        "message": "Primer trieu un fitxer."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Aquest fitxer no coincideix amb la conversió seleccionada."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Imatges"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Dades"
+    },
+    "new_tab_convert_pick": {
+        "message": "Trieu un tipus de conversió"
+    },
+    "new_tab_tools_title": {
+        "message": "Eines"
+    },
+    "new_tab_tools_organize": {
+        "message": "Organitza les eines"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Organitza les eines"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Arrossegueu per ordenar · × elimina · a sota podeu afegir · tanqueu perquè tingui efecte"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Afegeix des del directori"
+    },
+    "new_tab_tools_remove": {
+        "message": "Elimina"
+    },
+    "new_tab_tools_empty": {
+        "message": "Encara no hi ha eines"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Toqueu Organitza per afegir"
+    },
+    "new_tab_category_pin": {
+        "message": "Fixa a dalt"
+    },
+    "new_tab_folder_tip": {
+        "message": "Feu clic per obrir · toqueu «Organitza» per editar"
+    },
+    "new_tab_folder_edit": {
+        "message": "Edita les dreceres"
+    },
+    "new_tab_folder_organize": {
+        "message": "Organitza"
+    },
+    "new_tab_folder_done": {
+        "message": "Fet"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Arrossegueu per ordenar · × torna a l'inici · a sota podeu afegir · tanqueu perquè tingui efecte"
+    },
+    "new_tab_folder_name": {
+        "message": "Nom de la carpeta"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Nom de la carpeta"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Carpeta nova"
+    },
+    "new_tab_folder_add": {
+        "message": "Afegeix"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Afegeix des d'aquesta pàgina"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "O afegiu un enllaç personalitzat"
+    },
+    "new_tab_folder_pick": {
+        "message": "Trieu una drecera…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Torna a l'inici"
+    },
+    "new_tab_add_folder": {
+        "message": "Afegeix una carpeta"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Arrossegueu una drecera a la fila de la carpeta per posar-la-hi. També podeu obrir la carpeta a l'inici i tocar «Organitza»."
+    },
+    "new_tab_title": {
+        "message": "Pestanya nova de BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Bon dia — a punt per explorar"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Bona tarda — manteniu la curiositat"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Bon vespre — trobeu allò que importa"
+    },
+    "new_tab_greeting_night": {
+        "message": "Ja és tard — navegueu amb calma"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Cerca personalitzada"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Per defecte del navegador"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "S'està reconeixent la veu"
+    },
+    "new_tab_speech_search_error": {
+        "message": "La cerca per veu no és compatible"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Escriviu alguna cosa..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Adreces d'interès"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Configuració de la cerca"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Cerca"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Adreces d'interès"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Historial"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nom"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Pàgina d'inici"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Enllaç de la consulta"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Només els usuaris VIP poden canviar el fons de pantalla"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Aquesta funció només es pot utilitzar després d'iniciar la sessió"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Edició de dreceres"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Arrossegueu-ho sobre una fila per ocupar aquell lloc; la fila original es desplaça una posició enrere."
+    },
+    "new_tab_setting": {
+        "message": "Configuració"
+    },
+    "new_tab_link_edit": {
+        "message": "Edita les dreceres"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Canvia el fons"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Puja un fons"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Afegeix personalitzat"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nom"
+    },
+    "new_tab_navigation_url": {
+        "message": "Enllaç"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Afegeix"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Inicieu la sessió abans d'utilitzar-ho"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "El nom no pot ser buit i pot tenir com a màxim {1} caràcters"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "La descripció pot tenir com a màxim {1} caràcters"
+    },
+    "collect_create_folder_first": {
+        "message": "Primer creeu almenys una carpeta de preferits"
+    },
+    "collect_choose_folder_please": {
+        "message": "Trieu una carpeta de preferits"
+    },
+    "collect_successfully": {
+        "message": "S'ha afegit als preferits"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

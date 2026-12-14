@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars సహాయకుడు"
+    },
+    "extension_short_name": {
+        "message": "BM సహాయకుడు"
+    },
+    "extension_version": {
+        "message": "వెర్షన్ V"
+    },
+    "extension_new_version": {
+        "message": "కొత్త వెర్షన్ V"
+    },
+    "extension_need_upgrade": {
+        "message": "కొత్త వెర్షన్ ఉంది"
+    },
+    "extension_upgrade_address": {
+        "message": "నవీకరణ చిరునామా"
+    },
+    "extension_upgrade": {
+        "message": "కొత్తది"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "గోప్యతా నిబంధనలు"
+    },
+    "extension_ball_reset": {
+        "message": "పిలుపు బంతిని రీసెట్ చేయండి"
+    },
+    "extension_ball_not_open": {
+        "message": "పిలుపు బంతి తెరవబడలేదు. తెరవడానికి సెట్టింగ్‌లకు వెళ్లండి."
+    },
+    "extension_desc": {
+        "message": "బహుళ విధుల బ్రౌజర్ బుక్‌మార్క్ నిర్వహణ సాధనం. స్థానిక మరియు రిమోట్ శోధన, మాన్యువల్ మరియు ఆటోమేటిక్ సింక్, ఎగుమతి మరియు దిగుమతి, నిర్వహణ ఇంటర్‌ఫేస్ సెట్టింగ్‌లు, బుక్‌మార్క్‌లను జోడించడం, తొలగించడం, సవరించడం మరియు కొత్త ట్యాబ్ అలంకరణ ఉన్నాయి."
+    },
+    "extension_last_update": {
+        "message": "చివరి నవీకరణ: {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "పిలుపు బంతిని తాత్కాలికంగా దాచండి"
+    },
+    "header_bookmarks": {
+        "message": "బుక్‌మార్క్‌లు"
+    },
+    "header_toolbox_official": {
+        "message": "అధికారిక వెబ్‌సైట్"
+    },
+    "header_toolbox_ucenter": {
+        "message": "నాది"
+    },
+    "header_toolbox_tool": {
+        "message": "సాధనాలు"
+    },
+    "header_toolbox_setting": {
+        "message": "సెట్టింగ్‌లు"
+    },
+    "header_search_box_local": {
+        "message": "స్థానిక"
+    },
+    "header_search_box_server": {
+        "message": "రిమోట్"
+    },
+    "header_search_box_remote_search": {
+        "message": "రిమోట్ శోధన"
+    },
+    "sidebar_search_placeholder": {
+        "message": "స్థానిక శోధన, మొత్తం {1} బుక్‌మార్క్‌లు"
+    },
+    "sidebar_search_no_results": {
+        "message": "ఫలితాలు లేవు"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "లింక్ కాపీ అయింది"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "ఖాళీ ఫోల్డర్"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "తరచుగా ఉపయోగించినవి ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "సవరించు"
+    },
+    "sidebar_opreate_drag": {
+        "message": "తరలించు"
+    },
+    "sidebar_opreate_add": {
+        "message": "జోడించు"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "రిఫ్రెష్ చేయి"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "బుక్‌మార్క్‌లు లేవు"
+    },
+    "sidebar_filter": {
+        "message": "వడపోత"
+    },
+    "sidebar_filter_default": {
+        "message": "డిఫాల్ట్"
+    },
+    "sidebar_filter_create": {
+        "message": "సృష్టించిన సమయం"
+    },
+    "sidebar_filter_used": {
+        "message": "చివరి సందర్శన"
+    },
+    "sidebar_filter_frequency": {
+        "message": "సందర్శన తరచుదనం"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "అవరోహణ"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "ఆరోహణ"
+    },
+    "sidebar_filter_order_default": {
+        "message": "డిఫాల్ట్"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "బుక్‌మార్క్‌ను సవరించు"
+    },
+    "contextmenu_edit_dir": {
+        "message": "డైరెక్టరీని సవరించు"
+    },
+    "contextmenu_edit_separator": {
+        "message": "విభజనను సవరించు"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "బుక్‌మార్క్‌ను తొలగించు"
+    },
+    "contextmenu_delete_dir": {
+        "message": "డైరెక్టరీని తొలగించు"
+    },
+    "contextmenu_delete_separator": {
+        "message": "విభజనను తొలగించు"
+    },
+    "contextmenu_copy": {
+        "message": "లింక్‌ను కాపీ చేయి"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "బుక్‌మార్క్‌ను జోడించు"
+    },
+    "contextmenu_add_pin": {
+        "message": "తరచుగా ఉపయోగించేవాటికి జోడించు"
+    },
+    "contextmenu_add_unpin": {
+        "message": "తరచుగా ఉపయోగించేవాటి నుండి తీసివేయి"
+    },
+    "contextmenu_add": {
+        "message": "{1} జోడించు"
+    },
+    "contextmenu_open_helper": {
+        "message": "BookmarkMars సహాయకుడిని తెరువు"
+    },
+    "contextmenu_close_helper": {
+        "message": "BookmarkMars సహాయకుడిని మూసివేయి"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "సహాయకుడిని తెరువు మరియు మూసివేయి"
+    },
+    "contextmenu_add_website": {
+        "message": "పేజీని సేకరించు"
+    },
+    "contextmenu_add_folder": {
+        "message": "సేకరణను జోడించు"
+    },
+    "contextmenu_edit_folder": {
+        "message": "సేకరణను సవరించు"
+    },
+    "overlay_bookmark_title": {
+        "message": "శీర్షిక"
+    },
+    "overlay_bookmark_url": {
+        "message": "లింక్"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "ఇతర సమాచారం"
+    },
+    "overlay_cancel": {
+        "message": "రద్దు"
+    },
+    "overlay_close": {
+        "message": "మూసివేయి"
+    },
+    "overlay_save": {
+        "message": "సేవ్ చేయి"
+    },
+    "overlay_delete": {
+        "message": "తొలగించు"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "ఎంచుకున్న ఫోల్డర్ ఉపఫోల్డర్‌ల బుక్‌మార్క్‌లతో సహా మొత్తం {1} బుక్‌మార్క్‌లను నిజంగా తెరవాలనుకుంటున్నారా?"
+    },
+    "overlay_open_children": {
+        "message": "అన్నీ తెరువు"
+    },
+    "overlay_confirm_open_children": {
+        "message": "మొత్తం {1} ఉపఫోల్డర్ బుక్‌మార్క్‌లను నిజంగా తెరవాలనుకుంటున్నారా?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "సైడ్‌బార్ నుండి దాచు"
+    },
+    "overlay_label_bookmark": {
+        "message": "బుక్‌మార్క్"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*దయచేసి తెలుసుకోండి: కొన్ని లింక్‌లు మాకు కమీషన్ తీసుకురావచ్చు"
+    },
+    "overlay_label_dir": {
+        "message": "డైరెక్టరీ"
+    },
+    "overlay_label_separator": {
+        "message": "విభజన"
+    },
+    "overlay_add_position": {
+        "message": "స్థానం"
+    },
+    "overlay_add_position_prepend": {
+        "message": "ముందు చొప్పించు"
+    },
+    "overlay_add_position_append": {
+        "message": "చివర చొప్పించు"
+    },
+    "overlay_delete_selected": {
+        "message": "ఎంచుకున్న అంశాలను తొలగించు"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "ఎంచుకున్న అంశాలను నిజంగా తొలగించాలనుకుంటున్నారా? ఎంచుకున్న ఫోల్డర్‌లోని అన్ని ఉపఫోల్డర్ బుక్‌మార్క్‌లు కూడా తొలగించబడతాయి."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1} బ్రౌజర్ చదవడానికి మాత్రమే మోడ్‌కు మద్దతు ఇస్తుంది. Ctrl+D నొక్కి బుక్‌మార్క్ చేయవచ్చు."
+    },
+    "overlay_collect": {
+        "message": "సేకరించు"
+    },
+    "overlay_collect_title": {
+        "message": "పేజీ శీర్షిక"
+    },
+    "overlay_collect_url": {
+        "message": "లింక్"
+    },
+    "overlay_collect_folder": {
+        "message": "సేకరణను ఎంచుకోండి"
+    },
+    "overlay_add_collect_folder": {
+        "message": "సేకరణను జోడించు"
+    },
+    "overlay_collect_confirm": {
+        "message": "సరే"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "సవరించు"
+    },
+    "overlay_collect_folder_title": {
+        "message": "సేకరణ పేరు"
+    },
+    "overlay_collect_folder_description": {
+        "message": "సేకరణ వివరణ"
+    },
+    "overlay_collect_folder_public": {
+        "message": "బహిరంగం (అందరికీ కనిపిస్తుంది)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "అంతరంగికం (మీకు మాత్రమే కనిపిస్తుంది)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "పూర్తయింది"
+    },
+    "overlay_add_folder_return": {
+        "message": "వెనుకకు"
+    },
+    "onboarding_title": {
+        "message": "సైడ్ ప్యానెల్"
+    },
+    "onboarding_declaration": {
+        "message": "*ప్రకటన: ఈ పొడిగింపులో అనుబంధ మార్కెటింగ్ లింక్‌లు ఉన్నాయి. వాటిపై క్లిక్ చేయడం మాకు కమీషన్ తీసుకురావచ్చు."
+    },
+    "onboarding_headline": {
+        "message": "BookmarkMars సహాయకుడికి స్వాగతం"
+    },
+    "onboarding_config_size": {
+        "message": "పిలుపు బంతి పరిమాణాన్ని సెట్ చేయండి"
+    },
+    "onboarding_auth_newtab": {
+        "message": "కొత్త ట్యాబ్‌ను సెట్ చేయండి"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "అనుమతించమని సూచిస్తున్నాం, కొత్త ట్యాబ్ మరింత అందంగా ఉంటుంది"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "అనుమతించవద్దు"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "అనుమతించు"
+    },
+    "onboarding_auth_or": {
+        "message": "లేదా"
+    },
+    "onboarding_size_tip": {
+        "message": "పిలుపు బంతి పరిమాణాన్ని ఎంచుకోండి"
+    },
+    "onboarding_finished": {
+        "message": "అనుభవాన్ని ప్రారంభించండి"
+    },
+    "onboarding_moon": {
+        "message": "మాయా వెన్నెల"
+    },
+    "onboarding_water": {
+        "message": "సున్నితమైన అలలు"
+    },
+    "onboarding_sun": {
+        "message": "ఉదయపు వెలుగు"
+    },
+    "onboarding_desc": {
+        "message": "బ్రౌజర్ ఎడమ అంచు నుండి బుక్‌మార్క్‌లను తెరవండి."
+    },
+    "onboarding_left_side_panel": {
+        "message": "తెరవడానికి మౌస్‌ను ఎడమ అంచుకు తరలించండి"
+    },
+    "panel_guide_right": {
+        "message": "బుక్‌మార్క్‌లను తెరవడానికి మౌస్‌ను కుడి అంచుకు తరలించి క్లిక్ చేయండి."
+    },
+    "panel_guide_left": {
+        "message": "బుక్‌మార్క్‌లను తెరవడానికి మౌస్‌ను ఎడమ అంచుకు తరలించి క్లిక్ చేయండి."
+    },
+    "panel_guide_from": {
+        "message": "{1} నుండి"
+    },
+    "onboarding_noneed_permission": {
+        "message": "కొత్త ట్యాబ్‌ను ఉపయోగించడానికి <strong>మార్పులను ఉంచండి</strong> క్లిక్ చేయండి."
+    },
+    "manage_title": {
+        "message": "నిర్వహణ"
+    },
+    "manage_beforeunload_desc": {
+        "message": "సేవ్ చేయని విషయం ఉంది. నిజంగా వెళ్లిపోవాలనుకుంటున్నారా?"
+    },
+    "manage_menu_setting": {
+        "message": "సెట్టింగ్‌లు"
+    },
+    "manage_need_login": {
+        "message": "ఈ సౌలభ్యానికి లాగిన్ అవసరం. లాగిన్ కావడానికి నన్ను క్లిక్ చేయండి"
+    },
+    "manage_menu_tool": {
+        "message": "సాధనాలు"
+    },
+    "manage_menu_ucenter": {
+        "message": "నాది"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "ప్రాథమిక సమాచారం"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "ప్లగిన్ కేంద్రం"
+    },
+    "manage_menu_about": {
+        "message": "గురించి"
+    },
+    "manage_menu_about_intro": {
+        "message": "పరిచయం"
+    },
+    "manage_menu_about_privacy": {
+        "message": "గోప్యత"
+    },
+    "manage_menu_setting_ball": {
+        "message": "తెరువు"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "చిన్న బంతి {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "మీకు నచ్చిన పిలుపు బంతి శైలిని ఎంచుకోండి"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "మధ్యస్థ బంతి {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "పెద్ద బంతి {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "పిలుపు బంతిని 60px కంటే తక్కువగా సెట్ చేసి పేజీ మూలకు లాగమని సూచిస్తున్నాం, తద్వారా వెబ్‌పేజీలు చూస్తున్నప్పుడు అనుకోకుండా తాకకుండా ఉంటుంది."
+    },
+    "manage_menu_setting_function": {
+        "message": "సౌలభ్యాలు"
+    },
+    "manage_menu_tool_backup": {
+        "message": "డేటా సింక్"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. సరళమైన సౌలభ్యాలు"
+    },
+    "manage_tool_backup_desc": {
+        "message": "బుక్‌మార్క్ సింక్ మీ బుక్‌మార్క్‌లను మా సర్వర్‌కు సింక్ చేస్తుంది. మేము వాటిని మార్చము లేదా బహిరంగం చేయము. దయచేసి తెలుసుకోండి."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "ప్రయోజనాలు: VIP కాని సభ్యులు ప్రతి {1} రోజులకు {2} సార్లు సింక్ చేయవచ్చు, గరిష్టంగా {3} తాజా కాపీలు ఉంచబడతాయి. VIP సభ్యులకు సంఖ్య పరిమితి లేదు, {4} కాపీలు ఉంచవచ్చు."
+    },
+    "manage_tool_backup_right": {
+        "message": "ప్రయోజనాల వివరణ"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. సౌలభ్య అనుమతి"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. బుక్‌మార్క్‌లను మాన్యువల్‌గా సింక్ చేయండి"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "సింక్ చేయడానికి నన్ను క్లిక్ చేయండి"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. బుక్‌మార్క్‌లను స్వయంచాలకంగా సింక్ చేయండి"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. సింక్ ఫలితం"
+    },
+    "manage_tool_backup_fail": {
+        "message": "విఫలమైంది"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "ఈ సౌలభ్యం VIP సభ్యులకు మాత్రమే"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "మీరు లాగిన్ కాలేదు. దయచేసి ముందు లాగిన్ అవ్వండి."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "ఆటోమేటిక్ సింక్‌కు సౌలభ్య అనుమతి అవసరం"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars సహాయకుడు: మీరు బుక్‌మార్క్‌ల ఆటోమేటిక్ సింక్‌ను ప్రారంభించలేదు. భద్రత కోసం దీన్ని ప్రారంభించమని సూచిస్తున్నాం!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "ఆటోమేటిక్ సింక్ {1} కంటే తక్కువ బుక్‌మార్క్‌లకు మాత్రమే మద్దతు ఇస్తుంది. దయచేసి మాన్యువల్‌గా సింక్ చేయండి."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "ఈ చర్యకు మీ సౌలభ్య అనుమతి అవసరం"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "బుక్‌మార్క్‌లు ఎగుమతి అవుతున్నాయి"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "బుక్‌మార్క్‌లు అప్‌లోడ్ అవుతున్నాయి"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "గరిష్టంగా {1}M బుక్‌మార్క్‌లను సింక్ చేయవచ్చు"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "బుక్‌మార్క్‌లు విజయవంతంగా సింక్ అయ్యాయి"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "బుక్‌మార్క్ సింక్ విఫలమైంది"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "లింక్ తనిఖీ"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "దిగుమతి మరియు ఎగుమతి"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "సమాచారం"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "నా బుక్‌మార్క్‌లు"
+    },
+    "manage_setting_ball_style": {
+        "message": "పిలుపు బంతి శైలి"
+    },
+    "manage_setting_ball_size": {
+        "message": "పిలుపు బంతి పరిమాణం"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "తెరిచే విధానాన్ని ఎంచుకోండి"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "అన్ని విధాలు"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "పిలుపు బంతితో తెరువు"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "పిలుపు ప్యానెల్‌తో తెరువు"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "డిఫాల్ట్‌గా సైడ్ ప్యానెల్‌తో తెరుస్తుంది. అవసరమైతే ఇక్కడ పిలుపు బంతిని తెరవవచ్చు."
+    },
+    "manage_setting_panel_width": {
+        "message": "పిలుపు ప్యానెల్ వెడల్పు సెట్టింగ్"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "సహాయకుడిని సులభంగా తెరవడానికి మీకు సరిపోయే పిలుపు ప్యానెల్ వెడల్పును ఇక్కడ ఎంచుకోవచ్చు."
+    },
+    "manage_setting_style": {
+        "message": "శైలి"
+    },
+    "manage_setting_style_default": {
+        "message": "డిఫాల్ట్"
+    },
+    "manage_setting_style_classcial": {
+        "message": "సాంప్రదాయ"
+    },
+    "manage_setting_style_young": {
+        "message": "తాజా"
+    },
+    "manage_setting_style_happy": {
+        "message": "పండుగ"
+    },
+    "manage_setting_linkaction": {
+        "message": "బుక్‌మార్క్ తెరవడం"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "ప్రస్తుత పేజీ"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "కొత్త ట్యాబ్"
+    },
+    "manage_setting_font_family": {
+        "message": "ఫాంట్ సెట్టింగ్"
+    },
+    "manage_setting_font_family_default": {
+        "message": "డిఫాల్ట్"
+    },
+    "manage_save": {
+        "message": "మార్పులను సేవ్ చేయి"
+    },
+    "manage_saved_message": {
+        "message": "మార్పులు విజయవంతంగా సేవ్ అయ్యాయి"
+    },
+    "manage_recovery": {
+        "message": "డిఫాల్ట్‌కు పునరుద్ధరించు"
+    },
+    "manage_restore_confirm": {
+        "message": "డిఫాల్ట్ అమరికను పునరుద్ధరించాలా?"
+    },
+    "manage_restored_message": {
+        "message": "అమరిక విజయవంతంగా పునరుద్ధరించబడింది"
+    },
+    "manage_tool_iexport_all": {
+        "message": "అన్నీ ఎంచుకో"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "ఎంపికను తిప్పు"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "మీ బుక్‌మార్క్‌లు {1} కంటే ఎక్కువ. డైరెక్టరీలు మాత్రమే చూపబడతాయి, ఇది వేగాన్ని ప్రభావితం చేయవచ్చు."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "బుక్‌మార్క్ చెట్టును రిఫ్రెష్ చేయి"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "బుక్‌మార్క్‌లను దిగుమతి చేయి"
+    },
+    "manage_tool_export": {
+        "message": "బుక్‌మార్క్‌లను ఎగుమతి చేయి"
+    },
+    "manage_check_powerful": {
+        "message": "సార్వత్రిక తనిఖీ"
+    },
+    "manage_check_powerful_desc": {
+        "message": "BookmarkMars వెబ్ వెర్షన్‌ను బ్రౌజ్ చేస్తున్నప్పుడు, సహాయకుడు చెల్లని లింక్‌లను ముందుగానే తనిఖీ చేసి చెల్లని విషయంపై క్లిక్ చేయకుండా ఉంచుతాడు. వ్యవస్థ మెరుగుపరచబడింది, పనితీరు మరియు బ్యాండ్‌విడ్త్ ఎక్కువగా వినియోగం కాదు."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "నా అన్ని బుక్‌మార్క్ ఫోల్డర్‌లు"
+    },
+    "manage_check_directions": {
+        "message": "తనిఖీ చేయడానికి ఫోల్డర్‌పై క్లిక్ చేయండి"
+    },
+    "manage_check_modal_name": {
+        "message": "తనిఖీ-{1}/సూచన ఫలితం"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "దారి మళ్లింపు"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "చెల్లనివి"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "నకిలీ"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "ఖాళీ డైరెక్టరీ"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "మొత్తం {1} బుక్‌మార్క్‌లు తనిఖీ చేయబడ్డాయి"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "ఎంచుకున్నవాటిని నవీకరించు"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "ఎంచుకున్నవాటిని తొలగించు"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "ఫలితాలు లేవు"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars సహాయకుడు సింక్"
+    },
+    "manage_setting_newtab": {
+        "message": "అలంకరించిన పేజీ (అనుమతి సిఫార్సు)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "అనుమతించు"
+    },
+    "manage_setting_newtab_no": {
+        "message": "అనుమతించవద్దు"
+    },
+    "manage_switch_close_tag": {
+        "message": "ఆపు"
+    },
+    "manage_switch_open_tag": {
+        "message": "ప్రారంభం"
+    },
+    "manage_setting_language": {
+        "message": "భాష"
+    },
+    "manage_language_default": {
+        "message": "బ్రౌజర్‌ను అనుసరించు"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. సందర్శన జాడ యొక్క క్లౌడ్ బ్యాకప్"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "ఈ సౌలభ్యాన్ని పూర్తిగా అర్థం చేసుకోవాలి. ప్రారంభించిన తర్వాత మీ సందర్శన జాడ క్లౌడ్‌కు బ్యాకప్ అవుతుంది. ఈ డేటా బయట ప్రచురించబడదు. అనుమతించాలా వద్దా మీరే నిర్ణయించుకోండి."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "BookmarkMars గురించి"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars ఒక బ్రౌజర్ బుక్‌మార్క్ పంచుకునే వేదిక. బ్రౌజర్ బుక్‌మార్క్‌లు సాధారణంగా ప్రతి ఒక్కరికి ఉపయోగకరమైన వెబ్‌సైట్‌లను వర్గీకరించి ఉంచుతాయి. ఈ ఆలోచన ప్రకారం, మీ సొంత బుక్‌మార్క్‌లు ఇతరులకు కూడా ఉపయోగపడవచ్చు. ఇది అందరూ అంగీకరిస్తారా అనేది ఇంకా ఒక సాహస ప్రయత్నం."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars సహాయకుడు"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. శక్తివంతమైన బుక్‌మార్క్ నిర్వహణ, జోడించడం, తొలగించడం మరియు సవరించడం సహా"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. శక్తివంతమైన శోధన, స్థానిక బుక్‌మార్క్‌లను వెతకవచ్చు"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. శక్తివంతమైన బుక్‌మార్క్ సింక్, మీ బుక్‌మార్క్‌లు పోకుండా"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. శక్తివంతమైన బుక్‌మార్క్ ఎగుమతి మరియు పంచుకోవడం, వెబ్‌సైట్‌తో కలిపి ఉపయోగించవచ్చు"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. శక్తివంతమైన లింక్ తనిఖీ, చెల్లని లింక్‌లను ముందుగానే గుర్తిస్తుంది"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "నిషేధించిన వెబ్ వేదికల ప్రకటన"
+    },
+    "search_context_menus_title": {
+        "message": "బుక్‌మార్క్ శోధన"
+    },
+    "user_vip_type1": {
+        "message": "అధునాతన VIP"
+    },
+    "user_vip_type2": {
+        "message": "సూపర్ జీవితకాల VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "VIP సభ్యత్వం కోసం నన్ను క్లిక్ చేయండి"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "VIP పునరుద్ధరణ కోసం నన్ను క్లిక్ చేయండి"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars ఈ పేజీలో ఉపయోగించలేం"
+    },
+    "not_found_fallback_desc": {
+        "message": "ఇది బ్రౌజర్ యొక్క స్వంత అనుమతి పరిమితుల వల్ల కావచ్చు, లేదా కొంత వెబ్ విషయం నిషేధ జాబితాలో చేర్చబడి ఉండవచ్చు."
+    },
+    "more_link": {
+        "message": "మరింత తెలుసుకోవడానికి నన్ను క్లిక్ చేయండి"
+    },
+    "friendly_suggestion": {
+        "message": "BookmarkMars అలంకరించిన పేజీకి అనుమతి ఇవ్వడానికి క్లిక్ చేయమని గట్టిగా సూచిస్తున్నాం"
+    },
+    "ucenter_not_login_desc": {
+        "message": "మీరు ఇంకా లాగిన్ కాలేదు, వ్యక్తిగత సమాచారం చూపలేం"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "లాగిన్ కావడానికి నన్ను క్లిక్ చేయండి"
+    },
+    "ucenter_motto_today": {
+        "message": "మీరు చెప్పేదంతా నిజమే; తప్పు మీదే"
+    },
+    "ucenter_welcome": {
+        "message": "BookmarkMars సహాయకుడికి స్వాగతం"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "నమోదు కాలం"
+    },
+    "subscribe_title": {
+        "message": "BookmarkMars Proను తెరవండి"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» చందా ప్రత్యేక సౌలభ్యం."
+    },
+    "subscribe_desc": {
+        "message": "చందా చేసిన తర్వాత అన్ని Pro సౌలభ్యాలు అందుబాటులో ఉంటాయి:"
+    },
+    "subscribe_view_plans": {
+        "message": "చందా ప్రణాళికలను చూడండి"
+    },
+    "subscribe_later": {
+        "message": "ఇప్పుడు అవసరం లేదు"
+    },
+    "subscribe_f_sync": {
+        "message": "క్లౌడ్ సింక్"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "మరిన్ని క్లౌడ్ బ్యాకప్‌లు"
+    },
+    "subscribe_f_autoSync": {
+        "message": "ఆటోమేటిక్ సింక్"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "అనుకూల నేపథ్య చిత్రం"
+    },
+    "subscribe_f_convert": {
+        "message": "ఫైల్ మార్పిడి"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "లింక్ గుర్తింపు"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "HTMLగా ఎగుమతి"
+    },
+    "subscription_days_left": {
+        "message": "{1} రోజులు మిగిలి ఉన్నాయి"
+    },
+    "subscription_free_desc": {
+        "message": "క్లౌడ్ సింక్, ఆటోమేటిక్ సింక్, లింక్ గుర్తింపు వంటి మరిన్ని సౌలభ్యాలను తెరవండి."
+    },
+    "subscription_renew": {
+        "message": "పునరుద్ధరించు"
+    },
+    "subscribe_required": {
+        "message": "ఇది చందా ప్రత్యేక సౌలభ్యం. చందా చేసిన తర్వాత ఉపయోగించవచ్చు."
+    },
+    "subscribe_button": {
+        "message": "ఇప్పుడే చందా చేయండి"
+    },
+    "subscription_manage": {
+        "message": "చందాను నిర్వహించండి"
+    },
+    "ucenter_subscription": {
+        "message": "చందా స్థితి"
+    },
+    "subscription_free": {
+        "message": "ఉచిత వెర్షన్"
+    },
+    "subscription_until": {
+        "message": "చందా చేయబడింది, {1} వరకు చెల్లుతుంది"
+    },
+    "subscription_lifetime": {
+        "message": "జీవితకాల చందా"
+    },
+    "subscription_all_free": {
+        "message": "ప్రస్తుతం అన్ని సౌలభ్యాలు ఉచితంగా అందుబాటులో ఉన్నాయి"
+    },
+    "ucenter_account_type": {
+        "message": "ఖాతా రకం"
+    },
+    "ucenter_open_vip": {
+        "message": "VIP తెరవడానికి నన్ను క్లిక్ చేసి ప్రత్యేక హక్కులు పొందండి"
+    },
+    "ucenter_greeting": {
+        "message": "హాయ్, "
+    },
+    "ucenter_logout": {
+        "message": "లాగ్ అవుట్"
+    },
+    "network_error": {
+        "message": "నెట్‌వర్క్ లేదు లేదా సర్వర్ లోపం"
+    },
+    "not_login_notice": {
+        "message": "లాగిన్ కాలేదు"
+    },
+    "backup_success_notice": {
+        "message": "సహాయకుడు: బుక్‌మార్క్‌లు స్వయంచాలకంగా సింక్ అయ్యాయి"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "సత్వరమార్గాలు క్లౌడ్ నుండి పునరుద్ధరించబడ్డాయి"
+    },
+    "new_tab_memo_title": {
+        "message": "జ్ఞాపిక"
+    },
+    "new_tab_memo_hint": {
+        "message": "సవరించడానికి ఒక పంక్తిపై క్లిక్ చేయండి · స్వయంచాలకంగా సేవ్"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "త్వరగా రాయండి…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "ఈరోజు ఆలోచనలు…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "తర్వాత చూడండి…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "మర్చిపోకండి…"
+    },
+    "new_tab_convert_title": {
+        "message": "ఫైల్ మార్పిడి"
+    },
+    "new_tab_convert_one": {
+        "message": "ఒకసారి ఒక ఫైల్, 10 MB మించకూడదు."
+    },
+    "new_tab_convert_images": {
+        "message": "ఒకేసారి అనేక చిత్రాలను ఎంచుకోవచ్చు. ఎంపిక క్రమమే PDF పేజీల క్రమం."
+    },
+    "new_tab_convert_choose": {
+        "message": "ఫైల్‌ను ఎంచుకోండి"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "చిత్రాలను ఎంచుకోండి"
+    },
+    "new_tab_convert_start": {
+        "message": "మార్పిడి ప్రారంభించండి"
+    },
+    "new_tab_convert_working": {
+        "message": "మారుస్తోంది…"
+    },
+    "new_tab_convert_download": {
+        "message": "దించుకోండి"
+    },
+    "new_tab_convert_login": {
+        "message": "ఫైళ్లను మార్చే ముందు లాగిన్ అవ్వండి."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "లాగిన్"
+    },
+    "new_tab_convert_limit": {
+        "message": "ఈరోజు మార్పిడులు అయిపోయాయి. (ప్రతిరోజు {1} సార్లు)"
+    },
+    "new_tab_convert_failed": {
+        "message": "మార్పిడి విఫలమైంది"
+    },
+    "new_tab_convert_too_big": {
+        "message": "ఒక ఫైల్ 10 MB మించకూడదు."
+    },
+    "new_tab_convert_too_many": {
+        "message": "ఒకసారి గరిష్టంగా 50 చిత్రాలు."
+    },
+    "new_tab_convert_empty": {
+        "message": "ముందు ఫైల్‌ను ఎంచుకోండి."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "ఈ ఫైల్ ఎంచుకున్న మార్పిడికి సరిపోలడం లేదు."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "చిత్రం"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "డేటా"
+    },
+    "new_tab_convert_pick": {
+        "message": "ఒక మార్పిడిని ఎంచుకోండి"
+    },
+    "new_tab_tools_title": {
+        "message": "సాధనాలు"
+    },
+    "new_tab_tools_organize": {
+        "message": "సాధనాలను అమర్చు"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "సాధనాలను అమర్చు"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "లాగి క్రమం మార్చండి · × తీసివేయి · క్రింద జోడించవచ్చు · మూసితే వర్తిస్తుంది"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "డైరెక్టరీ నుండి జోడించు"
+    },
+    "new_tab_tools_remove": {
+        "message": "తీసివేయి"
+    },
+    "new_tab_tools_empty": {
+        "message": "ఇంకా సాధనాలు లేవు"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "జోడించడానికి అమర్చు నొక్కండి"
+    },
+    "new_tab_category_pin": {
+        "message": "పైకి పెట్టు"
+    },
+    "new_tab_folder_tip": {
+        "message": "తెరవడానికి క్లిక్ చేయండి · సవరించడానికి «అమర్చు» నొక్కండి"
+    },
+    "new_tab_folder_edit": {
+        "message": "సత్వరమార్గాలను సవరించు"
+    },
+    "new_tab_folder_organize": {
+        "message": "అమర్చు"
+    },
+    "new_tab_folder_done": {
+        "message": "పూర్తయింది"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "లాగి క్రమం మార్చండి · × మొదటి పేజీకి తరలించు · క్రింద జోడించవచ్చు · మూసితే వర్తిస్తుంది"
+    },
+    "new_tab_folder_name": {
+        "message": "ఫోల్డర్ పేరు"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "ఫోల్డర్ పేరు"
+    },
+    "new_tab_folder_default_name": {
+        "message": "కొత్త ఫోల్డర్"
+    },
+    "new_tab_folder_add": {
+        "message": "జోడించు"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "ఈ పేజీ నుండి జోడించు"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "లేదా అనుకూల లింక్ జోడించండి"
+    },
+    "new_tab_folder_pick": {
+        "message": "ఒక సత్వరమార్గాన్ని ఎంచుకోండి…"
+    },
+    "new_tab_folder_eject": {
+        "message": "మొదటి పేజీకి తరలించు"
+    },
+    "new_tab_add_folder": {
+        "message": "ఫోల్డర్ జోడించు"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "సత్వరమార్గాన్ని ఫోల్డర్ వరుసపై లాగి వేయండి. మొదటి పేజీపై ఫోల్డర్ తెరిచి «అమర్చు» కూడా నొక్కవచ్చు."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars కొత్త ట్యాబ్"
+    },
+    "new_tab_greeting_morning": {
+        "message": "శుభోదయం — అన్వేషించడానికి సిద్ధం"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "శుభ మధ్యాహ్నం — ఆసక్తిని కొనసాగించండి"
+    },
+    "new_tab_greeting_evening": {
+        "message": "శుభ సాయంత్రం — ముఖ్యమైనది కనుగొనండి"
+    },
+    "new_tab_greeting_night": {
+        "message": "రాత్రి గాఢంగా ఉంది, ప్రశాంతంగా చూడండి"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "అనుకూల శోధన"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "బ్రౌజర్ డిఫాల్ట్"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "స్వర గుర్తింపు జరుగుతోంది"
+    },
+    "new_tab_speech_search_error": {
+        "message": "స్వర శోధనకు మద్దతు లేదు"
+    },
+    "new_tab_search_placeholder": {
+        "message": "ఏదైనా టైప్ చేయండి..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "బుక్‌మార్క్‌లు"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "శోధన అమరిక"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "శోధన"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "బుక్‌మార్క్‌లు"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "చరిత్ర"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "పేరు"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "మొదటి పేజీ"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "ప్రశ్న లింక్"
+    },
+    "new_tab_img_change_sug": {
+        "message": "VIP వినియోగదారులు మాత్రమే నేపథ్య చిత్రం మార్చగలరు"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "ఈ సౌలభ్యానికి లాగిన్ అవసరం"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "సత్వరమార్గ సవరణ"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "ఒక వరుసపై లాగితే ఆ స్థానం ఆక్రమించబడుతుంది, అసలు వరుస ఒక స్థానం వెనుకకు జరుగుతుంది."
+    },
+    "new_tab_setting": {
+        "message": "సెట్టింగ్‌లు"
+    },
+    "new_tab_link_edit": {
+        "message": "సత్వరమార్గాలను సవరించు"
+    },
+    "new_tab_bg_server_change": {
+        "message": "నేపథ్యం మార్చు"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "నేపథ్యం అప్‌లోడ్ చేయి"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "అనుకూలంగా జోడించు"
+    },
+    "new_tab_navigation_title": {
+        "message": "పేరు"
+    },
+    "new_tab_navigation_url": {
+        "message": "లింక్"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "జోడించు"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "ఉపయోగించే ముందు లాగిన్ అవ్వండి"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "పేరు ఖాళీగా ఉండకూడదు, గరిష్టంగా {1} అక్షరాలు"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "వివరణ గరిష్టంగా {1} అక్షరాలు"
+    },
+    "collect_create_folder_first": {
+        "message": "ముందు కనీసం ఒక సేకరణను సృష్టించండి"
+    },
+    "collect_choose_folder_please": {
+        "message": "దయచేసి ఒక సేకరణను ఎంచుకోండి"
+    },
+    "collect_successfully": {
+        "message": "సేకరణ విజయవంతమైంది"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

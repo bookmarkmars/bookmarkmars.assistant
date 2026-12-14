@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Assistent"
+    },
+    "extension_short_name": {
+        "message": "BM Assistent"
+    },
+    "extension_version": {
+        "message": "Version V"
+    },
+    "extension_new_version": {
+        "message": "Ny version V"
+    },
+    "extension_need_upgrade": {
+        "message": "Ny version"
+    },
+    "extension_upgrade_address": {
+        "message": "Uppdateringsadress"
+    },
+    "extension_upgrade": {
+        "message": "Ny"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Integritetspolicy"
+    },
+    "extension_ball_reset": {
+        "message": "Återställ åkallningskulan"
+    },
+    "extension_ball_not_open": {
+        "message": "Åkallningskulan är inte öppen. Öppna den i inställningarna"
+    },
+    "extension_desc": {
+        "message": "Multifunktionellt verktyg för hantering av webbläsarbokmärken, med lokal och fjärrsökning, manuell och automatisk synkronisering, export och import, inställningar för administrationsgränssnittet, lägga till, ta bort och ändra bokmärken, utsmyckning av ny flik och andra funktioner"
+    },
+    "extension_last_update": {
+        "message": "Senast uppdaterad {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Dölj åkallningskulan tillfälligt"
+    },
+    "header_bookmarks": {
+        "message": "Bokmärken"
+    },
+    "header_toolbox_official": {
+        "message": "Officiell webb"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Mitt"
+    },
+    "header_toolbox_tool": {
+        "message": "Verktyg"
+    },
+    "header_toolbox_setting": {
+        "message": "Inställningar"
+    },
+    "header_search_box_local": {
+        "message": "Lokalt"
+    },
+    "header_search_box_server": {
+        "message": "Fjärr"
+    },
+    "header_search_box_remote_search": {
+        "message": "Fjärrsökning"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Sök lokalt, {1} bokmärken"
+    },
+    "sidebar_search_no_results": {
+        "message": "Inga resultat"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Länken har kopierats"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tom mapp"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Ofta använda ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Redigera"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Flytta"
+    },
+    "sidebar_opreate_add": {
+        "message": "Lägg till"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Uppdatera"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Inga bokmärken"
+    },
+    "sidebar_filter": {
+        "message": "Filter"
+    },
+    "sidebar_filter_default": {
+        "message": "Standard"
+    },
+    "sidebar_filter_create": {
+        "message": "Skapad"
+    },
+    "sidebar_filter_used": {
+        "message": "Senast besökt"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Besöksfrekvens"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Fallande"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Stigande"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Standard"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Redigera bokmärke"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Redigera mapp"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Redigera avskiljare"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Ta bort bokmärke"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Ta bort mapp"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Ta bort avskiljare"
+    },
+    "contextmenu_copy": {
+        "message": "Kopiera länk"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Lägg till bokmärke"
+    },
+    "contextmenu_add_pin": {
+        "message": "Lägg till i vanliga"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Ta bort från vanliga"
+    },
+    "contextmenu_add": {
+        "message": "Lägg till {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Öppna BookmarkMars Assistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Stäng BookmarkMars Assistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Öppna eller stäng assistenten"
+    },
+    "contextmenu_add_website": {
+        "message": "Spara sidan i favoriter"
+    },
+    "contextmenu_add_folder": {
+        "message": "Lägg till favoritmapp"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Redigera favoritmapp"
+    },
+    "overlay_bookmark_title": {
+        "message": "Titel"
+    },
+    "overlay_bookmark_url": {
+        "message": "Länk"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Annan information"
+    },
+    "overlay_cancel": {
+        "message": "Avbryt"
+    },
+    "overlay_close": {
+        "message": "Stäng"
+    },
+    "overlay_save": {
+        "message": "Spara"
+    },
+    "overlay_delete": {
+        "message": "Ta bort"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Vill du verkligen öppna alla {1} bokmärken, inklusive bokmärken i undermappar till den valda mappen?"
+    },
+    "overlay_open_children": {
+        "message": "Öppna alla"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Vill du verkligen öppna alla {1} bokmärken i undermappar?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Dölj från sidofältet"
+    },
+    "overlay_label_bookmark": {
+        "message": "Bokmärke"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Observera: vissa länkar kan ge oss provision"
+    },
+    "overlay_label_dir": {
+        "message": "Mapp"
+    },
+    "overlay_label_separator": {
+        "message": "Avskiljare"
+    },
+    "overlay_add_position": {
+        "message": "Plats"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Infoga först"
+    },
+    "overlay_add_position_append": {
+        "message": "Infoga sist"
+    },
+    "overlay_delete_selected": {
+        "message": "Ta bort markerade poster"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Vill du verkligen ta bort de markerade posterna? Alla bokmärken i undermappar till den valda mappen tas också bort."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Webbläsaren {1} har bara skrivskyddat läge. Du kan spara med Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Favorit"
+    },
+    "overlay_collect_title": {
+        "message": "Sidans titel"
+    },
+    "overlay_collect_url": {
+        "message": "Länk"
+    },
+    "overlay_collect_folder": {
+        "message": "Välj favoritmapp"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Lägg till favoritmapp"
+    },
+    "overlay_collect_confirm": {
+        "message": "Bekräfta"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Redigera"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Namn på favoritmapp"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Beskrivning av favoritmapp"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Offentlig (synlig för alla)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privat (synlig bara för dig)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Klar"
+    },
+    "overlay_add_folder_return": {
+        "message": "Tillbaka"
+    },
+    "onboarding_title": {
+        "message": "Sidopanel"
+    },
+    "onboarding_declaration": {
+        "message": "*Meddelande: det här tillägget innehåller affiliatelänkar och klick på dem kan ge oss provision"
+    },
+    "onboarding_headline": {
+        "message": "Välkommen till BookmarkMars Assistent"
+    },
+    "onboarding_config_size": {
+        "message": "Ställ in storleken på åkallningskulan"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Ställ in ny flik"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Vi rekommenderar att du godkänner, så blir den nya fliken vackrare"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Godkänn inte"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Godkänn"
+    },
+    "onboarding_auth_or": {
+        "message": "eller"
+    },
+    "onboarding_size_tip": {
+        "message": "Välj storlek på åkallningskulan"
+    },
+    "onboarding_finished": {
+        "message": "Börja använda"
+    },
+    "onboarding_moon": {
+        "message": "Magiskt månsken"
+    },
+    "onboarding_water": {
+        "message": "Lätta krusningar"
+    },
+    "onboarding_sun": {
+        "message": "Morgonljus"
+    },
+    "onboarding_desc": {
+        "message": "Öppna bokmärken från webbläsarens vänstra kant."
+    },
+    "onboarding_left_side_panel": {
+        "message": "För musen till vänsterkanten för att öppna"
+    },
+    "panel_guide_right": {
+        "message": "För musen till högerkanten och klicka för att öppna bokmärken."
+    },
+    "panel_guide_left": {
+        "message": "För musen till vänsterkanten och klicka för att öppna bokmärken."
+    },
+    "panel_guide_from": {
+        "message": "Från {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Klicka på <strong>Behåll ändringar</strong> för att använda den nya fliken."
+    },
+    "manage_title": {
+        "message": "Hantera"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Du har osparat innehåll. Vill du verkligen lämna?"
+    },
+    "manage_menu_setting": {
+        "message": "Inställningar"
+    },
+    "manage_need_login": {
+        "message": "Den här funktionen kräver inloggning. Klicka för att logga in"
+    },
+    "manage_menu_tool": {
+        "message": "Verktyg"
+    },
+    "manage_menu_ucenter": {
+        "message": "Mitt"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Grunduppgifter"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Tilläggscenter"
+    },
+    "manage_menu_about": {
+        "message": "Om"
+    },
+    "manage_menu_about_intro": {
+        "message": "Introduktion"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Integritet"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Öppna"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Liten kula {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Välj en stil på åkallningskulan som du gillar"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Mellanstor kula {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Stor kula {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Vi rekommenderar att du ställer in åkallningskulan under 60px och drar den till ett hörn av sidan, så att du inte råkar röra den när du besöker webbsidor"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funktioner"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Datasynkronisering"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Enkel funktion"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Synkroniseringen skickar dina bokmärken till vår server. Vi ändrar dem inte och gör dem inte offentliga. Tänk på detta"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Förmåner: icke-VIP kan var {1}:e dag synkronisera {2} gånger och behålla högst {3} senaste kopior. VIP har obegränsat antal och kan behålla {4} kopior"
+    },
+    "manage_tool_backup_right": {
+        "message": "Om förmånerna"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Behörighet för funktionen"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Synkronisera bokmärken manuellt"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Klicka för att synkronisera"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Synkronisera bokmärken automatiskt"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Resultat av synkronisering"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Misslyckades"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Den här funktionen är bara för VIP-medlemmar"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Du är inte inloggad. Logga in först"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automatisk synkronisering kräver behörighet till funktionen"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Assistent: du har inte aktiverat automatisk synkronisering av bokmärken. Av säkerhetsskäl rekommenderar vi att du slår på den!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automatisk synkronisering stöder bara färre än {1} bokmärken. Synkronisera manuellt"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Den här åtgärden kräver din behörighet till funktionen"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Exporterar bokmärken"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Laddar upp bokmärken"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Högst {1}M bokmärken kan synkroniseras"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Bokmärkena har synkroniserats"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Synkroniseringen av bokmärken misslyckades"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Länkkontroll"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import och export"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Information"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Mina bokmärken"
+    },
+    "manage_setting_ball_style": {
+        "message": "Stil på åkallningskulan"
+    },
+    "manage_setting_ball_size": {
+        "message": "Storlek på åkallningskulan"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Välj öppningssätt"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Alla sätt"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Öppna med åkallningskulan"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Öppna med åkallningspanelen"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Öppnas som standard med sidopanelen. Vid behov kan du slå på åkallningskulan här."
+    },
+    "manage_setting_panel_width": {
+        "message": "Bredd på åkallningspanelen"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Här kan du välja en passande bredd på åkallningspanelen så att det blir enklare att öppna assistenten"
+    },
+    "manage_setting_style": {
+        "message": "Stil"
+    },
+    "manage_setting_style_default": {
+        "message": "Standard"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klassisk"
+    },
+    "manage_setting_style_young": {
+        "message": "Fräsch"
+    },
+    "manage_setting_style_happy": {
+        "message": "Festlig"
+    },
+    "manage_setting_linkaction": {
+        "message": "Öppna bokmärke"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Aktuell sida"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Ny flik"
+    },
+    "manage_setting_font_family": {
+        "message": "Teckensnitt"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Standard"
+    },
+    "manage_save": {
+        "message": "Spara ändringar"
+    },
+    "manage_saved_message": {
+        "message": "Ändringarna har sparats"
+    },
+    "manage_recovery": {
+        "message": "Återställ standard"
+    },
+    "manage_restore_confirm": {
+        "message": "Vill du återställa standardinställningarna?"
+    },
+    "manage_restored_message": {
+        "message": "Konfigurationen har återställts"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Markera alla"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Invertera markering"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Du har fler än {1} bokmärken. Bara mappar visas och hastigheten kan påverkas"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Uppdatera bokmärkesträdet"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importera bokmärken"
+    },
+    "manage_tool_export": {
+        "message": "Exportera bokmärken"
+    },
+    "manage_check_powerful": {
+        "message": "Universalkontroll"
+    },
+    "manage_check_powerful_desc": {
+        "message": "När du använder webbversionen av BookmarkMars kontrollerar assistenten trasiga länkar i förväg så att du inte klickar på ogiltigt innehåll. Systemet är optimerat och använder inte mycket prestanda eller bandbredd"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Alla mina bokmärkesmappar"
+    },
+    "manage_check_directions": {
+        "message": "Klicka på en mapp för att kontrollera"
+    },
+    "manage_check_modal_name": {
+        "message": "Kontroll-{1}/Referensresultat"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Omdirigering"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Trasig"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Dubblett"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tom mapp"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} bokmärken kontrollerade"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Uppdatera markerade"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Rensa markerade"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Inga resultat"
+    },
+    "manage_tool_backup_name": {
+        "message": "Synkronisering BookmarkMars Assistent"
+    },
+    "manage_setting_newtab": {
+        "message": "Utsmyckad sida (godkännande rekommenderas)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Godkänn"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Godkänn inte"
+    },
+    "manage_switch_close_tag": {
+        "message": "Av"
+    },
+    "manage_switch_open_tag": {
+        "message": "På"
+    },
+    "manage_setting_language": {
+        "message": "Språk"
+    },
+    "manage_language_default": {
+        "message": "Följ webbläsaren"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Molnsäkerhetskopiering av besöksspår"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Du måste förstå den här funktionen väl. När den är på säkerhetskopieras ditt besöksspår till molnet. Uppgifterna publiceras inte. Bestäm själv om du vill tillåta det"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Om BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars är en plattform för att dela webbläsarbokmärken. Bokmärken samlar vanligtvis webbplatser som var och en tycker är användbara och sorterar dem i kategorier. Med den tanken kan dina egna bokmärken också vara till nytta för andra. Om de tas emot är fortfarande ett djärvt försök."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Assistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Kraftfull hantering av bokmärken, inklusive att lägga till, ta bort och ändra"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Kraftfull sökning i lokala bokmärken"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Kraftfull synkronisering så att bokmärkena inte försvinner"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Kraftfull export och delning av bokmärken, att använda tillsammans med webbplatsen"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Kraftfull länkkontroll som tidigt hittar ogiltiga länkar"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Offentliggörande av förbjudna nätverksplattformar"
+    },
+    "search_context_menus_title": {
+        "message": "Bokmärkessökning"
+    },
+    "user_vip_type1": {
+        "message": "Avancerad VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super livstids-VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Klicka för att aktivera VIP-medlemskap"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Klicka för att förnya VIP-medlemskap"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars kan inte användas på den här sidan"
+    },
+    "not_found_fallback_desc": {
+        "message": "Det kan bero på webbläsarens egna behörighetsgränser eller på att en del av sidinnehållet har svartlistats"
+    },
+    "more_link": {
+        "message": "Klicka för att läsa mer"
+    },
+    "friendly_suggestion": {
+        "message": "Vi rekommenderar starkt att du klickar för att godkänna den utsmyckade BookmarkMars-sidan"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Du är inte inloggad, så personuppgifter kan inte visas"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Klicka för att logga in"
+    },
+    "ucenter_motto_today": {
+        "message": "Allt du säger är rätt; vem skulle få dig att vara den som har fel?"
+    },
+    "ucenter_welcome": {
+        "message": "Välkommen till BookmarkMars Assistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Registreringstid"
+    },
+    "subscribe_title": {
+        "message": "Lås upp BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "”{1}” är en funktion bara för prenumeranter."
+    },
+    "subscribe_desc": {
+        "message": "Efter prenumeration får du alla funktioner i Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Visa prenumerationsplaner"
+    },
+    "subscribe_later": {
+        "message": "Inte nu"
+    },
+    "subscribe_f_sync": {
+        "message": "Molnsynkronisering"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Fler molnsäkerhetskopior"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatisk synkronisering"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Egen bakgrund"
+    },
+    "subscribe_f_convert": {
+        "message": "Filkonvertering"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Länkkontroll"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Exportera som HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} dagar kvar"
+    },
+    "subscription_free_desc": {
+        "message": "Lås upp molnsynkronisering, automatisk synkronisering, länkkontroll och mer."
+    },
+    "subscription_renew": {
+        "message": "Förnya"
+    },
+    "subscribe_required": {
+        "message": "Det här är en funktion bara för prenumeranter. Prenumerera för att använda den."
+    },
+    "subscribe_button": {
+        "message": "Prenumerera nu"
+    },
+    "subscription_manage": {
+        "message": "Hantera prenumeration"
+    },
+    "ucenter_subscription": {
+        "message": "Prenumerationsstatus"
+    },
+    "subscription_free": {
+        "message": "Gratisversion"
+    },
+    "subscription_until": {
+        "message": "Prenumeration giltig till {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Livstidsprenumeration"
+    },
+    "subscription_all_free": {
+        "message": "Alla funktioner är just nu gratis"
+    },
+    "ucenter_account_type": {
+        "message": "Kontotyp"
+    },
+    "ucenter_open_vip": {
+        "message": "Klicka för att aktivera VIP och få förmåner"
+    },
+    "ucenter_greeting": {
+        "message": "Hej, "
+    },
+    "ucenter_logout": {
+        "message": "Logga ut"
+    },
+    "network_error": {
+        "message": "Nätverket svarar inte eller så har servern ett fel"
+    },
+    "not_login_notice": {
+        "message": "Inte inloggad"
+    },
+    "backup_success_notice": {
+        "message": "Assistent: automatisk synkronisering av bokmärken lyckades"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Genvägarna har återställts från molnet"
+    },
+    "new_tab_memo_title": {
+        "message": "Anteckningar"
+    },
+    "new_tab_memo_hint": {
+        "message": "Klicka på en rad för att redigera · Sparas automatiskt"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "En snabb anteckning…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Dagens tanke…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Titta senare…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Glöm inte…"
+    },
+    "new_tab_convert_title": {
+        "message": "Filkonvertering"
+    },
+    "new_tab_convert_one": {
+        "message": "En fil i taget, högst 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Du kan välja flera bilder på en gång. Ordningen du väljer blir sidordningen i PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Välj fil"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Välj bilder"
+    },
+    "new_tab_convert_start": {
+        "message": "Starta konvertering"
+    },
+    "new_tab_convert_working": {
+        "message": "Konverterar…"
+    },
+    "new_tab_convert_download": {
+        "message": "Ladda ner"
+    },
+    "new_tab_convert_login": {
+        "message": "Logga in innan du konverterar filer."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Logga in"
+    },
+    "new_tab_convert_limit": {
+        "message": "Dagens konverteringar är slut. ({1} gånger per dag)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Konverteringen misslyckades"
+    },
+    "new_tab_convert_too_big": {
+        "message": "En enskild fil får inte vara större än 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Högst 50 bilder åt gången."
+    },
+    "new_tab_convert_empty": {
+        "message": "Välj först en fil."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Den här filen passar inte den valda konverteringen."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Bild"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Data"
+    },
+    "new_tab_convert_pick": {
+        "message": "Välj en konvertering"
+    },
+    "new_tab_tools_title": {
+        "message": "Verktyg"
+    },
+    "new_tab_tools_organize": {
+        "message": "Ordna verktyg"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Ordna verktyg"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Dra för att sortera · × tar bort · lägg till nedanför · stäng för att tillämpa"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Lägg till från mapp"
+    },
+    "new_tab_tools_remove": {
+        "message": "Ta bort"
+    },
+    "new_tab_tools_empty": {
+        "message": "Inga verktyg ännu"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Tryck på Ordna för att lägga till"
+    },
+    "new_tab_category_pin": {
+        "message": "Fäst överst"
+    },
+    "new_tab_folder_tip": {
+        "message": "Klicka för att öppna · tryck på ”Ordna” för att redigera"
+    },
+    "new_tab_folder_edit": {
+        "message": "Redigera genvägar"
+    },
+    "new_tab_folder_organize": {
+        "message": "Ordna"
+    },
+    "new_tab_folder_done": {
+        "message": "Klar"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Dra för att sortera · × flytta tillbaka till startsidan · lägg till nedanför · stäng för att tillämpa"
+    },
+    "new_tab_folder_name": {
+        "message": "Mappnamn"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Mappnamn"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Ny mapp"
+    },
+    "new_tab_folder_add": {
+        "message": "Lägg till"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Lägg till från den här sidan"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Eller lägg till en egen länk"
+    },
+    "new_tab_folder_pick": {
+        "message": "Välj en genväg…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Flytta tillbaka till startsidan"
+    },
+    "new_tab_add_folder": {
+        "message": "Lägg till mapp"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Dra en genväg till mappraden för att lägga den där. Du kan också öppna mappen på startsidan och trycka på ”Ordna”."
+    },
+    "new_tab_title": {
+        "message": "Ny flik BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "God morgon — redo att utforska"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "God eftermiddag — håll dig nyfiken"
+    },
+    "new_tab_greeting_evening": {
+        "message": "God kväll — hitta det som är viktigt"
+    },
+    "new_tab_greeting_night": {
+        "message": "Det är sent, bläddra i stillhet"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Anpassad sökning"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Webbläsarens standard"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Lyssnar på tal"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Röstsökning stöds inte"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Skriv något..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Bokmärken"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Sökinställningar"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Sök"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Bokmärken"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Historik"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Namn"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Startsida"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Söklänk"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Bara VIP-användare kan byta bakgrund"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Den här funktionen kräver inloggning"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Redigering av genvägar"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Dra till en rad för att ta den platsen. Den ursprungliga raden flyttas ett steg bakåt."
+    },
+    "new_tab_setting": {
+        "message": "Inställningar"
+    },
+    "new_tab_link_edit": {
+        "message": "Redigera genvägar"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Byt bakgrund"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Ladda upp bakgrund"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Lägg till eget"
+    },
+    "new_tab_navigation_title": {
+        "message": "Namn"
+    },
+    "new_tab_navigation_url": {
+        "message": "Länk"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Lägg till"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Logga in innan du använder funktionen"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Namnet får inte vara tomt och högst {1} tecken"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Beskrivningen får ha högst {1} tecken"
+    },
+    "collect_create_folder_first": {
+        "message": "Skapa först minst en favoritmapp"
+    },
+    "collect_choose_folder_please": {
+        "message": "Välj en favoritmapp"
+    },
+    "collect_successfully": {
+        "message": "Tillagt i favoriter"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

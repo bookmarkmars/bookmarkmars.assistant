@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Pembantu"
+    },
+    "extension_short_name": {
+        "message": "BM Pembantu"
+    },
+    "extension_version": {
+        "message": "Versi V"
+    },
+    "extension_new_version": {
+        "message": "Versi baharu V"
+    },
+    "extension_need_upgrade": {
+        "message": "Ada versi baharu"
+    },
+    "extension_upgrade_address": {
+        "message": "Alamat kemas kini"
+    },
+    "extension_upgrade": {
+        "message": "Baharu"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Terma privasi"
+    },
+    "extension_ball_reset": {
+        "message": "Set semula bola seruan"
+    },
+    "extension_ball_not_open": {
+        "message": "Bola seruan belum dibuka. Sila pergi ke Tetapan untuk membukanya."
+    },
+    "extension_desc": {
+        "message": "Alat pelbagai fungsi untuk mengurus penanda buku pelayar, termasuk carian tempatan dan jauh, penyegerakan manual dan automatik, eksport dan import, tetapan antara muka pengurusan, tambah, padam dan sunting penanda buku, pengindahan tab baharu serta fungsi lain."
+    },
+    "extension_last_update": {
+        "message": "Kemas kini terakhir pada {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Sembunyikan bola seruan buat sementara"
+    },
+    "header_bookmarks": {
+        "message": "Penanda buku"
+    },
+    "header_toolbox_official": {
+        "message": "Laman rasmi"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Saya"
+    },
+    "header_toolbox_tool": {
+        "message": "Alat"
+    },
+    "header_toolbox_setting": {
+        "message": "Tetapan"
+    },
+    "header_search_box_local": {
+        "message": "Tempatan"
+    },
+    "header_search_box_server": {
+        "message": "Jauh"
+    },
+    "header_search_box_remote_search": {
+        "message": "Cari jauh"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Cari {1} penanda buku tempatan"
+    },
+    "sidebar_search_no_results": {
+        "message": "Tiada hasil"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Pautan disalin"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Folder kosong"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Kerap digunakan ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Sunting"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Alih"
+    },
+    "sidebar_opreate_add": {
+        "message": "Tambah"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Muat semula"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Tiada penanda buku"
+    },
+    "sidebar_filter": {
+        "message": "Tapis"
+    },
+    "sidebar_filter_default": {
+        "message": "Lalai"
+    },
+    "sidebar_filter_create": {
+        "message": "Masa dicipta"
+    },
+    "sidebar_filter_used": {
+        "message": "Lawatan terakhir"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Kekerapan lawatan"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Menurun"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Menaik"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Lalai"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Sunting penanda buku"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Sunting direktori"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Sunting pemisah"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Padam penanda buku"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Padam direktori"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Padam pemisah"
+    },
+    "contextmenu_copy": {
+        "message": "Salin pautan"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Tambah penanda buku"
+    },
+    "contextmenu_add_pin": {
+        "message": "Tambah ke kerap digunakan"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Buang daripada kerap digunakan"
+    },
+    "contextmenu_add": {
+        "message": "Tambah {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Buka BookmarkMars Pembantu"
+    },
+    "contextmenu_close_helper": {
+        "message": "Tutup BookmarkMars Pembantu"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Buka atau tutup pembantu"
+    },
+    "contextmenu_add_website": {
+        "message": "Simpan halaman"
+    },
+    "contextmenu_add_folder": {
+        "message": "Tambah folder koleksi"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Sunting folder koleksi"
+    },
+    "overlay_bookmark_title": {
+        "message": "Tajuk"
+    },
+    "overlay_bookmark_url": {
+        "message": "Pautan"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Maklumat lain"
+    },
+    "overlay_cancel": {
+        "message": "Batal"
+    },
+    "overlay_close": {
+        "message": "Tutup"
+    },
+    "overlay_save": {
+        "message": "Simpan"
+    },
+    "overlay_delete": {
+        "message": "Padam"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Adakah anda benar-benar mahu membuka semua {1} penanda buku, termasuk penanda buku dalam subfolder folder yang dipilih?"
+    },
+    "overlay_open_children": {
+        "message": "Buka semua"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Adakah anda benar-benar mahu membuka semua {1} penanda buku subfolder?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Sembunyikan daripada bar sisi"
+    },
+    "overlay_label_bookmark": {
+        "message": "Penanda buku"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Sila maklum: sesetengah pautan mungkin memberi kami komisen"
+    },
+    "overlay_label_dir": {
+        "message": "Direktori"
+    },
+    "overlay_label_separator": {
+        "message": "Pemisah"
+    },
+    "overlay_add_position": {
+        "message": "Kedudukan"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Sisip di paling hadapan"
+    },
+    "overlay_add_position_append": {
+        "message": "Sisip di paling belakang"
+    },
+    "overlay_delete_selected": {
+        "message": "Padam item dipilih"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Adakah anda pasti mahu memadam item yang dipilih? Semua penanda buku subfolder dalam folder yang dipilih juga akan dipadam."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Pelayar {1} hanya menyokong mod baca sahaja. Anda boleh tekan Ctrl+D untuk menyimpan."
+    },
+    "overlay_collect": {
+        "message": "Simpan"
+    },
+    "overlay_collect_title": {
+        "message": "Tajuk halaman"
+    },
+    "overlay_collect_url": {
+        "message": "Pautan"
+    },
+    "overlay_collect_folder": {
+        "message": "Pilih folder koleksi"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Tambah folder koleksi"
+    },
+    "overlay_collect_confirm": {
+        "message": "Sahkan"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Sunting"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Nama folder koleksi"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Perihalan folder koleksi"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Awam (kelihatan kepada semua)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Peribadi (kelihatan kepada sendiri sahaja)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Selesai"
+    },
+    "overlay_add_folder_return": {
+        "message": "Kembali"
+    },
+    "onboarding_title": {
+        "message": "Panel sisi"
+    },
+    "onboarding_declaration": {
+        "message": "*Perisytiharan: sambungan ini mengandungi pautan pemasaran ahli gabungan. Mengklik pautan ini mungkin memberi kami komisen."
+    },
+    "onboarding_headline": {
+        "message": "Selamat menggunakan BookmarkMars Pembantu"
+    },
+    "onboarding_config_size": {
+        "message": "Konfigurasi saiz bola seruan"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Tetapkan tab baharu"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Disyorkan untuk membenarkan, tab baharu akan lebih cantik"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Jangan benarkan"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Benarkan"
+    },
+    "onboarding_auth_or": {
+        "message": "atau"
+    },
+    "onboarding_size_tip": {
+        "message": "Pilih saiz bola seruan"
+    },
+    "onboarding_finished": {
+        "message": "Mulakan pengalaman"
+    },
+    "onboarding_moon": {
+        "message": "Cahaya bulan ajaib"
+    },
+    "onboarding_water": {
+        "message": "Riak air"
+    },
+    "onboarding_sun": {
+        "message": "Cahaya pagi"
+    },
+    "onboarding_desc": {
+        "message": "Buka penanda buku dari tepi kiri pelayar."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Gerakkan tetikus ke tepi kiri untuk membuka"
+    },
+    "panel_guide_right": {
+        "message": "Gerakkan tetikus ke tepi kanan dan klik untuk membuka penanda buku."
+    },
+    "panel_guide_left": {
+        "message": "Gerakkan tetikus ke tepi kiri dan klik untuk membuka penanda buku."
+    },
+    "panel_guide_from": {
+        "message": "Daripada {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Klik <strong>Kekalkan perubahan</strong> untuk menggunakan tab baharu."
+    },
+    "manage_title": {
+        "message": "Urus"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Anda mempunyai kandungan yang belum disimpan. Pasti mahu keluar?"
+    },
+    "manage_menu_setting": {
+        "message": "Tetapan"
+    },
+    "manage_need_login": {
+        "message": "Fungsi ini memerlukan log masuk. Klik saya untuk log masuk"
+    },
+    "manage_menu_tool": {
+        "message": "Alat"
+    },
+    "manage_menu_ucenter": {
+        "message": "Saya"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Maklumat asas"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Pusat pemalam"
+    },
+    "manage_menu_about": {
+        "message": "Perihal"
+    },
+    "manage_menu_about_intro": {
+        "message": "Pengenalan"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privasi"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Buka"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Bola kecil {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Pilih gaya bola seruan yang anda suka"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Bola sederhana {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Bola besar {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Kami cadangkan anda tetapkan bola seruan di bawah 60px dan seret ke sudut halaman, supaya tidak tersentuh semasa melayari."
+    },
+    "manage_menu_setting_function": {
+        "message": "Fungsi"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Penyegerakan data"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Fungsi ringkas"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Fungsi penyegerakan penanda buku akan menyegerakkan penanda buku anda ke pelayan kami. Kami tidak akan mengubah atau mendedahkannya. Sila maklum."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Faedah: ahli bukan VIP boleh menyegerak {2} kali setiap {1} hari dan menyimpan paling banyak {3} salinan terbaharu. Ahli VIP tiada had kali dan boleh menyimpan {4} salinan."
+    },
+    "manage_tool_backup_right": {
+        "message": "Penerangan faedah"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Kebenaran fungsi"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Segerak penanda buku secara manual"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Klik saya untuk segerak"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Segerak penanda buku secara automatik"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Hasil penyegerakan"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Gagal"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Fungsi ini hanya untuk ahli VIP"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Kami mengesan anda belum log masuk. Sila log masuk dahulu."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Penyegerakan automatik memerlukan kebenaran fungsi"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Pembantu: anda belum menghidupkan penyegerakan automatik penanda buku. Demi keselamatan, disyorkan untuk menghidupkannya!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Penyegerakan automatik hanya menyokong kurang daripada {1} penanda buku. Sila segerak secara manual."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Anda perlu memberi kebenaran fungsi untuk melakukan ini"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Mengeksport penanda buku"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Memuat naik penanda buku"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Maksimum {1}M penanda buku boleh disegerakkan"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Penanda buku berjaya disegerakkan"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Gagal menyegerakkan penanda buku"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Semakan pautan"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import dan eksport"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Maklumat"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Penanda buku saya"
+    },
+    "manage_setting_ball_style": {
+        "message": "Gaya bola seruan"
+    },
+    "manage_setting_ball_size": {
+        "message": "Saiz bola seruan"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Pilih cara membuka"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Semua cara"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Buka dengan bola seruan"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Buka dengan panel seruan"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Secara lalai dibuka dengan panel sisi. Apabila perlu, anda boleh membuka bola seruan di sini."
+    },
+    "manage_setting_panel_width": {
+        "message": "Tetapan lebar panel seruan"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Di sini anda boleh pilih lebar panel seruan yang sesuai untuk memudahkan membuka pembantu."
+    },
+    "manage_setting_style": {
+        "message": "Gaya"
+    },
+    "manage_setting_style_default": {
+        "message": "Lalai"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasik"
+    },
+    "manage_setting_style_young": {
+        "message": "Segar"
+    },
+    "manage_setting_style_happy": {
+        "message": "Meriah"
+    },
+    "manage_setting_linkaction": {
+        "message": "Buka penanda buku"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Halaman semasa"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Tab baharu"
+    },
+    "manage_setting_font_family": {
+        "message": "Tetapan fon"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Lalai"
+    },
+    "manage_save": {
+        "message": "Simpan perubahan"
+    },
+    "manage_saved_message": {
+        "message": "Perubahan berjaya disimpan"
+    },
+    "manage_recovery": {
+        "message": "Pulihkan lalai"
+    },
+    "manage_restore_confirm": {
+        "message": "Sahkan pulihkan tetapan lalai?"
+    },
+    "manage_restored_message": {
+        "message": "Tetapan berjaya dipulihkan"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Pilih semua"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Songsang pilihan"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Penanda buku anda melebihi {1}. Hanya direktori akan dipaparkan, dan kelajuan operasi mungkin terjejas."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Muat semula pepohon penanda buku"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Import penanda buku"
+    },
+    "manage_tool_export": {
+        "message": "Eksport penanda buku"
+    },
+    "manage_check_powerful": {
+        "message": "Semakan universal"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Semasa melayari versi web BookmarkMars, pembantu akan menyemak lebih awal semua pautan rosak supaya anda tidak mengklik kandungan tidak sah. Sistem telah dioptimumkan dan tidak menggunakan banyak prestasi atau lebar jalur."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Semua folder penanda buku saya"
+    },
+    "manage_check_directions": {
+        "message": "Klik folder untuk semak"
+    },
+    "manage_check_modal_name": {
+        "message": "Semakan-{1}/hasil rujukan"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Ubah hala"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Rosak"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Pendua"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Direktori kosong"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} penanda buku disemak"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Kemas kini yang dipilih"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Buang yang dipilih"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Tiada hasil"
+    },
+    "manage_tool_backup_name": {
+        "message": "Penyegerakan BookmarkMars Pembantu"
+    },
+    "manage_setting_newtab": {
+        "message": "Halaman dihias (disyorkan untuk benarkan)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Benarkan"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Jangan benarkan"
+    },
+    "manage_switch_close_tag": {
+        "message": "Mati"
+    },
+    "manage_switch_open_tag": {
+        "message": "Hidup"
+    },
+    "manage_setting_language": {
+        "message": "Bahasa"
+    },
+    "manage_language_default": {
+        "message": "Ikut pelayar"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Sandaran awan jejak lawatan"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Anda mesti memahami fungsi ini sepenuhnya. Selepas dihidupkan, jejak lawatan anda akan disandarkan ke awan. Data ini tidak akan didedahkan. Sila putuskan sendiri."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Perihal BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars ialah platform perkongsian penanda buku pelayar. Penanda buku pelayar biasanya mengumpulkan laman yang seseorang rasa berguna dan menyusunnya mengikut kategori. Dengan idea ini, penanda buku sendiri juga mungkin berguna kepada orang lain. Sama ada ia diterima orang ramai, ini masih satu percubaan berani."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Pembantu"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Fungsi pengurusan penanda buku yang hebat, termasuk tambah, padam dan sunting"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Fungsi carian yang hebat, boleh mencari penanda buku tempatan"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Fungsi penyegerakan penanda buku yang hebat, supaya penanda buku anda tidak hilang"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Fungsi eksport dan perkongsian penanda buku yang hebat, boleh digunakan bersama laman web"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Fungsi semakan pautan yang hebat, mengenal pasti pautan tidak sah lebih awal untuk anda"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Pengumuman platform web yang disekat"
+    },
+    "search_context_menus_title": {
+        "message": "Carian penanda buku"
+    },
+    "user_vip_type1": {
+        "message": "VIP lanjutan"
+    },
+    "user_vip_type2": {
+        "message": "VIP super seumur hidup"
+    },
+    "user_vip_suggestion": {
+        "message": "Klik saya untuk aktifkan VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Klik saya untuk perbaharui VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars tidak boleh digunakan pada halaman ini"
+    },
+    "not_found_fallback_desc": {
+        "message": "Ini mungkin disebabkan oleh had kebenaran pelayar itu sendiri atau sebahagian kandungan halaman dimasukkan ke senarai hitam."
+    },
+    "more_link": {
+        "message": "Klik saya untuk mengetahui lebih lanjut"
+    },
+    "friendly_suggestion": {
+        "message": "Sangat disyorkan anda klik untuk membenarkan halaman dihias BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Anda belum log masuk, jadi maklumat peribadi tidak dapat dipaparkan."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Klik saya untuk log masuk"
+    },
+    "ucenter_motto_today": {
+        "message": "Apa sahaja yang anda kata memang betul. Siapa pula yang benarkan anda salah?"
+    },
+    "ucenter_welcome": {
+        "message": "Selamat datang ke BookmarkMars Pembantu"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Tempoh pendaftaran"
+    },
+    "subscribe_title": {
+        "message": "Buka kunci BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "“{1}” ialah fungsi eksklusif untuk pelanggan."
+    },
+    "subscribe_desc": {
+        "message": "Langgan untuk menikmati semua fungsi Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Lihat pelan langganan"
+    },
+    "subscribe_later": {
+        "message": "Tidak perlu buat masa ini"
+    },
+    "subscribe_f_sync": {
+        "message": "Penyegerakan awan"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Lebih banyak sandaran awan"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Penyegerakan automatik"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Kertas dinding tersuai"
+    },
+    "subscribe_f_convert": {
+        "message": "Penukaran fail"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Pengesanan pautan"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Eksport sebagai HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} hari lagi"
+    },
+    "subscription_free_desc": {
+        "message": "Buka kunci penyegerakan awan, penyegerakan automatik, pengesanan pautan dan banyak lagi."
+    },
+    "subscription_renew": {
+        "message": "Perbaharui"
+    },
+    "subscribe_required": {
+        "message": "Ini fungsi eksklusif pelanggan. Langgan untuk menggunakannya."
+    },
+    "subscribe_button": {
+        "message": "Langgan sekarang"
+    },
+    "subscription_manage": {
+        "message": "Urus langganan"
+    },
+    "ucenter_subscription": {
+        "message": "Status langganan"
+    },
+    "subscription_free": {
+        "message": "Versi percuma"
+    },
+    "subscription_until": {
+        "message": "Dilanggan, sah sehingga {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Langganan seumur hidup"
+    },
+    "subscription_all_free": {
+        "message": "Semua fungsi kini dibuka percuma"
+    },
+    "ucenter_account_type": {
+        "message": "Jenis akaun"
+    },
+    "ucenter_open_vip": {
+        "message": "Klik saya untuk aktifkan VIP dan nikmati keistimewaan"
+    },
+    "ucenter_greeting": {
+        "message": "Hi,"
+    },
+    "ucenter_logout": {
+        "message": "Log keluar"
+    },
+    "network_error": {
+        "message": "Rangkaian tidak bersambung atau pelayan rosak"
+    },
+    "not_login_notice": {
+        "message": "Belum log masuk"
+    },
+    "backup_success_notice": {
+        "message": "Pembantu: penanda buku berjaya disegerakkan secara automatik"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Pintasan dipulihkan daripada awan"
+    },
+    "new_tab_memo_title": {
+        "message": "Memo"
+    },
+    "new_tab_memo_hint": {
+        "message": "Klik satu baris untuk sunting · simpan automatik"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Catat apa-apa…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Fikiran hari ini…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Lihat nanti…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Jangan lupa…"
+    },
+    "new_tab_convert_title": {
+        "message": "Penukaran fail"
+    },
+    "new_tab_convert_one": {
+        "message": "Satu fail setiap kali, tidak melebihi 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Anda boleh pilih beberapa imej sekali gus. Urutan pilihan ialah urutan halaman PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Pilih fail"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Pilih imej"
+    },
+    "new_tab_convert_start": {
+        "message": "Mulakan penukaran"
+    },
+    "new_tab_convert_working": {
+        "message": "Sedang menukar…"
+    },
+    "new_tab_convert_download": {
+        "message": "Muat turun"
+    },
+    "new_tab_convert_login": {
+        "message": "Sila log masuk dahulu, kemudian tukar fail."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Log masuk"
+    },
+    "new_tab_convert_limit": {
+        "message": "Bilangan penukaran hari ini sudah habis. ({1} kali sehari)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Penukaran gagal"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Setiap fail tidak boleh melebihi 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Maksimum 50 imej setiap kali."
+    },
+    "new_tab_convert_empty": {
+        "message": "Sila pilih fail dahulu."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Fail ini tidak sepadan dengan penukaran yang dipilih."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Imej"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Data"
+    },
+    "new_tab_convert_pick": {
+        "message": "Pilih satu penukaran"
+    },
+    "new_tab_tools_title": {
+        "message": "Alat"
+    },
+    "new_tab_tools_organize": {
+        "message": "Susun alat"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Susun alat"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Seret untuk susun · × buang · tambah di bawah · klik Tutup untuk guna"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Tambah daripada direktori"
+    },
+    "new_tab_tools_remove": {
+        "message": "Buang"
+    },
+    "new_tab_tools_empty": {
+        "message": "Tiada alat buat masa ini"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Klik Susun untuk tambah"
+    },
+    "new_tab_category_pin": {
+        "message": "Semat ke atas"
+    },
+    "new_tab_folder_tip": {
+        "message": "Klik untuk buka · klik Susun untuk sunting"
+    },
+    "new_tab_folder_edit": {
+        "message": "Sunting pintasan"
+    },
+    "new_tab_folder_organize": {
+        "message": "Susun"
+    },
+    "new_tab_folder_done": {
+        "message": "Selesai"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Seret untuk susun · × kembali ke laman utama · tambah di bawah · klik Tutup untuk guna"
+    },
+    "new_tab_folder_name": {
+        "message": "Nama folder"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Nama folder"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Folder baharu"
+    },
+    "new_tab_folder_add": {
+        "message": "Tambah"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Tambah daripada halaman ini"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Atau tambah pautan tersuai"
+    },
+    "new_tab_folder_pick": {
+        "message": "Pilih satu pintasan…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Kembali ke laman utama"
+    },
+    "new_tab_add_folder": {
+        "message": "Tambah folder"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Seret pintasan ke baris folder untuk memasukkannya. Anda juga boleh buka folder di laman utama lalu klik Susun."
+    },
+    "new_tab_title": {
+        "message": "Tab baharu BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Selamat pagi — sedia untuk meneroka"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Selamat petang — kekal ingin tahu"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Selamat petang — cari perkara penting"
+    },
+    "new_tab_greeting_night": {
+        "message": "Sudah lewat malam, layari dengan tenang"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Carian tersuai"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Lalai pelayar"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Sedang mengecam suara"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Carian suara tidak disokong"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Taip sesuatu..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Penanda buku"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Konfigurasi carian"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Carian"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Penanda buku"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Sejarah"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nama"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Laman utama"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Pautan pertanyaan"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Hanya pengguna VIP boleh tukar kertas dinding"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Fungsi ini perlu log masuk sebelum digunakan"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Sunting pintasan"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Seret ke satu baris untuk mengambil kedudukan itu. Baris asal beralih ke belakang satu tempat."
+    },
+    "new_tab_setting": {
+        "message": "Tetapan"
+    },
+    "new_tab_link_edit": {
+        "message": "Sunting pintasan"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Tukar latar"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Muat naik latar"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Tambah tersuai"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nama"
+    },
+    "new_tab_navigation_url": {
+        "message": "Pautan"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Tambah"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Sila log masuk dahulu sebelum guna"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Nama tidak boleh kosong dan paling banyak {1} aksara"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Perihalan paling banyak {1} aksara"
+    },
+    "collect_create_folder_first": {
+        "message": "Sila cipta sekurang-kurangnya satu folder koleksi dahulu"
+    },
+    "collect_choose_folder_please": {
+        "message": "Sila pilih satu folder koleksi"
+    },
+    "collect_successfully": {
+        "message": "Berjaya disimpan"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

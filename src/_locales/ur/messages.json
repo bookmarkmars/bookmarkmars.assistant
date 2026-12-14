@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars معاون"
+    },
+    "extension_short_name": {
+        "message": "BM معاون"
+    },
+    "extension_version": {
+        "message": "ورژن V"
+    },
+    "extension_new_version": {
+        "message": "نیا ورژن V"
+    },
+    "extension_need_upgrade": {
+        "message": "نیا ورژن دستیاب ہے"
+    },
+    "extension_upgrade_address": {
+        "message": "تازہ کاری کا پتہ"
+    },
+    "extension_upgrade": {
+        "message": "نیا"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "رازداری کی شرائط"
+    },
+    "extension_ball_reset": {
+        "message": "احضار گیند بحال کریں"
+    },
+    "extension_ball_not_open": {
+        "message": "احضار گیند کھلی نہیں، براہ کرم ترتیبات میں جا کر کھولیں۔"
+    },
+    "extension_desc": {
+        "message": "ایک کثیر المقاصد براؤزر بک مارک انتظامی ٹول، جس میں براؤزر بک مارکس کی مقامی اور دور دراز تلاش، دستی اور خودکار ہم وقت سازی، برآمد اور درآمد، انتظامی انٹرفیس کی ترتیبات، بک مارکس شامل کرنا، حذف کرنا اور ترمیم، اور نئے ٹیب کی خوبصورتی شامل ہے۔"
+    },
+    "extension_last_update": {
+        "message": "آخری تازہ کاری {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "احضار گیند کو عارضی طور پر چھپائیں"
+    },
+    "header_bookmarks": {
+        "message": "بک مارکس"
+    },
+    "header_toolbox_official": {
+        "message": "سرکاری ویب سائٹ"
+    },
+    "header_toolbox_ucenter": {
+        "message": "میرا"
+    },
+    "header_toolbox_tool": {
+        "message": "ٹولز"
+    },
+    "header_toolbox_setting": {
+        "message": "ترتیبات"
+    },
+    "header_search_box_local": {
+        "message": "مقامی"
+    },
+    "header_search_box_server": {
+        "message": "دور دراز"
+    },
+    "header_search_box_remote_search": {
+        "message": "دور دراز تلاش"
+    },
+    "sidebar_search_placeholder": {
+        "message": "مقامی تلاش، کل {1} بک مارکس"
+    },
+    "sidebar_search_no_results": {
+        "message": "کوئی نتیجہ نہیں"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "لنک نقل ہو گیا"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "خالی فولڈر"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "اکثر استعمال ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "ترمیم"
+    },
+    "sidebar_opreate_drag": {
+        "message": "منتقل کریں"
+    },
+    "sidebar_opreate_add": {
+        "message": "شامل کریں"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "تازہ کریں"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "کوئی بک مارک نہیں"
+    },
+    "sidebar_filter": {
+        "message": "فلٹر"
+    },
+    "sidebar_filter_default": {
+        "message": "طے شدہ"
+    },
+    "sidebar_filter_create": {
+        "message": "تخلیق کا وقت"
+    },
+    "sidebar_filter_used": {
+        "message": "آخری دورہ"
+    },
+    "sidebar_filter_frequency": {
+        "message": "دوروں کی تعداد"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "نزولی"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "صعودی"
+    },
+    "sidebar_filter_order_default": {
+        "message": "طے شدہ"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "بک مارک میں ترمیم"
+    },
+    "contextmenu_edit_dir": {
+        "message": "ڈائریکٹری میں ترمیم"
+    },
+    "contextmenu_edit_separator": {
+        "message": "جدا کنندہ میں ترمیم"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "بک مارک حذف کریں"
+    },
+    "contextmenu_delete_dir": {
+        "message": "ڈائریکٹری حذف کریں"
+    },
+    "contextmenu_delete_separator": {
+        "message": "جدا کنندہ حذف کریں"
+    },
+    "contextmenu_copy": {
+        "message": "لنک نقل کریں"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "بک مارک شامل کریں"
+    },
+    "contextmenu_add_pin": {
+        "message": "اکثر استعمال میں شامل کریں"
+    },
+    "contextmenu_add_unpin": {
+        "message": "اکثر استعمال سے ہٹائیں"
+    },
+    "contextmenu_add": {
+        "message": "{1} شامل کریں"
+    },
+    "contextmenu_open_helper": {
+        "message": "BookmarkMars معاون کھولیں"
+    },
+    "contextmenu_close_helper": {
+        "message": "BookmarkMars معاون بند کریں"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "معاون کھولیں اور بند کریں"
+    },
+    "contextmenu_add_website": {
+        "message": "صفحہ جمع کریں"
+    },
+    "contextmenu_add_folder": {
+        "message": "مجموعہ شامل کریں"
+    },
+    "contextmenu_edit_folder": {
+        "message": "مجموعے میں ترمیم"
+    },
+    "overlay_bookmark_title": {
+        "message": "عنوان"
+    },
+    "overlay_bookmark_url": {
+        "message": "لنک"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "دیگر معلومات"
+    },
+    "overlay_cancel": {
+        "message": "منسوخ"
+    },
+    "overlay_close": {
+        "message": "بند کریں"
+    },
+    "overlay_save": {
+        "message": "محفوظ کریں"
+    },
+    "overlay_delete": {
+        "message": "حذف کریں"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "کیا آپ واقعی تمام {1} بک مارکس کھولنا چاہتے ہیں، بشمول منتخب فولڈر کے ذیلی فولڈرز کے بک مارکس؟"
+    },
+    "overlay_open_children": {
+        "message": "سب کھولیں"
+    },
+    "overlay_confirm_open_children": {
+        "message": "کیا آپ واقعی تمام {1} ذیلی فولڈر بک مارکس کھولنا چاہتے ہیں؟"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "سائیڈ بار سے چھپائیں"
+    },
+    "overlay_label_bookmark": {
+        "message": "بک مارک"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*براہ کرم جان لیں: کچھ لنکس ہمیں کمیشن دے سکتے ہیں"
+    },
+    "overlay_label_dir": {
+        "message": "ڈائریکٹری"
+    },
+    "overlay_label_separator": {
+        "message": "جدا کنندہ"
+    },
+    "overlay_add_position": {
+        "message": "مقام"
+    },
+    "overlay_add_position_prepend": {
+        "message": "سب سے آگے داخل کریں"
+    },
+    "overlay_add_position_append": {
+        "message": "سب سے آخر میں داخل کریں"
+    },
+    "overlay_delete_selected": {
+        "message": "منتخب اندراجات حذف کریں"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "کیا آپ واقعی منتخب اندراجات حذف کرنا چاہتے ہیں؟ منتخب فولڈر کے تمام ذیلی فولڈرز کے بک مارکس بھی حذف ہو جائیں گے۔"
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1} براؤزر صرف پڑھنے کے موڈ کی حمایت کرتا ہے، آپ Ctrl+D دبا کر بک مارک کر سکتے ہیں"
+    },
+    "overlay_collect": {
+        "message": "جمع کریں"
+    },
+    "overlay_collect_title": {
+        "message": "صفحے کا عنوان"
+    },
+    "overlay_collect_url": {
+        "message": "لنک"
+    },
+    "overlay_collect_folder": {
+        "message": "مجموعہ منتخب کریں"
+    },
+    "overlay_add_collect_folder": {
+        "message": "مجموعہ شامل کریں"
+    },
+    "overlay_collect_confirm": {
+        "message": "ٹھیک ہے"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "ترمیم"
+    },
+    "overlay_collect_folder_title": {
+        "message": "مجموعے کا نام"
+    },
+    "overlay_collect_folder_description": {
+        "message": "مجموعے کی وضاحت"
+    },
+    "overlay_collect_folder_public": {
+        "message": "عوامی (سب کو نظر آئے)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "نجی (صرف آپ کو نظر آئے)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "مکمل"
+    },
+    "overlay_add_folder_return": {
+        "message": "واپس"
+    },
+    "onboarding_title": {
+        "message": "سائیڈ پینل"
+    },
+    "onboarding_declaration": {
+        "message": "*اعلان: اس ایکسٹینشن میں الحاق شدہ مارکیٹنگ لنکس شامل ہیں، ان پر کلک کرنے سے ہمیں کمیشن مل سکتا ہے۔"
+    },
+    "onboarding_headline": {
+        "message": "BookmarkMars معاون میں خوش آمدید"
+    },
+    "onboarding_config_size": {
+        "message": "احضار گیند کا سائز ترتیب دیں"
+    },
+    "onboarding_auth_newtab": {
+        "message": "نیا ٹیب سیٹ کریں"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "اجازت دینے کی سفارش ہے، نیا ٹیب زیادہ خوبصورت ہوگا"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "اجازت نہ دیں"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "اجازت دیں"
+    },
+    "onboarding_auth_or": {
+        "message": "یا"
+    },
+    "onboarding_size_tip": {
+        "message": "احضار گیند کا سائز منتخب کریں"
+    },
+    "onboarding_finished": {
+        "message": "تجربہ شروع کریں"
+    },
+    "onboarding_moon": {
+        "message": "جادوئی چاندنی"
+    },
+    "onboarding_water": {
+        "message": "پانی کی ہلکی لہریں"
+    },
+    "onboarding_sun": {
+        "message": "صبح کی دھوپ"
+    },
+    "onboarding_desc": {
+        "message": "براؤزر کے بائیں کنارے سے بک مارکس کھولیں۔"
+    },
+    "onboarding_left_side_panel": {
+        "message": "کھولنے کے لیے ماؤس کو بائیں کنارے پر لے جائیں"
+    },
+    "panel_guide_right": {
+        "message": "بک مارکس کھولنے کے لیے ماؤس کو دائیں کنارے پر لے جا کر کلک کریں۔"
+    },
+    "panel_guide_left": {
+        "message": "بک مارکس کھولنے کے لیے ماؤس کو بائیں کنارے پر لے جا کر کلک کریں۔"
+    },
+    "panel_guide_from": {
+        "message": "{1} سے"
+    },
+    "onboarding_noneed_permission": {
+        "message": "نیا ٹیب استعمال کرنے کے لیے <strong>تبدیلیاں برقرار رکھیں</strong> پر کلک کریں۔"
+    },
+    "manage_title": {
+        "message": "انتظام"
+    },
+    "manage_beforeunload_desc": {
+        "message": "آپ کے پاس غیر محفوظ مواد ہے، کیا آپ واقعی جانا چاہتے ہیں؟"
+    },
+    "manage_menu_setting": {
+        "message": "ترتیبات"
+    },
+    "manage_need_login": {
+        "message": "یہ خصوصیت لاگ ان کے بعد دستیاب ہے، لاگ ان کے لیے مجھے کلک کریں"
+    },
+    "manage_menu_tool": {
+        "message": "ٹولز"
+    },
+    "manage_menu_ucenter": {
+        "message": "میرا"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "بنیادی معلومات"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "پلگ ان مرکز"
+    },
+    "manage_menu_about": {
+        "message": "تعارف"
+    },
+    "manage_menu_about_intro": {
+        "message": "تعارف"
+    },
+    "manage_menu_about_privacy": {
+        "message": "رازداری"
+    },
+    "manage_menu_setting_ball": {
+        "message": "کھولیں"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "چھوٹی گیند {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "اپنی پسند کا احضار گیند انداز منتخب کریں"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "درمیانی گیند {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "بڑی گیند {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "ہم مشورہ دیتے ہیں کہ احضار گیند کو 60px سے کم رکھیں اور اسے صفحے کے کونے میں گھسیٹیں، تاکہ ویب صفحات دیکھتے وقت غلطی سے چھو نہ جائے۔"
+    },
+    "manage_menu_setting_function": {
+        "message": "خصوصیات"
+    },
+    "manage_menu_tool_backup": {
+        "message": "ڈیٹا ہم وقت سازی"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. سادہ خصوصیات"
+    },
+    "manage_tool_backup_desc": {
+        "message": "بک مارک ہم وقت سازی آپ کے بک مارکس کو ہمارے سرور پر ہم وقت کرے گی۔ ہم ان میں کوئی تبدیلی نہیں کریں گے اور نہ ہی انہیں عوامی بنائیں گے۔ براہ کرم ضرور جان لیں۔"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "فوائد: غیر VIP اراکین ہر {1} دن میں {2} بار ہم وقت کر سکتے ہیں، زیادہ سے زیادہ {3} تازہ ترین نقول رکھی جا سکتی ہیں۔ VIP اراکین کے لیے تعداد کی کوئی حد نہیں، {4} نقول رکھی جا سکتی ہیں۔"
+    },
+    "manage_tool_backup_right": {
+        "message": "فوائد کی وضاحت"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. خصوصیت کی اجازت"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. بک مارکس کی دستی ہم وقت سازی"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "ہم وقت کے لیے مجھے کلک کریں"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. بک مارکس کی خودکار ہم وقت سازی"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. ہم وقت سازی کا نتیجہ"
+    },
+    "manage_tool_backup_fail": {
+        "message": "ناکام"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "یہ خصوصیت صرف VIP اراکین استعمال کر سکتے ہیں"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "آپ لاگ ان نہیں ہیں، براہ کرم پہلے لاگ ان کریں"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "خودکار ہم وقت سازی کے لیے خصوصیت کی اجازت درکار ہے"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars معاون: آپ نے بک مارکس کی خودکار ہم وقت سازی نہیں کھولی، حفاظت کے لیے اسے آن کرنے کی سفارش ہے!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "خودکار ہم وقت سازی صرف {1} سے کم بک مارکس کی حمایت کرتی ہے، براہ کرم دستی ہم وقت کریں"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "یہ عمل آپ کی خصوصیت کی اجازت کے بعد ہی ممکن ہے"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "بک مارکس برآمد ہو رہے ہیں"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "بک مارکس اپ لوڈ ہو رہے ہیں"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "زیادہ سے زیادہ {1}M بک مارکس ہم وقت کیے جا سکتے ہیں"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "بک مارکس کامیابی سے ہم وقت ہو گئے"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "بک مارکس ہم وقت سازی ناکام"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "لنک جانچ"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "درآمد و برآمد"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "معلومات"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "میرے بک مارکس"
+    },
+    "manage_setting_ball_style": {
+        "message": "احضار گیند کا انداز"
+    },
+    "manage_setting_ball_size": {
+        "message": "احضار گیند کا سائز"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "کھولنے کا طریقہ منتخب کریں"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "تمام طریقے"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "احضار گیند سے کھولیں"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "احضار پینل سے کھولیں"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "طے شدہ طور پر سائیڈ پینل سے کھلتا ہے۔ ضرورت ہو تو یہاں سے احضار گیند کھول سکتے ہیں۔"
+    },
+    "manage_setting_panel_width": {
+        "message": "احضار پینل کی چوڑائی کی ترتیب"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "یہاں آپ اپنی سہولت کے مطابق احضار پینل کی چوڑائی منتخب کر سکتے ہیں تاکہ معاون کھولنا آسان ہو۔"
+    },
+    "manage_setting_style": {
+        "message": "انداز"
+    },
+    "manage_setting_style_default": {
+        "message": "طے شدہ"
+    },
+    "manage_setting_style_classcial": {
+        "message": "کلاسیکی"
+    },
+    "manage_setting_style_young": {
+        "message": "تازہ"
+    },
+    "manage_setting_style_happy": {
+        "message": "خوشی والا"
+    },
+    "manage_setting_linkaction": {
+        "message": "بک مارک کھولنا"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "موجودہ صفحہ"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "نیا ٹیب"
+    },
+    "manage_setting_font_family": {
+        "message": "فونٹ کی ترتیب"
+    },
+    "manage_setting_font_family_default": {
+        "message": "طے شدہ"
+    },
+    "manage_save": {
+        "message": "تبدیلیاں محفوظ کریں"
+    },
+    "manage_saved_message": {
+        "message": "تبدیلیاں کامیابی سے محفوظ ہو گئیں"
+    },
+    "manage_recovery": {
+        "message": "طے شدہ بحال کریں"
+    },
+    "manage_restore_confirm": {
+        "message": "کیا طے شدہ ترتیب بحال کرنی ہے؟"
+    },
+    "manage_restored_message": {
+        "message": "ترتیب کامیابی سے بحال ہو گئی"
+    },
+    "manage_tool_iexport_all": {
+        "message": "سب منتخب کریں"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "انتخاب الٹیں"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "آپ کے بک مارکس {1} سے زیادہ ہیں، صرف ڈائریکٹریاں دکھائی جائیں گی، اور عمل کی رفتار متاثر ہو سکتی ہے۔"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "بک مارک درخت تازہ کریں"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "بک مارکس درآمد کریں"
+    },
+    "manage_tool_export": {
+        "message": "بک مارکس برآمد کریں"
+    },
+    "manage_check_powerful": {
+        "message": "ہمہ گیر جانچ"
+    },
+    "manage_check_powerful_desc": {
+        "message": "BookmarkMars ویب ورژن دیکھتے وقت معاون آپ کے لیے پہلے سے تمام ناکارہ لنکس چیک کرے گا تاکہ غلط مواد پر کلک نہ ہو۔ نظام بہتر بنایا گیا ہے، کارکردگی اور بینڈوڈتھ زیادہ استعمال نہیں ہوگی۔"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "میرے تمام بک مارک فولڈرز"
+    },
+    "manage_check_directions": {
+        "message": "جانچ کے لیے فولڈر پر کلک کریں"
+    },
+    "manage_check_modal_name": {
+        "message": "جانچ-{1}/حوالہ نتیجہ"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "دوبارہ ہدایت"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "ناکارہ"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "دہرایا ہوا"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "خالی ڈائریکٹری"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "کل {1} بک مارکس کی جانچ"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "منتخب کو تازہ کریں"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "منتخب کو صاف کریں"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "کوئی نتیجہ نہیں"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars معاون ہم وقت سازی"
+    },
+    "manage_setting_newtab": {
+        "message": "خوبصورت صفحہ (اجازت کی سفارش)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "اجازت دیں"
+    },
+    "manage_setting_newtab_no": {
+        "message": "اجازت نہ دیں"
+    },
+    "manage_switch_close_tag": {
+        "message": "بند"
+    },
+    "manage_switch_open_tag": {
+        "message": "چالو"
+    },
+    "manage_setting_language": {
+        "message": "زبان"
+    },
+    "manage_language_default": {
+        "message": "براؤزر کے مطابق"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. وزٹ کے نشان کا کلاؤڈ بیک اپ"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "آپ کو اس خصوصیت کی پوری سمجھ ہونی چاہیے۔ آن کرنے کے بعد آپ کے وزٹ کا نشان کلاؤڈ پر بیک اپ ہوگا۔ یہ ڈیٹا باہر شائع نہیں کیا جائے گا۔ اجازت دینا یا نہ دینا آپ خود طے کریں۔"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "BookmarkMars کے بارے میں"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars ایک براؤزر بک مارک شیئرنگ پلیٹ فارم ہے۔ براؤزر بک مارکس عام طور پر ہر شخص کی مفید ویب سائٹس کو ترتیب دے کر زمروں میں رکھتے ہیں۔ اسی خیال کے تحت اپنے بک مارکس بھی دوسروں کے لیے مفید ہو سکتے ہیں۔ یہ سب کو قبول ہوگا یا نہیں، یہ اب بھی ایک جرات مندانہ کوشش ہے۔"
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars معاون"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. طاقتور بک مارک انتظام، بشمول شامل کرنا، حذف کرنا اور ترمیم"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. طاقتور تلاش، مقامی بک مارکس تلاش کیے جا سکتے ہیں"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. طاقتور بک مارک ہم وقت سازی، تاکہ آپ کے بک مارکس ضائع نہ ہوں"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. طاقتور بک مارک برآمد اور شیئرنگ، یہ ویب سائٹ کے ساتھ استعمال ہو سکتی ہے"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. طاقتور لنک جانچ، ناکارہ لنکس پہلے سے پہچانتی ہے"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "ممنوعہ نیٹ ورک پلیٹ فارمز کا اعلان"
+    },
+    "search_context_menus_title": {
+        "message": "بک مارک تلاش"
+    },
+    "user_vip_type1": {
+        "message": "اعلیٰ VIP"
+    },
+    "user_vip_type2": {
+        "message": "سپر تاحیات VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "VIP رکنیت کے لیے مجھے کلک کریں"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "VIP رکنیت کی تجدید کے لیے مجھے کلک کریں"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars اس صفحے پر استعمال نہیں ہو سکتا"
+    },
+    "not_found_fallback_desc": {
+        "message": "یہ براؤزر کی اپنی اجازت کی پابندی کی وجہ سے ہو سکتا ہے، یا کچھ ویب مواد ممنوعہ فہرست میں شامل ہونے کی وجہ سے۔"
+    },
+    "more_link": {
+        "message": "مزید جاننے کے لیے مجھے کلک کریں"
+    },
+    "friendly_suggestion": {
+        "message": "پرزور مشورہ ہے کہ BookmarkMars کے خوبصورت صفحے کی اجازت دینے کے لیے کلک کریں"
+    },
+    "ucenter_not_login_desc": {
+        "message": "آپ ابھی لاگ ان نہیں ہیں، ذاتی معلومات نہیں دکھائی جا سکتیں"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "لاگ ان کے لیے مجھے کلک کریں"
+    },
+    "ucenter_motto_today": {
+        "message": "آپ کی ہر بات درست ہے، یہ اور بات ہے کہ غلط آپ ہی ہیں"
+    },
+    "ucenter_welcome": {
+        "message": "BookmarkMars معاون میں خوش آمدید"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "رجسٹریشن کی مدت"
+    },
+    "subscribe_title": {
+        "message": "BookmarkMars Pro کھولیں"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» سبسکرپشن کے لیے مخصوص خصوصیت ہے۔"
+    },
+    "subscribe_desc": {
+        "message": "سبسکرپشن کے بعد تمام Pro خصوصیات دستیاب ہیں:"
+    },
+    "subscribe_view_plans": {
+        "message": "سبسکرپشن منصوبے دیکھیں"
+    },
+    "subscribe_later": {
+        "message": "ابھی ضرورت نہیں"
+    },
+    "subscribe_f_sync": {
+        "message": "کلاؤڈ ہم وقت سازی"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "مزید کلاؤڈ بیک اپ"
+    },
+    "subscribe_f_autoSync": {
+        "message": "خودکار ہم وقت سازی"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "حسب ضرورت وال پیپر"
+    },
+    "subscribe_f_convert": {
+        "message": "فائل کی تبدیلی"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "لنک کی جانچ"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "HTML کے طور پر برآمد"
+    },
+    "subscription_days_left": {
+        "message": "{1} دن باقی"
+    },
+    "subscription_free_desc": {
+        "message": "کلاؤڈ ہم وقت سازی، خودکار ہم وقت سازی، لنک جانچ اور مزید خصوصیات کھولیں۔"
+    },
+    "subscription_renew": {
+        "message": "تجدید"
+    },
+    "subscribe_required": {
+        "message": "یہ سبسکرپشن کے لیے مخصوص خصوصیت ہے، سبسکرپشن کے بعد استعمال ہو سکتی ہے۔"
+    },
+    "subscribe_button": {
+        "message": "ابھی سبسکرائب کریں"
+    },
+    "subscription_manage": {
+        "message": "سبسکرپشن کا انتظام"
+    },
+    "ucenter_subscription": {
+        "message": "سبسکرپشن کی حالت"
+    },
+    "subscription_free": {
+        "message": "مفت ورژن"
+    },
+    "subscription_until": {
+        "message": "سبسکرائب شدہ، میعاد {1} تک"
+    },
+    "subscription_lifetime": {
+        "message": "تاحیات سبسکرپشن"
+    },
+    "subscription_all_free": {
+        "message": "فی الحال تمام خصوصیات مفت دستیاب ہیں"
+    },
+    "ucenter_account_type": {
+        "message": "اکاؤنٹ کی قسم"
+    },
+    "ucenter_open_vip": {
+        "message": "VIP کھولنے کے لیے مجھے کلک کریں، خصوصی مراعات پائیں"
+    },
+    "ucenter_greeting": {
+        "message": "سلام، "
+    },
+    "ucenter_logout": {
+        "message": "لاگ آؤٹ"
+    },
+    "network_error": {
+        "message": "نیٹ ورک نہیں یا سرور میں خرابی"
+    },
+    "not_login_notice": {
+        "message": "لاگ ان نہیں"
+    },
+    "backup_success_notice": {
+        "message": "معاون: بک مارکس خودکار ہم وقت ہو گئے"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "شارٹ کٹس کلاؤڈ سے بحال ہو گئے"
+    },
+    "new_tab_memo_title": {
+        "message": "یادداشت"
+    },
+    "new_tab_memo_hint": {
+        "message": "ترمیم کے لیے ایک سطر پر کلک کریں · خودکار محفوظ"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "فوری نوٹ…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "آج کے خیالات…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "بعد میں دیکھیں…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "مت بھولیں…"
+    },
+    "new_tab_convert_title": {
+        "message": "فائل کی تبدیلی"
+    },
+    "new_tab_convert_one": {
+        "message": "ہر بار ایک فائل، 10 MB سے زیادہ نہیں۔"
+    },
+    "new_tab_convert_images": {
+        "message": "ایک ساتھ کئی تصاویر منتخب کر سکتے ہیں، انتخاب کی ترتیب ہی PDF کے صفحات کی ترتیب ہے۔"
+    },
+    "new_tab_convert_choose": {
+        "message": "فائل منتخب کریں"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "تصاویر منتخب کریں"
+    },
+    "new_tab_convert_start": {
+        "message": "تبدیلی شروع کریں"
+    },
+    "new_tab_convert_working": {
+        "message": "تبدیلی ہو رہی ہے…"
+    },
+    "new_tab_convert_download": {
+        "message": "ڈاؤن لوڈ"
+    },
+    "new_tab_convert_login": {
+        "message": "فائل تبدیل کرنے سے پہلے لاگ ان کریں۔"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "لاگ ان"
+    },
+    "new_tab_convert_limit": {
+        "message": "آج کی تبدیلی کی تعداد ختم ہو گئی۔ (روزانہ {1} بار)"
+    },
+    "new_tab_convert_failed": {
+        "message": "تبدیلی ناکام"
+    },
+    "new_tab_convert_too_big": {
+        "message": "ایک فائل 10 MB سے زیادہ نہیں ہو سکتی۔"
+    },
+    "new_tab_convert_too_many": {
+        "message": "ایک بار میں زیادہ سے زیادہ 50 تصاویر تبدیل ہو سکتی ہیں۔"
+    },
+    "new_tab_convert_empty": {
+        "message": "پہلے فائل منتخب کریں۔"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "یہ فائل منتخب تبدیلی سے مطابقت نہیں رکھتی۔"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "تصویر"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "ڈیٹا"
+    },
+    "new_tab_convert_pick": {
+        "message": "ایک تبدیلی منتخب کریں"
+    },
+    "new_tab_tools_title": {
+        "message": "ٹولز"
+    },
+    "new_tab_tools_organize": {
+        "message": "ٹولز کی ترتیب"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "ٹولز کی ترتیب"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "گھسیٹ کر ترتیب · × ہٹائیں · نیچے شامل کریں · بند کرنے پر لاگو"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "ڈائریکٹری سے شامل کریں"
+    },
+    "new_tab_tools_remove": {
+        "message": "ہٹائیں"
+    },
+    "new_tab_tools_empty": {
+        "message": "ابھی کوئی ٹول نہیں"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "شامل کرنے کے لیے ترتیب دبائیں"
+    },
+    "new_tab_category_pin": {
+        "message": "اوپر پن کریں"
+    },
+    "new_tab_folder_tip": {
+        "message": "کھولنے کے لیے کلک کریں · ترمیم کے لیے «ترتیب» دبائیں"
+    },
+    "new_tab_folder_edit": {
+        "message": "شارٹ کٹس میں ترمیم"
+    },
+    "new_tab_folder_organize": {
+        "message": "ترتیب"
+    },
+    "new_tab_folder_done": {
+        "message": "مکمل"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "گھسیٹ کر ترتیب · × ہوم پیج پر واپس · نیچے شامل کریں · بند کرنے پر لاگو"
+    },
+    "new_tab_folder_name": {
+        "message": "فولڈر کا نام"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "فولڈر کا نام"
+    },
+    "new_tab_folder_default_name": {
+        "message": "نیا فولڈر"
+    },
+    "new_tab_folder_add": {
+        "message": "شامل کریں"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "اس صفحے سے شامل کریں"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "یا حسب ضرورت لنک شامل کریں"
+    },
+    "new_tab_folder_pick": {
+        "message": "ایک شارٹ کٹ منتخب کریں…"
+    },
+    "new_tab_folder_eject": {
+        "message": "ہوم پیج پر واپس"
+    },
+    "new_tab_add_folder": {
+        "message": "فولڈر شامل کریں"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "شارٹ کٹ کو فولڈر کی سطر پر گھسیٹ کر اندر ڈالیں۔ ہوم پیج پر فولڈر کھول کر «ترتیب» بھی دبا سکتے ہیں۔"
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars نیا ٹیب"
+    },
+    "new_tab_greeting_morning": {
+        "message": "صبح بخیر — دریافت کے لیے تیار"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "دوپہر بخیر — تجسس برقرار رکھیں"
+    },
+    "new_tab_greeting_evening": {
+        "message": "شام بخیر — اہم بات تلاش کریں"
+    },
+    "new_tab_greeting_night": {
+        "message": "رات گہری ہے، سکون سے دیکھیں"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "حسب ضرورت تلاش"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "براؤزر طے شدہ"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "آواز کی شناخت جاری ہے"
+    },
+    "new_tab_speech_search_error": {
+        "message": "صوتی تلاش کی سہولت نہیں"
+    },
+    "new_tab_search_placeholder": {
+        "message": "کچھ لکھیں..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "بک مارکس"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "تلاش کی ترتیب"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "تلاش"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "بک مارکس"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "تاریخ"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "نام"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "ہوم پیج"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "تلاش کا لنک"
+    },
+    "new_tab_img_change_sug": {
+        "message": "صرف VIP صارفین وال پیپر بدل سکتے ہیں"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "یہ خصوصیت لاگ ان کے بعد دستیاب ہے"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "شارٹ کٹ کی ترمیم"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "کسی سطر پر گھسیٹیں تو وہ جگہ لے لے گی، اصل سطر ایک جگہ پیچھے ہو جائے گی۔"
+    },
+    "new_tab_setting": {
+        "message": "ترتیبات"
+    },
+    "new_tab_link_edit": {
+        "message": "شارٹ کٹس میں ترمیم"
+    },
+    "new_tab_bg_server_change": {
+        "message": "پس منظر بدلیں"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "پس منظر اپ لوڈ کریں"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "حسب ضرورت شامل کریں"
+    },
+    "new_tab_navigation_title": {
+        "message": "نام"
+    },
+    "new_tab_navigation_url": {
+        "message": "لنک"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "شامل کریں"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "استعمال سے پہلے لاگ ان کریں"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "نام خالی نہیں ہو سکتا اور زیادہ سے زیادہ {1} حروف"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "وضاحت زیادہ سے زیادہ {1} حروف"
+    },
+    "collect_create_folder_first": {
+        "message": "پہلے کم از کم ایک مجموعہ بنائیں"
+    },
+    "collect_choose_folder_please": {
+        "message": "براہ کرم ایک مجموعہ منتخب کریں"
+    },
+    "collect_successfully": {
+        "message": "کامیابی سے جمع ہو گیا"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

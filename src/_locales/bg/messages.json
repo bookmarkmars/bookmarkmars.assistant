@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Асистент"
+    },
+    "extension_short_name": {
+        "message": "BM Асистент"
+    },
+    "extension_version": {
+        "message": "Версия V"
+    },
+    "extension_new_version": {
+        "message": "Нова версия V"
+    },
+    "extension_need_upgrade": {
+        "message": "Нова версия"
+    },
+    "extension_upgrade_address": {
+        "message": "Адрес за актуализация"
+    },
+    "extension_upgrade": {
+        "message": "Ново"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Условия за поверителност"
+    },
+    "extension_ball_reset": {
+        "message": "Нулиране на призоваващата топка"
+    },
+    "extension_ball_not_open": {
+        "message": "Призоваващата топка не е включена. Отворете настройките, за да я включите."
+    },
+    "extension_desc": {
+        "message": "Многофункционален инструмент за управление на отметки в браузъра: локално и отдалечено търсене, ръчно и автоматично синхронизиране, експорт и импорт на отметки, настройки на интерфейса за управление, добавяне, изтриване и редактиране на отметки, разкрасяване на новия раздел и други функции."
+    },
+    "extension_last_update": {
+        "message": "Последна актуализация на {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Временно скриване на призоваващата топка"
+    },
+    "header_bookmarks": {
+        "message": "Отметки"
+    },
+    "header_toolbox_official": {
+        "message": "Официален сайт"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Моето"
+    },
+    "header_toolbox_tool": {
+        "message": "Инструменти"
+    },
+    "header_toolbox_setting": {
+        "message": "Настройки"
+    },
+    "header_search_box_local": {
+        "message": "Локално"
+    },
+    "header_search_box_server": {
+        "message": "Отдалечено"
+    },
+    "header_search_box_remote_search": {
+        "message": "Търсене отдалечено"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Търсене сред {1} локални отметки"
+    },
+    "sidebar_search_no_results": {
+        "message": "Няма резултати"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Връзката е копирана"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Празна папка"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Често използвани ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Редактиране"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Преместване"
+    },
+    "sidebar_opreate_add": {
+        "message": "Добавяне"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Опресняване"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Няма отметки"
+    },
+    "sidebar_filter": {
+        "message": "Филтър"
+    },
+    "sidebar_filter_default": {
+        "message": "По подразбиране"
+    },
+    "sidebar_filter_create": {
+        "message": "Време на създаване"
+    },
+    "sidebar_filter_used": {
+        "message": "Последно посещение"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Честота на посещенията"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Низходящо"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Възходящо"
+    },
+    "sidebar_filter_order_default": {
+        "message": "По подразбиране"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Редактиране на отметка"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Редактиране на директория"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Редактиране на разделител"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Изтриване на отметка"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Изтриване на директория"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Изтриване на разделител"
+    },
+    "contextmenu_copy": {
+        "message": "Копиране на връзката"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Добавяне на отметка"
+    },
+    "contextmenu_add_pin": {
+        "message": "Добавяне към често използвани"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Премахване от често използвани"
+    },
+    "contextmenu_add": {
+        "message": "Добавяне на {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Отваряне на BookmarkMars Асистент"
+    },
+    "contextmenu_close_helper": {
+        "message": "Затваряне на BookmarkMars Асистент"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Отваряне или затваряне на асистента"
+    },
+    "contextmenu_add_website": {
+        "message": "Запазване на страницата"
+    },
+    "contextmenu_add_folder": {
+        "message": "Добавяне на колекция"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Редактиране на колекция"
+    },
+    "overlay_bookmark_title": {
+        "message": "Заглавие"
+    },
+    "overlay_bookmark_url": {
+        "message": "Връзка"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Друга информация"
+    },
+    "overlay_cancel": {
+        "message": "Отказ"
+    },
+    "overlay_close": {
+        "message": "Затвори"
+    },
+    "overlay_save": {
+        "message": "Запази"
+    },
+    "overlay_delete": {
+        "message": "Изтрий"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Наистина ли искате да отворите всички {1} отметки, включително отметките в подпапките на избраната папка?"
+    },
+    "overlay_open_children": {
+        "message": "Отвори всички"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Наистина ли искате да отворите всички {1} отметки в подпапките?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Скриване от страничната лента"
+    },
+    "overlay_label_bookmark": {
+        "message": "Отметка"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Имайте предвид: някои връзки могат да ни донесат комисионна."
+    },
+    "overlay_label_dir": {
+        "message": "Директория"
+    },
+    "overlay_label_separator": {
+        "message": "Разделител"
+    },
+    "overlay_add_position": {
+        "message": "Позиция"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Вмъкване най-отпред"
+    },
+    "overlay_add_position_append": {
+        "message": "Вмъкване най-отзад"
+    },
+    "overlay_delete_selected": {
+        "message": "Изтрий избраните елементи"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Наистина ли искате да изтриете избраните елементи? Всички отметки в подпапките на избраните папки също ще бъдат изтрити."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Браузърът {1} поддържа само режим за четене. Можете да запазите с Ctrl+D."
+    },
+    "overlay_collect": {
+        "message": "Запази"
+    },
+    "overlay_collect_title": {
+        "message": "Заглавие на страницата"
+    },
+    "overlay_collect_url": {
+        "message": "Връзка"
+    },
+    "overlay_collect_folder": {
+        "message": "Изберете колекция"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Добавяне на колекция"
+    },
+    "overlay_collect_confirm": {
+        "message": "Потвърди"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Редактиране"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Име на колекцията"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Описание на колекцията"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Публична (видима за всички)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Лична (видима само за вас)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Готово"
+    },
+    "overlay_add_folder_return": {
+        "message": "Назад"
+    },
+    "onboarding_title": {
+        "message": "Страничен панел"
+    },
+    "onboarding_declaration": {
+        "message": "*Декларация: това разширение съдържа партньорски връзки. Кликването върху тях може да ни донесе комисионна."
+    },
+    "onboarding_headline": {
+        "message": "Добре дошли в BookmarkMars Асистент"
+    },
+    "onboarding_config_size": {
+        "message": "Настройка на размера на призоваващата топка"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Задаване на нов раздел"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Препоръчваме да разрешите. Новият раздел ще бъде по-красив."
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Не разрешавай"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Разреши"
+    },
+    "onboarding_auth_or": {
+        "message": "или"
+    },
+    "onboarding_size_tip": {
+        "message": "Изберете размер на призоваващата топка"
+    },
+    "onboarding_finished": {
+        "message": "Започнете"
+    },
+    "onboarding_moon": {
+        "message": "Вълшебна лунна светлина"
+    },
+    "onboarding_water": {
+        "message": "Лека вълничка"
+    },
+    "onboarding_sun": {
+        "message": "Утринна светлина"
+    },
+    "onboarding_desc": {
+        "message": "Отваряйте отметки от левия край на браузъра."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Преместете мишката до левия край, за да отворите"
+    },
+    "panel_guide_right": {
+        "message": "Преместете мишката до десния край и щракнете, за да отворите отметките."
+    },
+    "panel_guide_left": {
+        "message": "Преместете мишката до левия край и щракнете, за да отворите отметките."
+    },
+    "panel_guide_from": {
+        "message": "От {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Натиснете <strong>Запазване на промените</strong>, за да използвате новия раздел."
+    },
+    "manage_title": {
+        "message": "Управление"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Имате незапазено съдържание. Наистина ли искате да напуснете?"
+    },
+    "manage_menu_setting": {
+        "message": "Настройки"
+    },
+    "manage_need_login": {
+        "message": "Тази функция изисква вход. Щракнете, за да влезете."
+    },
+    "manage_menu_tool": {
+        "message": "Инструменти"
+    },
+    "manage_menu_ucenter": {
+        "message": "Моето"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Основна информация"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Център за добавки"
+    },
+    "manage_menu_about": {
+        "message": "Относно"
+    },
+    "manage_menu_about_intro": {
+        "message": "Въведение"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Поверителност"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Отваряне"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Малка топка {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Изберете стил на призоваващата топка, който ви харесва"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Средна топка {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Голяма топка {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Препоръчваме да зададете призоваващата топка под 60px и да я плъзнете в ъгъла на страницата, за да не я докосвате случайно при разглеждане."
+    },
+    "manage_menu_setting_function": {
+        "message": "Функции"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Синхронизиране на данни"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Кратка функция"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Синхронизирането на отметки прехвърля отметките ви на нашите сървъри. Няма да ги променяме или публикуваме. Моля, имайте го предвид."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Предимства: потребители без VIP могат на всеки {1} дни да синхронизират {2} пъти и да пазят най-много {3} последни копия. VIP членовете нямат ограничение и могат да пазят {4} копия."
+    },
+    "manage_tool_backup_right": {
+        "message": "Описание на правата"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Упълномощаване на функцията"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Ръчно синхронизиране на отметки"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Щракнете, за да синхронизирате"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Автоматично синхронизиране на отметки"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Резултат от синхронизирането"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Неуспех"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Тази функция е достъпна само за VIP членове"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Не сте влезли в профила си. Моля, влезте първо."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Автоматичното синхронизиране изисква упълномощаване"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Асистент: автоматичното синхронизиране на отметки не е включено. За сигурност препоръчваме да го включите!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Автоматичното синхронизиране поддържа само под {1} отметки. Синхронизирайте ръчно."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Това действие изисква да упълномощите функцията."
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Експортиране на отметки"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Качване на отметки"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Можете да синхронизирате отметки до {1} MB"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Отметките са синхронизирани"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Синхронизирането на отметки не успя"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Проверка на връзки"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Импорт и експорт"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Информация"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Моите отметки"
+    },
+    "manage_setting_ball_style": {
+        "message": "Стил на призоваващата топка"
+    },
+    "manage_setting_ball_size": {
+        "message": "Размер на призоваващата топка"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Изберете начин на отваряне"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Всички начини"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Отваряне с призоваващата топка"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Отваряне с панела за призоваване"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "По подразбиране се отваря страничният панел. При нужда тук можете да включите призоваващата топка."
+    },
+    "manage_setting_panel_width": {
+        "message": "Ширина на панела за призоваване"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Тук можете да изберете подходяща ширина на панела за призоваване, за да отваряте асистента по-удобно."
+    },
+    "manage_setting_style": {
+        "message": "Стил"
+    },
+    "manage_setting_style_default": {
+        "message": "По подразбиране"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Класически"
+    },
+    "manage_setting_style_young": {
+        "message": "Свеж"
+    },
+    "manage_setting_style_happy": {
+        "message": "Празничен"
+    },
+    "manage_setting_linkaction": {
+        "message": "Отваряне на отметка"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Текуща страница"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Нов раздел"
+    },
+    "manage_setting_font_family": {
+        "message": "Настройки на шрифта"
+    },
+    "manage_setting_font_family_default": {
+        "message": "По подразбиране"
+    },
+    "manage_save": {
+        "message": "Запази промените"
+    },
+    "manage_saved_message": {
+        "message": "Промените са запазени"
+    },
+    "manage_recovery": {
+        "message": "Възстанови по подразбиране"
+    },
+    "manage_restore_confirm": {
+        "message": "Да се възстановят ли настройките по подразбиране?"
+    },
+    "manage_restored_message": {
+        "message": "Настройките са възстановени"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Избери всички"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Обръщане на избора"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Отметките ви са повече от {1}. Ще се показват само директории и това може да забави работата."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Опресняване на дървото с отметки"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Импортиране на отметки"
+    },
+    "manage_tool_export": {
+        "message": "Експортиране на отметки"
+    },
+    "manage_check_powerful": {
+        "message": "Универсална проверка"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Когато разглеждате уебверсията на BookmarkMars, асистентът проверява предварително всички невалидни връзки, за да не кликвате върху неработещо съдържание. Системата е оптимизирана и не изразходва много производителност и трафик."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Всички мои папки с отметки"
+    },
+    "manage_check_directions": {
+        "message": "Щракнете върху папка за проверка"
+    },
+    "manage_check_modal_name": {
+        "message": "Проверка-{1}/Референтни резултати"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Пренасочване"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Невалидна"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Дубликат"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Празна директория"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Проверени са {1} отметки"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Актуализирай избраните"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Изчисти избраните"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Няма резултати"
+    },
+    "manage_tool_backup_name": {
+        "message": "Синхронизиране на BookmarkMars Асистент"
+    },
+    "manage_setting_newtab": {
+        "message": "Разкрасена страница (препоръчва се разрешение)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Разреши"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Не разрешавай"
+    },
+    "manage_switch_close_tag": {
+        "message": "Изключено"
+    },
+    "manage_switch_open_tag": {
+        "message": "Включено"
+    },
+    "manage_setting_language": {
+        "message": "Език"
+    },
+    "manage_language_default": {
+        "message": "Според браузъра"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Облачно резервно копие на историята на посещенията"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Трябва добре да разбирате тази функция. След включване историята на посещенията ви се архивира в облака. Тези данни не се публикуват. Решете сами дали да разрешите."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "За BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars е платформа за споделяне на отметки от браузъра. Отметките в браузъра обикновено събират сайтовете, които всеки смята за полезни, и ги подреждат по категории. Според тази идея вашите отметки също могат да са полезни за други. Дали хората ще го приемат, все още е смел опит."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Асистент"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Мощно управление на отметки, включително добавяне, изтриване и редактиране"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Мощно търсене, с което можете да търсите локални отметки"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Мощно синхронизиране на отметки, за да не ги загубите"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Мощен експорт и споделяне на отметки, което може да се използва заедно със сайта"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Мощна проверка на връзки, която рано разпознава невалидните връзки"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Обявяване на забранени мрежови платформи"
+    },
+    "search_context_menus_title": {
+        "message": "Търсене в отметки"
+    },
+    "user_vip_type1": {
+        "message": "Премиум VIP"
+    },
+    "user_vip_type2": {
+        "message": "Супер доживотен VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Щракнете, за да активирате VIP членство"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Щракнете, за да подновите VIP членството"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars не може да се използва на тази страница"
+    },
+    "not_found_fallback_desc": {
+        "message": "Това може да се дължи на собствените ограничения на разрешенията на браузъра или на това, че част от съдържанието на страницата е в черния списък."
+    },
+    "more_link": {
+        "message": "Щракнете, за да научите повече"
+    },
+    "friendly_suggestion": {
+        "message": "Силно препоръчваме да разрешите разкрасената страница на BookmarkMars."
+    },
+    "ucenter_not_login_desc": {
+        "message": "Не сте влезли, затова личната информация не може да се покаже."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Щракнете, за да влезете"
+    },
+    "ucenter_motto_today": {
+        "message": "Всичко, което казваш, е вярно — кой би те оставил да грешиш?"
+    },
+    "ucenter_welcome": {
+        "message": "Добре дошли в BookmarkMars Асистент"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Време от регистрацията"
+    },
+    "subscribe_title": {
+        "message": "Отключете BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ е функция само за абонати."
+    },
+    "subscribe_desc": {
+        "message": "Абонирайте се и ползвайте всички Pro функции:"
+    },
+    "subscribe_view_plans": {
+        "message": "Вижте плановете"
+    },
+    "subscribe_later": {
+        "message": "Не сега"
+    },
+    "subscribe_f_sync": {
+        "message": "Облачна синхронизация"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Още облачни резервни копия"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Автоматична синхронизация"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Персонализиран тапет"
+    },
+    "subscribe_f_convert": {
+        "message": "Преобразуване на файлове"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Проверка на връзки"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Експорт като HTML"
+    },
+    "subscription_days_left": {
+        "message": "Остават {1} дни"
+    },
+    "subscription_free_desc": {
+        "message": "Отключете облачна синхронизация, автоматична синхронизация, проверка на връзки и други."
+    },
+    "subscription_renew": {
+        "message": "Подновяване"
+    },
+    "subscribe_required": {
+        "message": "Това е функция само за абонати. Абонирайте се, за да я използвате."
+    },
+    "subscribe_button": {
+        "message": "Абонирайте се сега"
+    },
+    "subscription_manage": {
+        "message": "Управление на абонамента"
+    },
+    "ucenter_subscription": {
+        "message": "Състояние на абонамента"
+    },
+    "subscription_free": {
+        "message": "Безплатна версия"
+    },
+    "subscription_until": {
+        "message": "Абонирани сте, валидно до {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Доживотен абонамент"
+    },
+    "subscription_all_free": {
+        "message": "В момента всички функции са безплатни"
+    },
+    "ucenter_account_type": {
+        "message": "Тип на акаунта"
+    },
+    "ucenter_open_vip": {
+        "message": "Щракнете, за да активирате VIP и да ползвате привилегиите"
+    },
+    "ucenter_greeting": {
+        "message": "Здравей, "
+    },
+    "ucenter_logout": {
+        "message": "Изход"
+    },
+    "network_error": {
+        "message": "Няма мрежа или сървърът е повреден"
+    },
+    "not_login_notice": {
+        "message": "Не сте влезли"
+    },
+    "backup_success_notice": {
+        "message": "Асистент: отметките са синхронизирани автоматично"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Преките пътища са възстановени от облака"
+    },
+    "new_tab_memo_title": {
+        "message": "Бележки"
+    },
+    "new_tab_memo_hint": {
+        "message": "Щракнете върху ред, за да редактирате · запазва се автоматично"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Запиши нещо…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Днешна мисъл…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Виж по-късно…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Не забравяй…"
+    },
+    "new_tab_convert_title": {
+        "message": "Преобразуване на файлове"
+    },
+    "new_tab_convert_one": {
+        "message": "По един файл, не повече от 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Можете да изберете няколко изображения наведнъж. Редът на избора е редът на страниците в PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Избор на файл"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Избор на изображения"
+    },
+    "new_tab_convert_start": {
+        "message": "Започни преобразуването"
+    },
+    "new_tab_convert_working": {
+        "message": "Преобразуване…"
+    },
+    "new_tab_convert_download": {
+        "message": "Изтегляне"
+    },
+    "new_tab_convert_login": {
+        "message": "Влезте в профила си, преди да преобразувате файлове."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Вход"
+    },
+    "new_tab_convert_limit": {
+        "message": "Преобразуванията за днес са изчерпани. ({1} пъти на ден)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Преобразуването не успя"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Един файл не може да надвишава 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Наведнъж можете да преобразувате най-много 50 изображения."
+    },
+    "new_tab_convert_empty": {
+        "message": "Първо изберете файл."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Този файл не съответства на избраното преобразуване."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Изображения"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Данни"
+    },
+    "new_tab_convert_pick": {
+        "message": "Изберете преобразуване"
+    },
+    "new_tab_tools_title": {
+        "message": "Инструменти"
+    },
+    "new_tab_tools_organize": {
+        "message": "Подреждане на инструменти"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Подреждане на инструменти"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Плъзнете за подреждане · × премахва · добавяне отдолу · затворете, за да се приложи"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Добавяне от каталога"
+    },
+    "new_tab_tools_remove": {
+        "message": "Премахни"
+    },
+    "new_tab_tools_empty": {
+        "message": "Все още няма инструменти"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Щракнете върху Подреждане, за да добавите"
+    },
+    "new_tab_category_pin": {
+        "message": "Закачи горе"
+    },
+    "new_tab_folder_tip": {
+        "message": "Щракнете, за да отворите · щракнете върху Подреждане, за да редактирате"
+    },
+    "new_tab_folder_edit": {
+        "message": "Редактиране на преки пътища"
+    },
+    "new_tab_folder_organize": {
+        "message": "Подреждане"
+    },
+    "new_tab_folder_done": {
+        "message": "Готово"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Плъзнете за подреждане · × обратно към началната страница · добавяне отдолу · затворете, за да се приложи"
+    },
+    "new_tab_folder_name": {
+        "message": "Име на папката"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Име на папката"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Нова папка"
+    },
+    "new_tab_folder_add": {
+        "message": "Добави"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Добавяне от тази страница"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Или добавете персонализирана връзка"
+    },
+    "new_tab_folder_pick": {
+        "message": "Изберете пряк път…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Върни на началната страница"
+    },
+    "new_tab_add_folder": {
+        "message": "Добави папка"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Плъзнете пряк път върху реда на папката, за да го поставите вътре. Можете също да отворите папката на началната страница и да щракнете върху Подреждане."
+    },
+    "new_tab_title": {
+        "message": "Нов раздел на BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Добро утро — готови за откривателство"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Добър ден — запазете любопитството"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Добър вечер — намерете важното"
+    },
+    "new_tab_greeting_night": {
+        "message": "Късно е, разглеждайте спокойно"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Персонализирано търсене"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "По подразбиране за браузъра"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Разпознаване на реч"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Гласовото търсене не се поддържа"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Въведете нещо..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Отметки"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Настройки на търсенето"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Търсене"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Отметки"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "История"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Име"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Начална страница"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Връзка за заявка"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Само VIP потребители могат да сменят тапета"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Тази функция изисква вход"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Редактиране на преки пътища"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Пуснете върху ред, за да заемете това място. Първоначалният ред се измества с една позиция назад."
+    },
+    "new_tab_setting": {
+        "message": "Настройки"
+    },
+    "new_tab_link_edit": {
+        "message": "Редактиране на преки пътища"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Смяна на фона"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Качване на фон"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Персонализирано добавяне"
+    },
+    "new_tab_navigation_title": {
+        "message": "Име"
+    },
+    "new_tab_navigation_url": {
+        "message": "Връзка"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Добави"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Влезте, преди да използвате това"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Името не може да е празно и е най-много {1} знака"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Описанието е най-много {1} знака"
+    },
+    "collect_create_folder_first": {
+        "message": "Първо създайте поне една колекция"
+    },
+    "collect_choose_folder_please": {
+        "message": "Изберете колекция"
+    },
+    "collect_successfully": {
+        "message": "Успешно запазено"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

@@ -4,7 +4,7 @@ body > section#wrapper {
     content: "";
     position: absolute;
     top: -10px;
-    left: 0;
+    inset-inline-start: 0;
     width: $manageMenuWidth;
     height: calc(100% + 20px);
     background: $manageMenuBackground;
@@ -33,7 +33,7 @@ body > section#wrapper {
           height:$manageLogoHeight;
           width: $manageMenuWidth;
           z-index: 3;
-          margin-left: -12px;
+          margin-inline-start: -12px;
           background-position:center;
           background-repeat:no-repeat;
           background-size:calc(#{$manageMenuWidth} - 60px); 
@@ -75,11 +75,11 @@ body > section#wrapper {
               content: "";
               position: absolute;
               top: 12px;
-              right: 0;
+              inset-inline-end: 0;
               width: 0;
               height: 0;
               border: 10px solid transparent;
-              border-right-color: $bodyBackground;
+              border-inline-end-color: $bodyBackground;
             }
 
             > a {
@@ -104,14 +104,16 @@ body > section#wrapper {
             position: relative;
             display: block;
             width: 100%;
-            padding: 0 10px 0 52px;
+            padding-inline: 52px 10px;
             color: $manageMenuText;
             transition: background 0.5s;
             
             &::before {
               width: 32px !important;
-              left: 22px !important;
-              -webkit-mask-position: left center !important;
+              left: auto !important;
+              right: auto !important;
+              inset-inline-start: 22px !important;
+              -webkit-mask-position: inline-start center !important;
               pointer-events: none;
             }
           }
@@ -129,7 +131,7 @@ body > section#wrapper {
           }
 
           > ul {
-            margin-left: 30px;
+            margin-inline-start: 30px;
             height: 0;
             transition: height 0.3s;
             overflow: hidden;
@@ -138,13 +140,17 @@ body > section#wrapper {
               line-height: 30px;
 
               > a {
-                padding: 0 10px 0 22px;
+                padding-inline: 22px 10px;
                 font-size: 90%;
 
                 &::before {
                   content: ">";
                   position: absolute;
-                  left: 12px !important;
+                  inset-inline-start: 12px !important;
+
+                  html[dir="rtl"] & {
+                    transform: scaleX(-1);
+                  }
                 }
 
                 &::after {

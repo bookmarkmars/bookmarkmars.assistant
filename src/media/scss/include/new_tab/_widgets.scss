@@ -17,6 +17,7 @@
     position: relative;
     box-sizing: border-box;
     width: 100%;
+    min-width: 0;
     min-height: 132px;
     padding: 16px 18px;
     border-radius: 20px;
@@ -245,9 +246,15 @@
     justify-content: space-between;
     gap: 8px;
     margin-bottom: 10px;
+    min-width: 0;
   }
 
   > .nt-tools-head-row > .nt-tools-head {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.06em;
@@ -257,7 +264,9 @@
   }
 
   > .nt-tools-head-row > button.nt-tools-edit {
-    flex-shrink: 0;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 58%;
     height: 24px;
     padding: 0 10px;
     border-radius: 999px;
@@ -268,6 +277,9 @@
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
     cursor: pointer;
 
     &:hover {

@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Asszisztens"
+    },
+    "extension_short_name": {
+        "message": "BM Asszisztens"
+    },
+    "extension_version": {
+        "message": "Verzió V"
+    },
+    "extension_new_version": {
+        "message": "Új verzió V"
+    },
+    "extension_need_upgrade": {
+        "message": "Új verzió érhető el"
+    },
+    "extension_upgrade_address": {
+        "message": "Frissítési cím"
+    },
+    "extension_upgrade": {
+        "message": "Új"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Adatvédelmi feltételek"
+    },
+    "extension_ball_reset": {
+        "message": "Idézőgömb visszaállítása"
+    },
+    "extension_ball_not_open": {
+        "message": "Az idézőgömb nincs megnyitva. A megnyitáshoz lépjen a beállításokhoz."
+    },
+    "extension_desc": {
+        "message": "Többfunkciós böngésző-könyvjelzőkezelő: helyi és távoli keresés, kézi és automatikus szinkronizálás, export és import, a kezelőfelület beállításai, könyvjelzők hozzáadása, törlése és módosítása, valamint az új lap szépítése."
+    },
+    "extension_last_update": {
+        "message": "Utolsó frissítés: {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Idézőgömb ideiglenes elrejtése"
+    },
+    "header_bookmarks": {
+        "message": "Könyvjelzők"
+    },
+    "header_toolbox_official": {
+        "message": "Hivatalos oldal"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Saját"
+    },
+    "header_toolbox_tool": {
+        "message": "Eszközök"
+    },
+    "header_toolbox_setting": {
+        "message": "Beállítások"
+    },
+    "header_search_box_local": {
+        "message": "Helyi"
+    },
+    "header_search_box_server": {
+        "message": "Távoli"
+    },
+    "header_search_box_remote_search": {
+        "message": "Távoli keresés"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Helyi keresés, összesen {1} könyvjelző"
+    },
+    "sidebar_search_no_results": {
+        "message": "Nincs találat"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "A hivatkozás másolva"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Üres mappa"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Gyakran használt ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Szerkesztés"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Áthelyezés"
+    },
+    "sidebar_opreate_add": {
+        "message": "Hozzáadás"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Frissítés"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Nincsenek könyvjelzők"
+    },
+    "sidebar_filter": {
+        "message": "Szűrő"
+    },
+    "sidebar_filter_default": {
+        "message": "Alapértelmezett"
+    },
+    "sidebar_filter_create": {
+        "message": "Létrehozás ideje"
+    },
+    "sidebar_filter_used": {
+        "message": "Utolsó látogatás"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Látogatási gyakoriság"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Csökkenő"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Növekvő"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Alapértelmezett"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Könyvjelző szerkesztése"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Könyvtár szerkesztése"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Elválasztó szerkesztése"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Könyvjelző törlése"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Könyvtár törlése"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Elválasztó törlése"
+    },
+    "contextmenu_copy": {
+        "message": "Hivatkozás másolása"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Könyvjelző hozzáadása"
+    },
+    "contextmenu_add_pin": {
+        "message": "Hozzáadás a gyakoriakhoz"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Eltávolítás a gyakoriak közül"
+    },
+    "contextmenu_add": {
+        "message": "{1} hozzáadása"
+    },
+    "contextmenu_open_helper": {
+        "message": "BookmarkMars Asszisztens megnyitása"
+    },
+    "contextmenu_close_helper": {
+        "message": "BookmarkMars Asszisztens bezárása"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Asszisztens nyitása és zárása"
+    },
+    "contextmenu_add_website": {
+        "message": "Oldal gyűjtése"
+    },
+    "contextmenu_add_folder": {
+        "message": "Gyűjtemény hozzáadása"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Gyűjtemény szerkesztése"
+    },
+    "overlay_bookmark_title": {
+        "message": "Cím"
+    },
+    "overlay_bookmark_url": {
+        "message": "Hivatkozás"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Egyéb információ"
+    },
+    "overlay_cancel": {
+        "message": "Mégse"
+    },
+    "overlay_close": {
+        "message": "Bezárás"
+    },
+    "overlay_save": {
+        "message": "Mentés"
+    },
+    "overlay_delete": {
+        "message": "Törlés"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Biztosan megnyitja mind a {1} könyvjelzőt, beleértve a kijelölt mappa almappáinak könyvjelzőit is?"
+    },
+    "overlay_open_children": {
+        "message": "Összes megnyitása"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Biztosan megnyitja mind a {1} almappa könyvjelzőit?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Elrejtés az oldalsávról"
+    },
+    "overlay_label_bookmark": {
+        "message": "Könyvjelző"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Tudjon róla: egyes hivatkozások jutalékot hozhatnak nekünk"
+    },
+    "overlay_label_dir": {
+        "message": "Könyvtár"
+    },
+    "overlay_label_separator": {
+        "message": "Elválasztó"
+    },
+    "overlay_add_position": {
+        "message": "Pozíció"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Beszúrás a legelejére"
+    },
+    "overlay_add_position_append": {
+        "message": "Beszúrás a legvégére"
+    },
+    "overlay_delete_selected": {
+        "message": "Kijelölt elemek törlése"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Biztosan törli a kijelölt elemeket? A kijelölt mappa összes almappájának könyvjelzői is törlődnek."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "A {1} böngésző csak olvasási módot támogat. A Ctrl+D billentyűvel könyvjelzőzhet."
+    },
+    "overlay_collect": {
+        "message": "Gyűjtés"
+    },
+    "overlay_collect_title": {
+        "message": "Oldalcím"
+    },
+    "overlay_collect_url": {
+        "message": "Hivatkozás"
+    },
+    "overlay_collect_folder": {
+        "message": "Gyűjtemény választása"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Gyűjtemény hozzáadása"
+    },
+    "overlay_collect_confirm": {
+        "message": "Rendben"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Szerkesztés"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Gyűjtemény neve"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Gyűjtemény leírása"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Nyilvános (mindenki látja)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privát (csak Ön látja)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Kész"
+    },
+    "overlay_add_folder_return": {
+        "message": "Vissza"
+    },
+    "onboarding_title": {
+        "message": "Oldalpanel"
+    },
+    "onboarding_declaration": {
+        "message": "*Nyilatkozat: Ez a bővítmény partneri hivatkozásokat tartalmaz. A rájuk kattintás jutalékot hozhat nekünk."
+    },
+    "onboarding_headline": {
+        "message": "Üdvözli a BookmarkMars Asszisztens"
+    },
+    "onboarding_config_size": {
+        "message": "Idézőgömb méretének beállítása"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Új lap beállítása"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Javasoljuk az engedélyezést, így az új lap szebb lesz"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Nincs engedély"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Engedélyezés"
+    },
+    "onboarding_auth_or": {
+        "message": "vagy"
+    },
+    "onboarding_size_tip": {
+        "message": "Válassza ki az idézőgömb méretét"
+    },
+    "onboarding_finished": {
+        "message": "Kezdje el a használatot"
+    },
+    "onboarding_moon": {
+        "message": "Varázslatos holdfény"
+    },
+    "onboarding_water": {
+        "message": "Lágy vízfodrok"
+    },
+    "onboarding_sun": {
+        "message": "Reggeli napfény"
+    },
+    "onboarding_desc": {
+        "message": "Nyissa meg a könyvjelzőket a böngésző bal széléről."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Vigye az egeret a bal szélre a megnyitáshoz"
+    },
+    "panel_guide_right": {
+        "message": "Vigye az egeret a jobb szélre, és kattintson a könyvjelzők megnyitásához."
+    },
+    "panel_guide_left": {
+        "message": "Vigye az egeret a bal szélre, és kattintson a könyvjelzők megnyitásához."
+    },
+    "panel_guide_from": {
+        "message": "Forrás: {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Az új lap használatához kattintson a <strong>Módosítások megtartása</strong> gombra."
+    },
+    "manage_title": {
+        "message": "Kezelés"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Mentetlen tartalma van. Biztosan elhagyja az oldalt?"
+    },
+    "manage_menu_setting": {
+        "message": "Beállítások"
+    },
+    "manage_need_login": {
+        "message": "A funkció használatához be kell jelentkezni. Kattintson ide a bejelentkezéshez"
+    },
+    "manage_menu_tool": {
+        "message": "Eszközök"
+    },
+    "manage_menu_ucenter": {
+        "message": "Saját"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Alapadatok"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Bővítményközpont"
+    },
+    "manage_menu_about": {
+        "message": "Névjegy"
+    },
+    "manage_menu_about_intro": {
+        "message": "Bemutatkozás"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Adatvédelem"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Megnyitás"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Kis gömb {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Válasszon egy Önnek tetsző idézőgömb-stílust"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Közepes gömb {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Nagy gömb {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Javasoljuk, hogy az idézőgömböt 60px alá állítsa, és húzza a weboldal sarkába, hogy böngészés közben ne érjen hozzá véletlenül."
+    },
+    "manage_menu_setting_function": {
+        "message": "Funkciók"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Adatszinkronizálás"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Egyszerű funkciók"
+    },
+    "manage_tool_backup_desc": {
+        "message": "A könyvjelző-szinkronizálás a könyvjelzőit a szervereinkre menti. Nem módosítjuk és nem tesszük őket nyilvánossá. Kérjük, vegye ezt tudomásul."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Előnyök: a nem VIP tagok {1} naponta {2} alkalommal szinkronizálhatnak, és legfeljebb {3} legújabb másolatot őrizhetnek meg. A VIP tagok korlátlanul szinkronizálhatnak, és {4} másolatot őrizhetnek meg."
+    },
+    "manage_tool_backup_right": {
+        "message": "Előnyök leírása"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Funkcióengedély"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Könyvjelzők kézi szinkronizálása"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Kattintson a szinkronizáláshoz"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Könyvjelzők automatikus szinkronizálása"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Szinkronizálás eredménye"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Sikertelen"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Ez a funkció csak VIP tagoknak érhető el"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Nincs bejelentkezve. Kérjük, először jelentkezzen be."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Az automatikus szinkronizáláshoz funkcióengedély szükséges"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Asszisztens: Nincs bekapcsolva a könyvjelzők automatikus szinkronizálása. A biztonság érdekében javasoljuk, hogy kapcsolja be!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Az automatikus szinkronizálás csak {1} könyvjelzőnél kevesebbet támogat. Kérjük, szinkronizáljon kézzel."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Ehhez a művelethez az Ön funkcióengedélye szükséges"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Könyvjelzők exportálása"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Könyvjelzők feltöltése"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Legfeljebb {1}M könyvjelző szinkronizálható"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "A könyvjelzők szinkronizálása sikerült"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "A könyvjelzők szinkronizálása sikertelen"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Hivatkozásellenőrzés"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import és export"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Információ"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Könyvjelzőim"
+    },
+    "manage_setting_ball_style": {
+        "message": "Idézőgömb stílusa"
+    },
+    "manage_setting_ball_size": {
+        "message": "Idézőgömb mérete"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Megnyitási mód választása"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Minden mód"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Megnyitás idézőgömbbel"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Megnyitás idézőpanellel"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Alapértelmezés szerint az oldalpanel nyílik meg. Szükség esetén itt bekapcsolhatja az idézőgömböt."
+    },
+    "manage_setting_panel_width": {
+        "message": "Idézőpanel szélessége"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Itt kiválaszthatja az Önnek megfelelő idézőpanel-szélességet, hogy könnyebben megnyithassa az asszisztenst."
+    },
+    "manage_setting_style": {
+        "message": "Stílus"
+    },
+    "manage_setting_style_default": {
+        "message": "Alapértelmezett"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasszikus"
+    },
+    "manage_setting_style_young": {
+        "message": "Friss"
+    },
+    "manage_setting_style_happy": {
+        "message": "Ünnepi"
+    },
+    "manage_setting_linkaction": {
+        "message": "Könyvjelző megnyitása"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Jelenlegi oldal"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Új lap"
+    },
+    "manage_setting_font_family": {
+        "message": "Betűtípus"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Alapértelmezett"
+    },
+    "manage_save": {
+        "message": "Módosítások mentése"
+    },
+    "manage_saved_message": {
+        "message": "A módosítások mentése sikerült"
+    },
+    "manage_recovery": {
+        "message": "Alapértelmezés visszaállítása"
+    },
+    "manage_restore_confirm": {
+        "message": "Visszaállítja az alapértelmezett beállításokat?"
+    },
+    "manage_restored_message": {
+        "message": "A beállítások visszaállítása sikerült"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Összes kijelölése"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Kijelölés megfordítása"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Több mint {1} könyvjelzője van. Csak a könyvtárak jelennek meg, és ez lassíthatja a műveleteket."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Könyvjelzőfa frissítése"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Könyvjelzők importálása"
+    },
+    "manage_tool_export": {
+        "message": "Könyvjelzők exportálása"
+    },
+    "manage_check_powerful": {
+        "message": "Univerzális ellenőrzés"
+    },
+    "manage_check_powerful_desc": {
+        "message": "A BookmarkMars webes változatának böngészésekor az asszisztens előre ellenőrzi az érvénytelen hivatkozásokat, hogy ne kattintson érvénytelen tartalomra. A rendszer optimalizált, így nem fogyaszt sok teljesítményt vagy sávszélességet."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Az összes könyvjelzőmappám"
+    },
+    "manage_check_directions": {
+        "message": "Kattintson a mappára az ellenőrzéshez"
+    },
+    "manage_check_modal_name": {
+        "message": "Ellenőrzés-{1}/Referenciaeredmény"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Átirányítás"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Érvénytelen"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Ismétlődő"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Üres könyvtár"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Összesen {1} könyvjelző ellenőrizve"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Kijelöltek frissítése"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Kijelöltek törlése"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Nincs találat"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars Asszisztens szinkronizálás"
+    },
+    "manage_setting_newtab": {
+        "message": "Szépített lap (engedélyezés javasolt)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Engedélyezés"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Nincs engedély"
+    },
+    "manage_switch_close_tag": {
+        "message": "Ki"
+    },
+    "manage_switch_open_tag": {
+        "message": "Be"
+    },
+    "manage_setting_language": {
+        "message": "Nyelv"
+    },
+    "manage_language_default": {
+        "message": "A böngésző szerint"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Látogatási nyomvonal felhőmentése"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Ezt a funkciót teljesen meg kell értenie. Bekapcsolás után a látogatási nyomvonala a felhőbe kerül. Ezek az adatok nem lesznek nyilvánosak. Ön dönti el, engedélyezi-e."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "A BookmarkMars névjegye"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "A BookmarkMars egy platform a böngészőkönyvjelzők megosztására. A könyvjelzők általában azokat a webhelyeket rendezik, amelyeket valaki hasznosnak talál, kategóriákba sorolva. Ebből következően a saját könyvjelzői másoknak is hasznosak lehetnek. Hogy elfogadják-e, az még merész kísérlet."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Asszisztens"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Hatékony könyvjelzőkezelés, beleértve a hozzáadást, a törlést és a módosítást"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Hatékony keresés, amellyel a helyi könyvjelzők között lehet keresni"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Hatékony könyvjelző-szinkronizálás, hogy a könyvjelzői ne vesszenek el"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Hatékony könyvjelző-export és megosztás, a webhellyel együtt használható"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Hatékony hivatkozásellenőrzés, amely időben felismeri az érvénytelen hivatkozásokat"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Tiltott webes platformok közzététele"
+    },
+    "search_context_menus_title": {
+        "message": "Könyvjelzőkeresés"
+    },
+    "user_vip_type1": {
+        "message": "Haladó VIP"
+    },
+    "user_vip_type2": {
+        "message": "Szuper életre szóló VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Kattintson a VIP tagság megnyitásához"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Kattintson a VIP tagság megújításához"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "A BookmarkMars ezen az oldalon nem használható"
+    },
+    "not_found_fallback_desc": {
+        "message": "Ennek oka lehet a böngésző saját jogosultsági korlátozása, vagy hogy egyes webes tartalmak tiltólistára kerültek."
+    },
+    "more_link": {
+        "message": "Kattintson a további információkért"
+    },
+    "friendly_suggestion": {
+        "message": "Nyomatékosan javasoljuk, hogy kattintson a BookmarkMars szépített lap engedélyezéséhez"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Még nincs bejelentkezve, ezért a személyes adatok nem jeleníthetők meg"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Kattintson a bejelentkezéshez"
+    },
+    "ucenter_motto_today": {
+        "message": "Mindenben igazad van. Kár, hogy pont te tévedsz."
+    },
+    "ucenter_welcome": {
+        "message": "Üdvözöljük a BookmarkMars Asszisztensben"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Regisztráció óta eltelt idő"
+    },
+    "subscribe_title": {
+        "message": "BookmarkMars Pro feloldása"
+    },
+    "subscribe_locked": {
+        "message": "A(z) «{1}» előfizetéses funkció."
+    },
+    "subscribe_desc": {
+        "message": "Előfizetés után az összes Pro funkció elérhető:"
+    },
+    "subscribe_view_plans": {
+        "message": "Előfizetési csomagok megtekintése"
+    },
+    "subscribe_later": {
+        "message": "Most nincs rá szükség"
+    },
+    "subscribe_f_sync": {
+        "message": "Felhőszinkronizálás"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Több felhőmentés"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatikus szinkronizálás"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Egyéni háttérkép"
+    },
+    "subscribe_f_convert": {
+        "message": "Fájlkonvertálás"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Hivatkozásellenőrzés"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Exportálás HTML-ként"
+    },
+    "subscription_days_left": {
+        "message": "{1} nap van hátra"
+    },
+    "subscription_free_desc": {
+        "message": "Oldja fel a felhőszinkronizálást, az automatikus szinkronizálást, a hivatkozásellenőrzést és további funkciókat."
+    },
+    "subscription_renew": {
+        "message": "Megújítás"
+    },
+    "subscribe_required": {
+        "message": "Ez előfizetéses funkció. Előfizetés után használható."
+    },
+    "subscribe_button": {
+        "message": "Előfizetés most"
+    },
+    "subscription_manage": {
+        "message": "Előfizetés kezelése"
+    },
+    "ucenter_subscription": {
+        "message": "Előfizetés állapota"
+    },
+    "subscription_free": {
+        "message": "Ingyenes verzió"
+    },
+    "subscription_until": {
+        "message": "Előfizetve, érvényes eddig: {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Életre szóló előfizetés"
+    },
+    "subscription_all_free": {
+        "message": "Jelenleg minden funkció ingyenesen elérhető"
+    },
+    "ucenter_account_type": {
+        "message": "Fióktípus"
+    },
+    "ucenter_open_vip": {
+        "message": "Kattintson a VIP megnyitásához, és élvezze a kiváltságokat"
+    },
+    "ucenter_greeting": {
+        "message": "Szia, "
+    },
+    "ucenter_logout": {
+        "message": "Kijelentkezés"
+    },
+    "network_error": {
+        "message": "Nincs hálózat, vagy a szerver hibás"
+    },
+    "not_login_notice": {
+        "message": "Nincs bejelentkezve"
+    },
+    "backup_success_notice": {
+        "message": "Asszisztens: a könyvjelzők automatikus szinkronizálása sikerült"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Parancsikonok visszaállítva a felhőből"
+    },
+    "new_tab_memo_title": {
+        "message": "Jegyzet"
+    },
+    "new_tab_memo_hint": {
+        "message": "Kattintson egy sorra a szerkesztéshez · Automatikus mentés"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Írja ide…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Mai gondolatok…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Később megnézni…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Ne feledje…"
+    },
+    "new_tab_convert_title": {
+        "message": "Fájlkonvertálás"
+    },
+    "new_tab_convert_one": {
+        "message": "Egyszerre egy fájl, legfeljebb 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Több képet is kiválaszthat egyszerre. A kiválasztás sorrendje lesz a PDF oldalainak sorrendje."
+    },
+    "new_tab_convert_choose": {
+        "message": "Fájl kiválasztása"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Képek kiválasztása"
+    },
+    "new_tab_convert_start": {
+        "message": "Konvertálás indítása"
+    },
+    "new_tab_convert_working": {
+        "message": "Konvertálás…"
+    },
+    "new_tab_convert_download": {
+        "message": "Letöltés"
+    },
+    "new_tab_convert_login": {
+        "message": "A fájlok konvertálása előtt jelentkezzen be."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Bejelentkezés"
+    },
+    "new_tab_convert_limit": {
+        "message": "A mai konvertálások elfogytak. (Naponta {1} alkalom)"
+    },
+    "new_tab_convert_failed": {
+        "message": "A konvertálás sikertelen"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Egy fájl nem lehet nagyobb 10 MB-nál."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Egyszerre legfeljebb 50 kép konvertálható."
+    },
+    "new_tab_convert_empty": {
+        "message": "Először válasszon fájlt."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Ez a fájl nem felel meg a kiválasztott konvertálásnak."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Kép"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Adat"
+    },
+    "new_tab_convert_pick": {
+        "message": "Válasszon egy konvertálást"
+    },
+    "new_tab_tools_title": {
+        "message": "Eszközök"
+    },
+    "new_tab_tools_organize": {
+        "message": "Eszközök rendezése"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Eszközök rendezése"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Húzással rendezés · × eltávolítás · lent hozzáadható · a bezárás érvényesíti"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Hozzáadás könyvtárból"
+    },
+    "new_tab_tools_remove": {
+        "message": "Eltávolítás"
+    },
+    "new_tab_tools_empty": {
+        "message": "Még nincsenek eszközök"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "A Rendezés gombbal adhat hozzá"
+    },
+    "new_tab_category_pin": {
+        "message": "Rögzítés felülre"
+    },
+    "new_tab_folder_tip": {
+        "message": "Kattintson a megnyitáshoz · szerkesztéshez kattintson a «Rendezés» gombra"
+    },
+    "new_tab_folder_edit": {
+        "message": "Parancsikonok szerkesztése"
+    },
+    "new_tab_folder_organize": {
+        "message": "Rendezés"
+    },
+    "new_tab_folder_done": {
+        "message": "Kész"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Húzással rendezés · × vissza a kezdőlapra · lent hozzáadható · a bezárás érvényesíti"
+    },
+    "new_tab_folder_name": {
+        "message": "Mappa neve"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Mappa neve"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Új mappa"
+    },
+    "new_tab_folder_add": {
+        "message": "Hozzáadás"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Hozzáadás erről az oldalról"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Vagy egyéni hivatkozás hozzáadása"
+    },
+    "new_tab_folder_pick": {
+        "message": "Válasszon egy parancsikont…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Vissza a kezdőlapra"
+    },
+    "new_tab_add_folder": {
+        "message": "Mappa hozzáadása"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Húzza a parancsikont a mappa sorára a behelyezéshez. A kezdőlapon megnyitott mappában a «Rendezés» is használható."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars új lap"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Jó reggelt — készen áll a felfedezésre"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Jó napot — maradjon kíváncsi"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Jó estét — találja meg a fontosat"
+    },
+    "new_tab_greeting_night": {
+        "message": "Késő van, böngésszen nyugodtan"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Egyéni keresés"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Böngésző alapértelmezése"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Beszédfelismerés folyamatban"
+    },
+    "new_tab_speech_search_error": {
+        "message": "A hangalapú keresés nem támogatott"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Írjon be valamit..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Könyvjelzők"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Keresés beállításai"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Keresés"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Könyvjelzők"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Előzmények"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Név"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Kezdőlap"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Lekérdezési hivatkozás"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Csak VIP felhasználók válthatnak háttérképet"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "A funkcióhoz be kell jelentkezni"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Parancsikon szerkesztése"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Húzza egy sorra, hogy elfoglalja a helyét; az eredeti sor eggyel hátrébb csúszik."
+    },
+    "new_tab_setting": {
+        "message": "Beállítások"
+    },
+    "new_tab_link_edit": {
+        "message": "Parancsikonok szerkesztése"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Háttér váltása"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Háttér feltöltése"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Egyéni hozzáadás"
+    },
+    "new_tab_navigation_title": {
+        "message": "Név"
+    },
+    "new_tab_navigation_url": {
+        "message": "Hivatkozás"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Hozzáadás"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Használat előtt jelentkezzen be"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "A név nem lehet üres, és legfeljebb {1} karakter lehet"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "A leírás legfeljebb {1} karakter lehet"
+    },
+    "collect_create_folder_first": {
+        "message": "Először hozzon létre legalább egy gyűjteményt"
+    },
+    "collect_choose_folder_please": {
+        "message": "Válasszon egy gyűjteményt"
+    },
+    "collect_successfully": {
+        "message": "Sikeresen gyűjtve"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

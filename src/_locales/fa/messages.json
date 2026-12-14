@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars دستیار"
+    },
+    "extension_short_name": {
+        "message": "BM دستیار"
+    },
+    "extension_version": {
+        "message": "نسخه V"
+    },
+    "extension_new_version": {
+        "message": "نسخه جدید V"
+    },
+    "extension_need_upgrade": {
+        "message": "نسخه جدید"
+    },
+    "extension_upgrade_address": {
+        "message": "نشانی به‌روزرسانی"
+    },
+    "extension_upgrade": {
+        "message": "جدید"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "شرایط حریم خصوصی"
+    },
+    "extension_ball_reset": {
+        "message": "بازگرداندن توپ احضار"
+    },
+    "extension_ball_not_open": {
+        "message": "توپ احضار باز نیست. برای باز کردن به تنظیمات بروید"
+    },
+    "extension_desc": {
+        "message": "ابزار چندمنظوره مدیریت نشانک مرورگر، شامل جستجوی محلی و از راه دور نشانک‌ها، همگام‌سازی دستی و خودکار، صادر کردن و وارد کردن نشانک‌ها، تنظیمات رابط مدیریت، افزودن و حذف و ویرایش نشانک‌ها، زیباسازی برگه جدید و قابلیت‌های دیگر"
+    },
+    "extension_last_update": {
+        "message": "آخرین به‌روزرسانی در {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "پنهان کردن موقت توپ احضار"
+    },
+    "header_bookmarks": {
+        "message": "نشانک‌ها"
+    },
+    "header_toolbox_official": {
+        "message": "سایت رسمی"
+    },
+    "header_toolbox_ucenter": {
+        "message": "من"
+    },
+    "header_toolbox_tool": {
+        "message": "ابزارها"
+    },
+    "header_toolbox_setting": {
+        "message": "تنظیمات"
+    },
+    "header_search_box_local": {
+        "message": "محلی"
+    },
+    "header_search_box_server": {
+        "message": "از راه دور"
+    },
+    "header_search_box_remote_search": {
+        "message": "جستجوی از راه دور"
+    },
+    "sidebar_search_placeholder": {
+        "message": "جستجو در {1} نشانک محلی"
+    },
+    "sidebar_search_no_results": {
+        "message": "نتیجه‌ای نیست"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "پیوند کپی شد"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "پوشه خالی"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "پرکاربرد ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "ویرایش"
+    },
+    "sidebar_opreate_drag": {
+        "message": "جابه‌جایی"
+    },
+    "sidebar_opreate_add": {
+        "message": "افزودن"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "بازخوانی"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "نشانکی نیست"
+    },
+    "sidebar_filter": {
+        "message": "فیلتر"
+    },
+    "sidebar_filter_default": {
+        "message": "پیش‌فرض"
+    },
+    "sidebar_filter_create": {
+        "message": "زمان ساخت"
+    },
+    "sidebar_filter_used": {
+        "message": "آخرین بازدید"
+    },
+    "sidebar_filter_frequency": {
+        "message": "تعداد بازدید"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "نزولی"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "صعودی"
+    },
+    "sidebar_filter_order_default": {
+        "message": "پیش‌فرض"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "ویرایش نشانک"
+    },
+    "contextmenu_edit_dir": {
+        "message": "ویرایش پوشه"
+    },
+    "contextmenu_edit_separator": {
+        "message": "ویرایش جداکننده"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "حذف نشانک"
+    },
+    "contextmenu_delete_dir": {
+        "message": "حذف پوشه"
+    },
+    "contextmenu_delete_separator": {
+        "message": "حذف جداکننده"
+    },
+    "contextmenu_copy": {
+        "message": "کپی کردن پیوند"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "افزودن نشانک"
+    },
+    "contextmenu_add_pin": {
+        "message": "افزودن به پرکاربردها"
+    },
+    "contextmenu_add_unpin": {
+        "message": "حذف از پرکاربردها"
+    },
+    "contextmenu_add": {
+        "message": "افزودن {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "باز کردن BookmarkMars دستیار"
+    },
+    "contextmenu_close_helper": {
+        "message": "بستن BookmarkMars دستیار"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "باز و بستن دستیار"
+    },
+    "contextmenu_add_website": {
+        "message": "افزودن صفحه به علاقه‌مندی‌ها"
+    },
+    "contextmenu_add_folder": {
+        "message": "افزودن پوشه علاقه‌مندی"
+    },
+    "contextmenu_edit_folder": {
+        "message": "ویرایش پوشه علاقه‌مندی"
+    },
+    "overlay_bookmark_title": {
+        "message": "عنوان"
+    },
+    "overlay_bookmark_url": {
+        "message": "پیوند"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "اطلاعات دیگر"
+    },
+    "overlay_cancel": {
+        "message": "لغو"
+    },
+    "overlay_close": {
+        "message": "بستن"
+    },
+    "overlay_save": {
+        "message": "ذخیره"
+    },
+    "overlay_delete": {
+        "message": "حذف"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "آیا واقعاً می‌خواهید همه {1} نشانک را باز کنید، از جمله نشانک‌های زیرپوشه‌های پوشه انتخاب‌شده؟"
+    },
+    "overlay_open_children": {
+        "message": "باز کردن همه"
+    },
+    "overlay_confirm_open_children": {
+        "message": "آیا واقعاً می‌خواهید همه {1} نشانک زیرپوشه را باز کنید؟"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "پنهان کردن از نوار کناری"
+    },
+    "overlay_label_bookmark": {
+        "message": "نشانک"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*توجه: برخی پیوندها ممکن است برای ما کمیسیون بیاورد"
+    },
+    "overlay_label_dir": {
+        "message": "پوشه"
+    },
+    "overlay_label_separator": {
+        "message": "جداکننده"
+    },
+    "overlay_add_position": {
+        "message": "جایگاه"
+    },
+    "overlay_add_position_prepend": {
+        "message": "درج در ابتدا"
+    },
+    "overlay_add_position_append": {
+        "message": "درج در انتها"
+    },
+    "overlay_delete_selected": {
+        "message": "حذف موارد انتخاب‌شده"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "آیا مطمئنید که موارد انتخاب‌شده حذف شود؟ همه نشانک‌های زیرپوشه‌های پوشه انتخاب‌شده هم حذف می‌شوند."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "مرورگر {1} فقط حالت فقط‌خواندنی دارد. با Ctrl+D می‌توانید ذخیره کنید"
+    },
+    "overlay_collect": {
+        "message": "علاقه‌مندی"
+    },
+    "overlay_collect_title": {
+        "message": "عنوان صفحه"
+    },
+    "overlay_collect_url": {
+        "message": "پیوند"
+    },
+    "overlay_collect_folder": {
+        "message": "انتخاب پوشه علاقه‌مندی"
+    },
+    "overlay_add_collect_folder": {
+        "message": "افزودن پوشه علاقه‌مندی"
+    },
+    "overlay_collect_confirm": {
+        "message": "تأیید"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "ویرایش"
+    },
+    "overlay_collect_folder_title": {
+        "message": "نام پوشه علاقه‌مندی"
+    },
+    "overlay_collect_folder_description": {
+        "message": "توضیح پوشه علاقه‌مندی"
+    },
+    "overlay_collect_folder_public": {
+        "message": "عمومی (برای همه نمایان)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "خصوصی (فقط برای خودتان نمایان)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "انجام شد"
+    },
+    "overlay_add_folder_return": {
+        "message": "بازگشت"
+    },
+    "onboarding_title": {
+        "message": "پنل کناری"
+    },
+    "onboarding_declaration": {
+        "message": "*توضیح: این افزونه پیوندهای بازاریابی وابسته دارد و کلیک روی آن‌ها ممکن است برای ما کمیسیون بیاورد"
+    },
+    "onboarding_headline": {
+        "message": "به BookmarkMars دستیار خوش آمدید"
+    },
+    "onboarding_config_size": {
+        "message": "تنظیم اندازه توپ احضار"
+    },
+    "onboarding_auth_newtab": {
+        "message": "تنظیم برگه جدید"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "پیشنهاد می‌شود مجوز بدهید تا برگه جدید زیباتر شود"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "بدون مجوز"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "مجوز"
+    },
+    "onboarding_auth_or": {
+        "message": "یا"
+    },
+    "onboarding_size_tip": {
+        "message": "انتخاب اندازه توپ احضار"
+    },
+    "onboarding_finished": {
+        "message": "شروع تجربه"
+    },
+    "onboarding_moon": {
+        "message": "مهتاب جادویی"
+    },
+    "onboarding_water": {
+        "message": "موج ملایم"
+    },
+    "onboarding_sun": {
+        "message": "نور صبحگاهی"
+    },
+    "onboarding_desc": {
+        "message": "نشانک‌ها را از لبه چپ مرورگر باز کنید."
+    },
+    "onboarding_left_side_panel": {
+        "message": "ماوس را به لبه چپ ببرید تا باز شود"
+    },
+    "panel_guide_right": {
+        "message": "ماوس را به لبه راست ببرید و کلیک کنید تا نشانک‌ها باز شوند."
+    },
+    "panel_guide_left": {
+        "message": "ماوس را به لبه چپ ببرید و کلیک کنید تا نشانک‌ها باز شوند."
+    },
+    "panel_guide_from": {
+        "message": "از {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "برای استفاده از برگه جدید، روی <strong>حفظ تغییرات</strong> بزنید."
+    },
+    "manage_title": {
+        "message": "مدیریت"
+    },
+    "manage_beforeunload_desc": {
+        "message": "محتوای ذخیره‌نشده دارید. مطمئنید که می‌خواهید خارج شوید؟"
+    },
+    "manage_menu_setting": {
+        "message": "تنظیمات"
+    },
+    "manage_need_login": {
+        "message": "این قابلیت نیاز به ورود دارد. برای ورود کلیک کنید"
+    },
+    "manage_menu_tool": {
+        "message": "ابزارها"
+    },
+    "manage_menu_ucenter": {
+        "message": "من"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "اطلاعات پایه"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "مرکز افزونه"
+    },
+    "manage_menu_about": {
+        "message": "درباره"
+    },
+    "manage_menu_about_intro": {
+        "message": "معرفی"
+    },
+    "manage_menu_about_privacy": {
+        "message": "حریم خصوصی"
+    },
+    "manage_menu_setting_ball": {
+        "message": "باز کردن"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "توپ کوچک {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "یک سبک توپ احضار را که می‌پسندید انتخاب کنید"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "توپ متوسط {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "توپ بزرگ {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "پیشنهاد می‌کنیم توپ احضار را کوچک‌تر از 60px بگذارید و به گوشه صفحه بکشید تا هنگام بازدید از صفحه‌ها ناخواسته لمس نشود"
+    },
+    "manage_menu_setting_function": {
+        "message": "قابلیت‌ها"
+    },
+    "manage_menu_tool_backup": {
+        "message": "همگام‌سازی داده‌ها"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. قابلیت ساده"
+    },
+    "manage_tool_backup_desc": {
+        "message": "همگام‌سازی نشانک‌ها، نشانک‌های شما را به سرور ما می‌فرستد. ما آن‌ها را تغییر نمی‌دهیم و عمومی نمی‌کنیم. لطفاً این را بدانید"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "مزایا: اعضای غیر VIP هر {1} روز {2} بار همگام‌سازی می‌کنند و حداکثر {3} نسخه تازه نگه می‌دارند. اعضای VIP بدون محدودیت دفعات، تا {4} نسخه"
+    },
+    "manage_tool_backup_right": {
+        "message": "توضیح مزایا"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. مجوز قابلیت"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. همگام‌سازی دستی نشانک‌ها"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "برای همگام‌سازی کلیک کنید"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. همگام‌سازی خودکار نشانک‌ها"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. نتیجه همگام‌سازی"
+    },
+    "manage_tool_backup_fail": {
+        "message": "ناموفق"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "این قابلیت فقط برای اعضای VIP است"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "وارد نشده‌اید. لطفاً ابتدا وارد شوید"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "همگام‌سازی خودکار به مجوز قابلیت نیاز دارد"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars دستیار: همگام‌سازی خودکار نشانک‌ها روشن نیست. برای ایمنی پیشنهاد می‌کنیم آن را فعال کنید!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "همگام‌سازی خودکار فقط نشانک‌های کمتر از {1} را پشتیبانی می‌کند. لطفاً دستی همگام‌سازی کنید"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "برای این کار باید به قابلیت مجوز بدهید"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "در حال صادر کردن نشانک‌ها"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "در حال بارگذاری نشانک‌ها"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "حداکثر می‌توان {1}M نشانک همگام‌سازی کرد"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "همگام‌سازی نشانک‌ها انجام شد"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "همگام‌سازی نشانک‌ها انجام نشد"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "بررسی پیوندها"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "وارد کردن و صادر کردن"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "اطلاعات"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "نشانک‌های من"
+    },
+    "manage_setting_ball_style": {
+        "message": "سبک توپ احضار"
+    },
+    "manage_setting_ball_size": {
+        "message": "اندازه توپ احضار"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "انتخاب روش باز کردن"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "همه روش‌ها"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "باز کردن با توپ احضار"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "باز کردن با پنل احضار"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "به‌طور پیش‌فرض با پنل کناری باز می‌شود. هنگام نیاز می‌توانید توپ احضار را از اینجا روشن کنید."
+    },
+    "manage_setting_panel_width": {
+        "message": "تنظیم عرض پنل احضار"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "اینجا می‌توانید عرض مناسب پنل احضار را انتخاب کنید تا دستیار راحت‌تر باز شود"
+    },
+    "manage_setting_style": {
+        "message": "سبک"
+    },
+    "manage_setting_style_default": {
+        "message": "پیش‌فرض"
+    },
+    "manage_setting_style_classcial": {
+        "message": "کلاسیک"
+    },
+    "manage_setting_style_young": {
+        "message": "شاداب"
+    },
+    "manage_setting_style_happy": {
+        "message": "جشن"
+    },
+    "manage_setting_linkaction": {
+        "message": "باز شدن نشانک"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "صفحه فعلی"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "برگه جدید"
+    },
+    "manage_setting_font_family": {
+        "message": "تنظیم قلم"
+    },
+    "manage_setting_font_family_default": {
+        "message": "پیش‌فرض"
+    },
+    "manage_save": {
+        "message": "ذخیره تغییرات"
+    },
+    "manage_saved_message": {
+        "message": "تغییرات ذخیره شد"
+    },
+    "manage_recovery": {
+        "message": "بازگشت به پیش‌فرض"
+    },
+    "manage_restore_confirm": {
+        "message": "پیکربندی پیش‌فرض بازگردانده شود؟"
+    },
+    "manage_restored_message": {
+        "message": "پیکربندی بازگردانده شد"
+    },
+    "manage_tool_iexport_all": {
+        "message": "انتخاب همه"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "انتخاب معکوس"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "نشانک‌های شما بیش از {1} مورد است. فقط پوشه‌ها نشان داده می‌شود و ممکن است سرعت کار کمتر شود"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "بازخوانی درخت نشانک‌ها"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "وارد کردن نشانک‌ها"
+    },
+    "manage_tool_export": {
+        "message": "صادر کردن نشانک‌ها"
+    },
+    "manage_check_powerful": {
+        "message": "بررسی همه‌کاره"
+    },
+    "manage_check_powerful_desc": {
+        "message": "هنگام دیدن نسخه وب BookmarkMars، دستیار پیوندهای ازکارافتاده را از قبل بررسی می‌کند تا روی محتوای نامعتبر کلیک نکنید. سیستم بهینه شده و مصرف کارایی و پهنای باند زیادی ندارد"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "همه پوشه‌های نشانک من"
+    },
+    "manage_check_directions": {
+        "message": "برای بررسی روی پوشه کلیک کنید"
+    },
+    "manage_check_modal_name": {
+        "message": "بررسی-{1}/نتایج مرجع"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "تغییر مسیر"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "ازکارافتاده"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "تکراری"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "پوشه خالی"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "در مجموع {1} نشانک بررسی شد"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "به‌روزرسانی انتخاب‌شده‌ها"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "پاک کردن انتخاب‌شده‌ها"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "نتیجه‌ای نیست"
+    },
+    "manage_tool_backup_name": {
+        "message": "همگام‌سازی BookmarkMars دستیار"
+    },
+    "manage_setting_newtab": {
+        "message": "صفحه زیبا (مجوز پیشنهاد می‌شود)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "مجوز"
+    },
+    "manage_setting_newtab_no": {
+        "message": "بدون مجوز"
+    },
+    "manage_switch_close_tag": {
+        "message": "خاموش"
+    },
+    "manage_switch_open_tag": {
+        "message": "روشن"
+    },
+    "manage_setting_language": {
+        "message": "زبان"
+    },
+    "manage_language_default": {
+        "message": "هماهنگ با مرورگر"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. پشتیبان ابری مسیر بازدید"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "باید این قابلیت را خوب بشناسید. پس از روشن کردن، مسیر بازدید شما در ابر پشتیبان‌گیری می‌شود. این داده منتشر نمی‌شود. خودتان تصمیم بگیرید که اجازه می‌دهید یا نه"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "درباره BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars بستری برای هم‌رسانی نشانک‌های مرورگر است. نشانک‌های مرورگر معمولاً وب‌سایت‌هایی را که هر کس مفید می‌داند جمع می‌کنند و دسته‌بندی می‌کنند. با همین فکر، نشانک‌های خودتان هم ممکن است به درد دیگران بخورد. اینکه دیگران بپذیرند یا نه، هنوز یک کوشش جسورانه است."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars دستیار"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. مدیریت قوی نشانک‌ها، شامل افزودن، حذف و ویرایش"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. جستجوی قوی در نشانک‌های محلی"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. همگام‌سازی قوی تا نشانک‌هایتان گم نشود"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. صادر کردن و هم‌رسانی قوی نشانک‌ها، قابل استفاده همراه وب‌سایت"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. بررسی قوی پیوندها که پیوند نامعتبر را زود پیدا می‌کند"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "اعلام بسترهای شبکه‌ای ممنوع"
+    },
+    "search_context_menus_title": {
+        "message": "جستجوی نشانک"
+    },
+    "user_vip_type1": {
+        "message": "VIP پیشرفته"
+    },
+    "user_vip_type2": {
+        "message": "VIP ویژه مادام‌العمر"
+    },
+    "user_vip_suggestion": {
+        "message": "برای فعال کردن عضویت VIP کلیک کنید"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "برای تمدید عضویت VIP کلیک کنید"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars در این صفحه قابل استفاده نیست"
+    },
+    "not_found_fallback_desc": {
+        "message": "ممکن است به‌خاطر محدودیت مجوز خود مرورگر باشد، یا چون بخشی از محتوای صفحه در فهرست سیاه است"
+    },
+    "more_link": {
+        "message": "برای دانستن بیشتر کلیک کنید"
+    },
+    "friendly_suggestion": {
+        "message": "قویاً پیشنهاد می‌کنیم برای مجوز صفحه زیبای BookmarkMars کلیک کنید"
+    },
+    "ucenter_not_login_desc": {
+        "message": "هنوز وارد نشده‌اید و اطلاعات شخصی نشان داده نمی‌شود"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "برای ورود کلیک کنید"
+    },
+    "ucenter_motto_today": {
+        "message": "هرچه می‌گویی درست است؛ مگر کسی گفته تو اشتباه می‌کنی؟"
+    },
+    "ucenter_welcome": {
+        "message": "به BookmarkMars دستیار خوش آمدید"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "مدت ثبت‌نام"
+    },
+    "subscribe_title": {
+        "message": "باز کردن قفل BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» قابلیت مخصوص اشتراک است."
+    },
+    "subscribe_desc": {
+        "message": "پس از اشتراک، همه قابلیت‌های Pro در دسترس است:"
+    },
+    "subscribe_view_plans": {
+        "message": "دیدن طرح‌های اشتراک"
+    },
+    "subscribe_later": {
+        "message": "فعلاً نه"
+    },
+    "subscribe_f_sync": {
+        "message": "همگام‌سازی ابری"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "پشتیبان ابری بیشتر"
+    },
+    "subscribe_f_autoSync": {
+        "message": "همگام‌سازی خودکار"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "کاغذدیواری سفارشی"
+    },
+    "subscribe_f_convert": {
+        "message": "تبدیل فایل"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "بررسی پیوند"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "صادر کردن به HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} روز مانده"
+    },
+    "subscription_free_desc": {
+        "message": "همگام‌سازی ابری، همگام‌سازی خودکار، بررسی پیوند و قابلیت‌های بیشتر را باز کنید."
+    },
+    "subscription_renew": {
+        "message": "تمدید"
+    },
+    "subscribe_required": {
+        "message": "این قابلیت مخصوص اشتراک است و پس از اشتراک قابل استفاده است."
+    },
+    "subscribe_button": {
+        "message": "اشتراک همین حالا"
+    },
+    "subscription_manage": {
+        "message": "مدیریت اشتراک"
+    },
+    "ucenter_subscription": {
+        "message": "وضعیت اشتراک"
+    },
+    "subscription_free": {
+        "message": "نسخه رایگان"
+    },
+    "subscription_until": {
+        "message": "مشترک هستید، معتبر تا {1}"
+    },
+    "subscription_lifetime": {
+        "message": "اشتراک مادام‌العمر"
+    },
+    "subscription_all_free": {
+        "message": "هم‌اکنون همه قابلیت‌ها رایگان است"
+    },
+    "ucenter_account_type": {
+        "message": "نوع حساب"
+    },
+    "ucenter_open_vip": {
+        "message": "برای فعال کردن VIP و استفاده از مزایا کلیک کنید"
+    },
+    "ucenter_greeting": {
+        "message": "سلام، "
+    },
+    "ucenter_logout": {
+        "message": "خروج از حساب"
+    },
+    "network_error": {
+        "message": "شبکه قطع است یا سرور اشکال دارد"
+    },
+    "not_login_notice": {
+        "message": "بدون ورود"
+    },
+    "backup_success_notice": {
+        "message": "دستیار: همگام‌سازی خودکار نشانک‌ها انجام شد"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "میانبرها از ابر بازیابی شد"
+    },
+    "new_tab_memo_title": {
+        "message": "یادداشت"
+    },
+    "new_tab_memo_hint": {
+        "message": "برای ویرایش روی یک خط کلیک کنید · ذخیره خودکار"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "یک یادداشت کوتاه…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "فکر امروز…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "بعداً نگاه کنم…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "یادت نرود…"
+    },
+    "new_tab_convert_title": {
+        "message": "تبدیل فایل"
+    },
+    "new_tab_convert_one": {
+        "message": "هر بار یک فایل، حداکثر 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "می‌توانید چند تصویر را با هم انتخاب کنید. ترتیب انتخاب همان ترتیب صفحه‌های PDF است."
+    },
+    "new_tab_convert_choose": {
+        "message": "انتخاب فایل"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "انتخاب تصویر"
+    },
+    "new_tab_convert_start": {
+        "message": "شروع تبدیل"
+    },
+    "new_tab_convert_working": {
+        "message": "در حال تبدیل…"
+    },
+    "new_tab_convert_download": {
+        "message": "بارگیری"
+    },
+    "new_tab_convert_login": {
+        "message": "لطفاً ابتدا وارد شوید و بعد فایل را تبدیل کنید."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "ورود"
+    },
+    "new_tab_convert_limit": {
+        "message": "تعداد تبدیل امروز تمام شده است. (هر روز {1} بار)"
+    },
+    "new_tab_convert_failed": {
+        "message": "تبدیل انجام نشد"
+    },
+    "new_tab_convert_too_big": {
+        "message": "هر فایل نباید بیشتر از 10 MB باشد."
+    },
+    "new_tab_convert_too_many": {
+        "message": "هر بار حداکثر 50 تصویر تبدیل می‌شود."
+    },
+    "new_tab_convert_empty": {
+        "message": "لطفاً ابتدا یک فایل انتخاب کنید."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "این فایل با تبدیل انتخاب‌شده جور نیست."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "تصویر"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "داده"
+    },
+    "new_tab_convert_pick": {
+        "message": "یک نوع تبدیل انتخاب کنید"
+    },
+    "new_tab_tools_title": {
+        "message": "ابزارها"
+    },
+    "new_tab_tools_organize": {
+        "message": "مرتب کردن ابزارها"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "مرتب کردن ابزارها"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "بکشید تا مرتب شود · × حذف · پایین می‌توان افزود · با بستن اعمال می‌شود"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "افزودن از پوشه"
+    },
+    "new_tab_tools_remove": {
+        "message": "برداشتن"
+    },
+    "new_tab_tools_empty": {
+        "message": "هنوز ابزاری نیست"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "برای افزودن، مرتب‌سازی را بزنید"
+    },
+    "new_tab_category_pin": {
+        "message": "سنجاق بالا"
+    },
+    "new_tab_folder_tip": {
+        "message": "برای باز کردن کلیک کنید · برای ویرایش «مرتب‌سازی» را بزنید"
+    },
+    "new_tab_folder_edit": {
+        "message": "ویرایش میانبرها"
+    },
+    "new_tab_folder_organize": {
+        "message": "مرتب‌سازی"
+    },
+    "new_tab_folder_done": {
+        "message": "انجام شد"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "بکشید تا مرتب شود · × بازگشت به صفحه اصلی · پایین می‌توان افزود · با بستن اعمال می‌شود"
+    },
+    "new_tab_folder_name": {
+        "message": "نام پوشه"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "نام پوشه"
+    },
+    "new_tab_folder_default_name": {
+        "message": "پوشه جدید"
+    },
+    "new_tab_folder_add": {
+        "message": "افزودن"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "افزودن از این صفحه"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "یا افزودن پیوند سفارشی"
+    },
+    "new_tab_folder_pick": {
+        "message": "یک میانبر انتخاب کنید…"
+    },
+    "new_tab_folder_eject": {
+        "message": "بازگشت به صفحه اصلی"
+    },
+    "new_tab_add_folder": {
+        "message": "افزودن پوشه"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "میانبر را روی ردیف پوشه بکشید تا داخل آن برود. همچنین می‌توانید پوشه را در صفحه اصلی باز کنید و «مرتب‌سازی» را بزنید."
+    },
+    "new_tab_title": {
+        "message": "برگه جدید BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "صبح بخیر — آماده برای کشف"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "بعدازظهر بخیر — کنجکاو بمان"
+    },
+    "new_tab_greeting_evening": {
+        "message": "عصر بخیر — آنچه مهم است را پیدا کن"
+    },
+    "new_tab_greeting_night": {
+        "message": "دیروقت است، آرام مرور کن"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "جستجوی سفارشی"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "پیش‌فرض مرورگر"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "در حال تشخیص گفتار"
+    },
+    "new_tab_speech_search_error": {
+        "message": "جستجوی صوتی پشتیبانی نمی‌شود"
+    },
+    "new_tab_search_placeholder": {
+        "message": "چیزی بنویسید..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "نشانک‌ها"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "پیکربندی جستجو"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "جستجو"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "نشانک‌ها"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "تاریخچه"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "نام"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "صفحه اصلی"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "پیوند جستجو"
+    },
+    "new_tab_img_change_sug": {
+        "message": "فقط کاربران VIP می‌توانند کاغذدیواری را عوض کنند"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "این قابلیت پس از ورود قابل استفاده است"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "ویرایش میانبر"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "اگر روی یک ردیف بکشید، آن جا را می‌گیرد و ردیف قبلی یک خانه عقب می‌رود."
+    },
+    "new_tab_setting": {
+        "message": "تنظیمات"
+    },
+    "new_tab_link_edit": {
+        "message": "ویرایش میانبرها"
+    },
+    "new_tab_bg_server_change": {
+        "message": "تعویض پس‌زمینه"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "بارگذاری پس‌زمینه"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "افزودن سفارشی"
+    },
+    "new_tab_navigation_title": {
+        "message": "نام"
+    },
+    "new_tab_navigation_url": {
+        "message": "پیوند"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "افزودن"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "لطفاً ابتدا وارد شوید"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "نام نباید خالی باشد و حداکثر {1} نویسه دارد"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "توضیح حداکثر {1} نویسه است"
+    },
+    "collect_create_folder_first": {
+        "message": "لطفاً ابتدا حداقل یک پوشه علاقه‌مندی بسازید"
+    },
+    "collect_choose_folder_please": {
+        "message": "لطفاً یک پوشه علاقه‌مندی انتخاب کنید"
+    },
+    "collect_successfully": {
+        "message": "به علاقه‌مندی‌ها افزوده شد"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars உதவியாளர்"
+    },
+    "extension_short_name": {
+        "message": "BM உதவியாளர்"
+    },
+    "extension_version": {
+        "message": "பதிப்பு V"
+    },
+    "extension_new_version": {
+        "message": "புதிய பதிப்பு V"
+    },
+    "extension_need_upgrade": {
+        "message": "புதிய பதிப்பு உள்ளது"
+    },
+    "extension_upgrade_address": {
+        "message": "புதுப்பிப்பு முகவரி"
+    },
+    "extension_upgrade": {
+        "message": "புதியது"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "தனியுரிமை விதிகள்"
+    },
+    "extension_ball_reset": {
+        "message": "அழைப்புப் பந்தை மீட்டமை"
+    },
+    "extension_ball_not_open": {
+        "message": "அழைப்புப் பந்து திறக்கப்படவில்லை. திறக்க அமைப்புகளுக்குச் செல்லவும்."
+    },
+    "extension_desc": {
+        "message": "பலசெயல் உலாவி புத்தகக்குறி மேலாண்மைக் கருவி. உள்ளூர் மற்றும் தொலைநிலை தேடல், கைமுறை மற்றும் தானியங்கி ஒத்திசைவு, ஏற்றுமதி மற்றும் இறக்குமதி, மேலாண்மை இடைமுக அமைப்புகள், புத்தகக்குறிகளைச் சேர்த்தல், நீக்குதல், திருத்துதல் மற்றும் புதிய தாவல் அழகுபடுத்தல் ஆகியவை அடங்கும்."
+    },
+    "extension_last_update": {
+        "message": "கடைசியாகப் புதுப்பித்தது: {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "அழைப்புப் பந்தைத் தற்காலிகமாக மறை"
+    },
+    "header_bookmarks": {
+        "message": "புத்தகக்குறிகள்"
+    },
+    "header_toolbox_official": {
+        "message": "அதிகாரப்பூர்வ தளம்"
+    },
+    "header_toolbox_ucenter": {
+        "message": "எனது"
+    },
+    "header_toolbox_tool": {
+        "message": "கருவிகள்"
+    },
+    "header_toolbox_setting": {
+        "message": "அமைப்புகள்"
+    },
+    "header_search_box_local": {
+        "message": "உள்ளூர்"
+    },
+    "header_search_box_server": {
+        "message": "தொலைநிலை"
+    },
+    "header_search_box_remote_search": {
+        "message": "தொலைநிலை தேடல்"
+    },
+    "sidebar_search_placeholder": {
+        "message": "உள்ளூர் தேடல், மொத்தம் {1} புத்தகக்குறிகள்"
+    },
+    "sidebar_search_no_results": {
+        "message": "முடிவுகள் இல்லை"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "இணைப்பு நகலெடுக்கப்பட்டது"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "காலி கோப்புறை"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "அடிக்கடி பயன்படுத்தியவை ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "திருத்து"
+    },
+    "sidebar_opreate_drag": {
+        "message": "நகர்த்து"
+    },
+    "sidebar_opreate_add": {
+        "message": "சேர்"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "புதுப்பி"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "புத்தகக்குறிகள் இல்லை"
+    },
+    "sidebar_filter": {
+        "message": "வடிகட்டி"
+    },
+    "sidebar_filter_default": {
+        "message": "இயல்புநிலை"
+    },
+    "sidebar_filter_create": {
+        "message": "உருவாக்கிய நேரம்"
+    },
+    "sidebar_filter_used": {
+        "message": "கடைசி வருகை"
+    },
+    "sidebar_filter_frequency": {
+        "message": "வருகை அதிர்வெண்"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "இறங்குவரிசை"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "ஏறுவரிசை"
+    },
+    "sidebar_filter_order_default": {
+        "message": "இயல்புநிலை"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "புத்தகக்குறியைத் திருத்து"
+    },
+    "contextmenu_edit_dir": {
+        "message": "கோப்பகத்தைத் திருத்து"
+    },
+    "contextmenu_edit_separator": {
+        "message": "பிரிப்பானைத் திருத்து"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "புத்தகக்குறியை நீக்கு"
+    },
+    "contextmenu_delete_dir": {
+        "message": "கோப்பகத்தை நீக்கு"
+    },
+    "contextmenu_delete_separator": {
+        "message": "பிரிப்பானை நீக்கு"
+    },
+    "contextmenu_copy": {
+        "message": "இணைப்பை நகலெடு"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "புத்தகக்குறியைச் சேர்"
+    },
+    "contextmenu_add_pin": {
+        "message": "அடிக்கடி பயன்படுத்துவனவற்றில் சேர்"
+    },
+    "contextmenu_add_unpin": {
+        "message": "அடிக்கடி பயன்படுத்துவனவற்றிலிருந்து நீக்கு"
+    },
+    "contextmenu_add": {
+        "message": "{1} சேர்"
+    },
+    "contextmenu_open_helper": {
+        "message": "BookmarkMars உதவியாளரைத் திற"
+    },
+    "contextmenu_close_helper": {
+        "message": "BookmarkMars உதவியாளரை மூடு"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "உதவியாளரைத் திற மற்றும் மூடு"
+    },
+    "contextmenu_add_website": {
+        "message": "பக்கத்தைச் சேகரி"
+    },
+    "contextmenu_add_folder": {
+        "message": "சேகரிப்பைச் சேர்"
+    },
+    "contextmenu_edit_folder": {
+        "message": "சேகரிப்பைத் திருத்து"
+    },
+    "overlay_bookmark_title": {
+        "message": "தலைப்பு"
+    },
+    "overlay_bookmark_url": {
+        "message": "இணைப்பு"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "பிற தகவல்"
+    },
+    "overlay_cancel": {
+        "message": "ரத்து"
+    },
+    "overlay_close": {
+        "message": "மூடு"
+    },
+    "overlay_save": {
+        "message": "சேமி"
+    },
+    "overlay_delete": {
+        "message": "நீக்கு"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "தேர்ந்தெடுத்த கோப்புறையின் துணைக் கோப்புறை புத்தகக்குறிகள் உட்பட அனைத்து {1} புத்தகக்குறிகளையும் உண்மையில் திறக்க விரும்புகிறீர்களா?"
+    },
+    "overlay_open_children": {
+        "message": "அனைத்தையும் திற"
+    },
+    "overlay_confirm_open_children": {
+        "message": "அனைத்து {1} துணைக் கோப்புறை புத்தகக்குறிகளையும் உண்மையில் திறக்க விரும்புகிறீர்களா?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "பக்கப்பட்டியில் இருந்து மறை"
+    },
+    "overlay_label_bookmark": {
+        "message": "புத்தகக்குறி"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*தெரிந்து கொள்ளுங்கள்: சில இணைப்புகள் எங்களுக்கு கமிஷன் தரக்கூடும்"
+    },
+    "overlay_label_dir": {
+        "message": "கோப்பகம்"
+    },
+    "overlay_label_separator": {
+        "message": "பிரிப்பான்"
+    },
+    "overlay_add_position": {
+        "message": "இடம்"
+    },
+    "overlay_add_position_prepend": {
+        "message": "முன்னால் செருகு"
+    },
+    "overlay_add_position_append": {
+        "message": "பின்னால் செருகு"
+    },
+    "overlay_delete_selected": {
+        "message": "தேர்ந்தெடுத்த உருப்படிகளை நீக்கு"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "தேர்ந்தெடுத்த உருப்படிகளை நிச்சயமாக நீக்க விரும்புகிறீர்களா? தேர்ந்தெடுத்த கோப்புறையின் அனைத்து துணைக் கோப்புறை புத்தகக்குறிகளும் நீக்கப்படும்."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1} உலாவி படிக்க மட்டும் பயன்முறையையே ஆதரிக்கிறது. Ctrl+D அழுத்தி புத்தகக்குறியிடலாம்."
+    },
+    "overlay_collect": {
+        "message": "சேகரி"
+    },
+    "overlay_collect_title": {
+        "message": "பக்கத் தலைப்பு"
+    },
+    "overlay_collect_url": {
+        "message": "இணைப்பு"
+    },
+    "overlay_collect_folder": {
+        "message": "சேகரிப்பைத் தேர்ந்தெடு"
+    },
+    "overlay_add_collect_folder": {
+        "message": "சேகரிப்பைச் சேர்"
+    },
+    "overlay_collect_confirm": {
+        "message": "சரி"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "திருத்து"
+    },
+    "overlay_collect_folder_title": {
+        "message": "சேகரிப்பின் பெயர்"
+    },
+    "overlay_collect_folder_description": {
+        "message": "சேகரிப்பின் விவரம்"
+    },
+    "overlay_collect_folder_public": {
+        "message": "பொது (அனைவருக்கும் தெரியும்)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "தனிப்பட்ட (உங்களுக்கு மட்டும் தெரியும்)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "முடிந்தது"
+    },
+    "overlay_add_folder_return": {
+        "message": "திரும்பு"
+    },
+    "onboarding_title": {
+        "message": "பக்கப் பலகை"
+    },
+    "onboarding_declaration": {
+        "message": "*அறிவிப்பு: இந்த நீட்சியில் இணை சந்தைப்படுத்தல் இணைப்புகள் உள்ளன. அவற்றைக் கிளிக் செய்வது எங்களுக்கு கமிஷன் தரக்கூடும்."
+    },
+    "onboarding_headline": {
+        "message": "BookmarkMars உதவியாளருக்கு வரவேற்கிறோம்"
+    },
+    "onboarding_config_size": {
+        "message": "அழைப்புப் பந்தின் அளவை அமை"
+    },
+    "onboarding_auth_newtab": {
+        "message": "புதிய தாவலை அமை"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "அனுமதி வழங்க பரிந்துரைக்கிறோம், புதிய தாவல் அழகாக இருக்கும்"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "அனுமதி வேண்டாம்"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "அனுமதி"
+    },
+    "onboarding_auth_or": {
+        "message": "அல்லது"
+    },
+    "onboarding_size_tip": {
+        "message": "அழைப்புப் பந்தின் அளவைத் தேர்ந்தெடு"
+    },
+    "onboarding_finished": {
+        "message": "அனுபவிக்கத் தொடங்கு"
+    },
+    "onboarding_moon": {
+        "message": "மந்திர நிலவொளி"
+    },
+    "onboarding_water": {
+        "message": "மென்மையான அலைகள்"
+    },
+    "onboarding_sun": {
+        "message": "காலை வெயில்"
+    },
+    "onboarding_desc": {
+        "message": "உலாவியின் இடது விளிம்பிலிருந்து புத்தகக்குறிகளைத் திறக்கவும்."
+    },
+    "onboarding_left_side_panel": {
+        "message": "திறக்க சுட்டியை இடது விளிம்பிற்கு நகர்த்தவும்"
+    },
+    "panel_guide_right": {
+        "message": "புத்தகக்குறிகளைத் திறக்க சுட்டியை வலது விளிம்பிற்கு நகர்த்தி கிளிக் செய்யவும்."
+    },
+    "panel_guide_left": {
+        "message": "புத்தகக்குறிகளைத் திறக்க சுட்டியை இடது விளிம்பிற்கு நகர்த்தி கிளிக் செய்யவும்."
+    },
+    "panel_guide_from": {
+        "message": "{1} இலிருந்து"
+    },
+    "onboarding_noneed_permission": {
+        "message": "புதிய தாவலைப் பயன்படுத்த <strong>மாற்றங்களை வைத்திரு</strong> என்பதைக் கிளிக் செய்யவும்."
+    },
+    "manage_title": {
+        "message": "மேலாண்மை"
+    },
+    "manage_beforeunload_desc": {
+        "message": "சேமிக்காத உள்ளடக்கம் உள்ளது. நிச்சயமாக வெளியேற விரும்புகிறீர்களா?"
+    },
+    "manage_menu_setting": {
+        "message": "அமைப்புகள்"
+    },
+    "manage_need_login": {
+        "message": "இந்த அம்சத்திற்கு உள்நுழைவு தேவை. உள்நுழைய என்னைக் கிளிக் செய்யவும்"
+    },
+    "manage_menu_tool": {
+        "message": "கருவிகள்"
+    },
+    "manage_menu_ucenter": {
+        "message": "எனது"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "அடிப்படை தகவல்"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "செருகுநிரல் மையம்"
+    },
+    "manage_menu_about": {
+        "message": "பற்றி"
+    },
+    "manage_menu_about_intro": {
+        "message": "அறிமுகம்"
+    },
+    "manage_menu_about_privacy": {
+        "message": "தனியுரிமை"
+    },
+    "manage_menu_setting_ball": {
+        "message": "திற"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "சிறிய பந்து {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "உங்களுக்குப் பிடித்த அழைப்புப் பந்து பாணியைத் தேர்ந்தெடுங்கள்"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "நடுத்தர பந்து {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "பெரிய பந்து {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "அழைப்புப் பந்தை 60px-க்கும் குறைவாக அமைத்து பக்கத்தின் மூலையில் இழுக்குமாறு பரிந்துரைக்கிறோம், இதனால் வலைப்பக்கங்களைப் பார்க்கும்போது தற்செயலாகத் தொடாமல் இருக்கும்."
+    },
+    "manage_menu_setting_function": {
+        "message": "அம்சங்கள்"
+    },
+    "manage_menu_tool_backup": {
+        "message": "தரவு ஒத்திசைவு"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. எளிய அம்சங்கள்"
+    },
+    "manage_tool_backup_desc": {
+        "message": "புத்தகக்குறி ஒத்திசைவு உங்கள் புத்தகக்குறிகளை எங்கள் சேவையகத்திற்கு ஒத்திசைக்கும். நாங்கள் அவற்றை மாற்றவோ பொதுவாக்கவோ மாட்டோம். தயவுசெய்து இதை அறிந்து கொள்ளுங்கள்."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "சலுகைகள்: VIP அல்லாத உறுப்பினர்கள் ஒவ்வொரு {1} நாட்களுக்கும் {2} முறை ஒத்திசைக்கலாம், அதிகபட்சம் {3} சமீபத்திய நகல்கள் வைக்கப்படும். VIP உறுப்பினர்களுக்கு எண்ணிக்கை வரம்பு இல்லை, {4} நகல்கள் வைக்கலாம்."
+    },
+    "manage_tool_backup_right": {
+        "message": "சலுகை விவரம்"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. அம்ச அனுமதி"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. புத்தகக்குறிகளைக் கைமுறையாக ஒத்திசை"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "ஒத்திசைக்க என்னைக் கிளிக் செய்யவும்"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. புத்தகக்குறிகளைத் தானாக ஒத்திசை"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. ஒத்திசைவு முடிவு"
+    },
+    "manage_tool_backup_fail": {
+        "message": "தோல்வி"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "இந்த அம்சம் VIP உறுப்பினர்களுக்கு மட்டுமே"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "நீங்கள் உள்நுழையவில்லை. முதலில் உள்நுழையவும்."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "தானியங்கி ஒத்திசைவுக்கு அம்ச அனுமதி தேவை"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars உதவியாளர்: புத்தகக்குறிகளின் தானியங்கி ஒத்திசைவை இயக்கவில்லை. பாதுகாப்பிற்காக இயக்குமாறு பரிந்துரைக்கிறோம்!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "தானியங்கி ஒத்திசைவு {1} க்கும் குறைவான புத்தகக்குறிகளையே ஆதரிக்கிறது. கைமுறையாக ஒத்திசைக்கவும்."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "இந்தச் செயலுக்கு உங்கள் அம்ச அனுமதி தேவை"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "புத்தகக்குறிகள் ஏற்றுமதி செய்யப்படுகின்றன"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "புத்தகக்குறிகள் பதிவேற்றப்படுகின்றன"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "அதிகபட்சம் {1}M புத்தகக்குறிகளை ஒத்திசைக்கலாம்"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "புத்தகக்குறிகள் வெற்றிகரமாக ஒத்திசைக்கப்பட்டன"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "புத்தகக்குறி ஒத்திசைவு தோல்வியடைந்தது"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "இணைப்புச் சோதனை"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "இறக்குமதி மற்றும் ஏற்றுமதி"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "தகவல்"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "என் புத்தகக்குறிகள்"
+    },
+    "manage_setting_ball_style": {
+        "message": "அழைப்புப் பந்து பாணி"
+    },
+    "manage_setting_ball_size": {
+        "message": "அழைப்புப் பந்தின் அளவு"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "திறக்கும் முறையைத் தேர்ந்தெடு"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "அனைத்து முறைகள்"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "அழைப்புப் பந்து மூலம் திற"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "அழைப்புப் பலகை மூலம் திற"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "இயல்பாகப் பக்கப் பலகை மூலம் திறக்கும். தேவைப்பட்டால் இங்கே அழைப்புப் பந்தைத் திறக்கலாம்."
+    },
+    "manage_setting_panel_width": {
+        "message": "அழைப்புப் பலகை அகல அமைப்பு"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "உதவியாளரை எளிதாகத் திறக்க உங்களுக்குப் பொருத்தமான அழைப்புப் பலகை அகலத்தை இங்கே தேர்ந்தெடுக்கலாம்."
+    },
+    "manage_setting_style": {
+        "message": "பாணி"
+    },
+    "manage_setting_style_default": {
+        "message": "இயல்புநிலை"
+    },
+    "manage_setting_style_classcial": {
+        "message": "பாரம்பரிய"
+    },
+    "manage_setting_style_young": {
+        "message": "புத்துணர்ச்சி"
+    },
+    "manage_setting_style_happy": {
+        "message": "கொண்டாட்டம்"
+    },
+    "manage_setting_linkaction": {
+        "message": "புத்தகக்குறி திறப்பு"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "தற்போதைய பக்கம்"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "புதிய தாவல்"
+    },
+    "manage_setting_font_family": {
+        "message": "எழுத்துரு அமைப்பு"
+    },
+    "manage_setting_font_family_default": {
+        "message": "இயல்புநிலை"
+    },
+    "manage_save": {
+        "message": "மாற்றங்களைச் சேமி"
+    },
+    "manage_saved_message": {
+        "message": "மாற்றங்கள் சேமிக்கப்பட்டன"
+    },
+    "manage_recovery": {
+        "message": "இயல்புநிலைக்கு மீட்டமை"
+    },
+    "manage_restore_confirm": {
+        "message": "இயல்புநிலை அமைப்பை மீட்டமைக்கவா?"
+    },
+    "manage_restored_message": {
+        "message": "அமைப்பு மீட்டமைக்கப்பட்டது"
+    },
+    "manage_tool_iexport_all": {
+        "message": "அனைத்தையும் தேர்ந்தெடு"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "தேர்வைத் தலைகீழாக்கு"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "உங்கள் புத்தகக்குறிகள் {1} ஐத் தாண்டிவிட்டன. கோப்பகங்கள் மட்டுமே காட்டப்படும், செயல் வேகம் பாதிக்கப்படலாம்."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "புத்தகக்குறி மரத்தைப் புதுப்பி"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "புத்தகக்குறிகளை இறக்குமதி செய்"
+    },
+    "manage_tool_export": {
+        "message": "புத்தகக்குறிகளை ஏற்றுமதி செய்"
+    },
+    "manage_check_powerful": {
+        "message": "அனைத்துச் சோதனை"
+    },
+    "manage_check_powerful_desc": {
+        "message": "BookmarkMars வலைப் பதிப்பை உலாவும்போது, உதவியாளர் செல்லாத இணைப்புகளை முன்கூட்டியே சரிபார்த்து தவறான உள்ளடக்கத்தைக் கிளிக் செய்வதைத் தவிர்க்கும். அமைப்பு மேம்படுத்தப்பட்டுள்ளது, செயல்திறன் மற்றும் அலைவரிசை அதிகம் செலவாகாது."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "என் அனைத்து புத்தகக்குறி கோப்புறைகள்"
+    },
+    "manage_check_directions": {
+        "message": "சோதிக்க கோப்புறையைக் கிளிக் செய்யவும்"
+    },
+    "manage_check_modal_name": {
+        "message": "சோதனை-{1}/குறிப்பு முடிவு"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "திசைதிருப்பல்"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "செல்லாதது"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "நகல்"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "காலி கோப்பகம்"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "மொத்தம் {1} புத்தகக்குறிகள் சோதிக்கப்பட்டன"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "தேர்ந்ததைப் புதுப்பி"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "தேர்ந்ததை அகற்று"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "முடிவுகள் இல்லை"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars உதவியாளர் ஒத்திசைவு"
+    },
+    "manage_setting_newtab": {
+        "message": "அழகுபடுத்திய பக்கம் (அனுமதி பரிந்துரை)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "அனுமதி"
+    },
+    "manage_setting_newtab_no": {
+        "message": "அனுமதி வேண்டாம்"
+    },
+    "manage_switch_close_tag": {
+        "message": "முடக்கு"
+    },
+    "manage_switch_open_tag": {
+        "message": "இயக்கு"
+    },
+    "manage_setting_language": {
+        "message": "மொழி"
+    },
+    "manage_language_default": {
+        "message": "உலாவியைப் பின்பற்று"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. வருகைத் தடத்தின் மேகக் காப்பு"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "இந்த அம்சத்தை முழுமையாகப் புரிந்து கொள்ள வேண்டும். இயக்கிய பின் உங்கள் வருகைத் தடம் மேகத்தில் காப்புப் பிரதி எடுக்கப்படும். இந்தத் தரவு வெளியிடப்படாது. அனுமதிப்பதா என்பதை நீங்களே முடிவு செய்யுங்கள்."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "BookmarkMars பற்றி"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars ஒரு உலாவி புத்தகக்குறி பகிர்வு தளம். உலாவி புத்தகக்குறிகள் பொதுவாக ஒவ்வொருவரும் பயனுள்ளதாகக் கருதும் வலைத்தளங்களை வகைப்படுத்தி வைக்கின்றன. இந்த எண்ணப்படி, உங்கள் புத்தகக்குறிகளும் மற்றவர்களுக்குப் பயனுள்ளதாக இருக்கலாம். இது அனைவராலும் ஏற்கப்படுமா என்பது இன்னும் ஒரு துணிச்சலான முயற்சி."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars உதவியாளர்"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. சக்திவாய்ந்த புத்தகக்குறி மேலாண்மை, சேர்த்தல், நீக்குதல் மற்றும் திருத்துதல் உட்பட"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. சக்திவாய்ந்த தேடல், உள்ளூர் புத்தகக்குறிகளைத் தேடலாம்"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. சக்திவாய்ந்த புத்தகக்குறி ஒத்திசைவு, புத்தகக்குறிகள் தொலைந்து போகாது"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. சக்திவாய்ந்த புத்தகக்குறி ஏற்றுமதி மற்றும் பகிர்வு, வலைத்தளத்துடன் இணைந்து பயன்படுத்தலாம்"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. சக்திவாய்ந்த இணைப்புச் சோதனை, செல்லாத இணைப்புகளை முன்கூட்டியே கண்டறியும்"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "தடைசெய்யப்பட்ட வலைத்தளங்களின் அறிவிப்பு"
+    },
+    "search_context_menus_title": {
+        "message": "புத்தகக்குறி தேடல்"
+    },
+    "user_vip_type1": {
+        "message": "மேம்பட்ட VIP"
+    },
+    "user_vip_type2": {
+        "message": "சிறப்பு வாழ்நாள் VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "VIP உறுப்பினராக என்னைக் கிளிக் செய்யவும்"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "VIP-ஐப் புதுப்பிக்க என்னைக் கிளிக் செய்யவும்"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars இந்தப் பக்கத்தில் பயன்படுத்த முடியாது"
+    },
+    "not_found_fallback_desc": {
+        "message": "இது உலாவியின் சொந்த அனுமதி வரம்புகளால் இருக்கலாம், அல்லது சில வலை உள்ளடக்கம் தடைப்பட்டியலில் சேர்க்கப்பட்டிருக்கலாம்."
+    },
+    "more_link": {
+        "message": "மேலும் அறிய என்னைக் கிளிக் செய்யவும்"
+    },
+    "friendly_suggestion": {
+        "message": "BookmarkMars அழகுபடுத்திய பக்கத்திற்கு அனுமதி அளிக்க கிளிக் செய்யுமாறு வலுவாகப் பரிந்துரைக்கிறோம்"
+    },
+    "ucenter_not_login_desc": {
+        "message": "நீங்கள் இன்னும் உள்நுழையவில்லை, தனிப்பட்ட தகவலைக் காட்ட முடியாது"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "உள்நுழைய என்னைக் கிளிக் செய்யவும்"
+    },
+    "ucenter_motto_today": {
+        "message": "நீங்கள் சொல்வதெல்லாம் சரி; தவறு செய்பவர் நீங்கள்தான்"
+    },
+    "ucenter_welcome": {
+        "message": "BookmarkMars உதவியாளருக்கு வரவேற்கிறோம்"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "பதிவு காலம்"
+    },
+    "subscribe_title": {
+        "message": "BookmarkMars Pro-ஐத் திற"
+    },
+    "subscribe_locked": {
+        "message": "«{1}» சந்தாவுக்கான அம்சம்."
+    },
+    "subscribe_desc": {
+        "message": "சந்தா செலுத்திய பின் அனைத்து Pro அம்சங்களையும் பயன்படுத்தலாம்:"
+    },
+    "subscribe_view_plans": {
+        "message": "சந்தா திட்டங்களைப் பார்க்கவும்"
+    },
+    "subscribe_later": {
+        "message": "இப்போது வேண்டாம்"
+    },
+    "subscribe_f_sync": {
+        "message": "மேக ஒத்திசைவு"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "கூடுதல் மேகக் காப்பு"
+    },
+    "subscribe_f_autoSync": {
+        "message": "தானியங்கி ஒத்திசைவு"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "தனிப்பயன் பின்புலம்"
+    },
+    "subscribe_f_convert": {
+        "message": "கோப்பு மாற்றம்"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "இணைப்புக் கண்டறிதல்"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "HTML ஆக ஏற்றுமதி"
+    },
+    "subscription_days_left": {
+        "message": "{1} நாட்கள் மீதம்"
+    },
+    "subscription_free_desc": {
+        "message": "மேக ஒத்திசைவு, தானியங்கி ஒத்திசைவு, இணைப்புக் கண்டறிதல் உள்ளிட்ட கூடுதல் அம்சங்களைத் திறக்கவும்."
+    },
+    "subscription_renew": {
+        "message": "புதுப்பி"
+    },
+    "subscribe_required": {
+        "message": "இது சந்தாவுக்கான அம்சம். சந்தா செலுத்திய பின் பயன்படுத்தலாம்."
+    },
+    "subscribe_button": {
+        "message": "இப்போதே சந்தா செலுத்து"
+    },
+    "subscription_manage": {
+        "message": "சந்தாவை நிர்வகி"
+    },
+    "ucenter_subscription": {
+        "message": "சந்தா நிலை"
+    },
+    "subscription_free": {
+        "message": "இலவச பதிப்பு"
+    },
+    "subscription_until": {
+        "message": "சந்தா செலுத்தப்பட்டுள்ளது, {1} வரை செல்லுபடியாகும்"
+    },
+    "subscription_lifetime": {
+        "message": "வாழ்நாள் சந்தா"
+    },
+    "subscription_all_free": {
+        "message": "தற்போது அனைத்து அம்சங்களும் இலவசமாகத் திறந்துள்ளன"
+    },
+    "ucenter_account_type": {
+        "message": "கணக்கு வகை"
+    },
+    "ucenter_open_vip": {
+        "message": "VIP-ஐத் திறக்க என்னைக் கிளிக் செய்து சலுகைகளைப் பெறுங்கள்"
+    },
+    "ucenter_greeting": {
+        "message": "வணக்கம், "
+    },
+    "ucenter_logout": {
+        "message": "வெளியேறு"
+    },
+    "network_error": {
+        "message": "பிணையம் இல்லை அல்லது சேவையகக் கோளாறு"
+    },
+    "not_login_notice": {
+        "message": "உள்நுழையவில்லை"
+    },
+    "backup_success_notice": {
+        "message": "உதவியாளர்: புத்தகக்குறிகள் தானாக ஒத்திசைக்கப்பட்டன"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "குறுக்குவழிகள் மேகத்திலிருந்து மீட்டெடுக்கப்பட்டன"
+    },
+    "new_tab_memo_title": {
+        "message": "குறிப்பேடு"
+    },
+    "new_tab_memo_hint": {
+        "message": "திருத்த ஒரு வரியைக் கிளிக் செய்யவும் · தானாகச் சேமிக்கும்"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "விரைவாக எழுது…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "இன்றைய எண்ணங்கள்…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "பின்னர் பார்க்க…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "மறக்காதீர்கள்…"
+    },
+    "new_tab_convert_title": {
+        "message": "கோப்பு மாற்றம்"
+    },
+    "new_tab_convert_one": {
+        "message": "ஒரு நேரத்தில் ஒரு கோப்பு, 10 MB-க்கு மிகாமல்."
+    },
+    "new_tab_convert_images": {
+        "message": "ஒரே நேரத்தில் பல படங்களைத் தேர்ந்தெடுக்கலாம். தேர்வு வரிசையே PDF பக்க வரிசை."
+    },
+    "new_tab_convert_choose": {
+        "message": "கோப்பைத் தேர்ந்தெடு"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "படங்களைத் தேர்ந்தெடு"
+    },
+    "new_tab_convert_start": {
+        "message": "மாற்றத்தைத் தொடங்கு"
+    },
+    "new_tab_convert_working": {
+        "message": "மாற்றப்படுகிறது…"
+    },
+    "new_tab_convert_download": {
+        "message": "பதிவிறக்கு"
+    },
+    "new_tab_convert_login": {
+        "message": "கோப்புகளை மாற்ற முதலில் உள்நுழையவும்."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "உள்நுழை"
+    },
+    "new_tab_convert_limit": {
+        "message": "இன்றைய மாற்றங்கள் முடிந்தன. (தினமும் {1} முறை)"
+    },
+    "new_tab_convert_failed": {
+        "message": "மாற்றம் தோல்வி"
+    },
+    "new_tab_convert_too_big": {
+        "message": "ஒரு கோப்பு 10 MB-ஐத் தாண்டக்கூடாது."
+    },
+    "new_tab_convert_too_many": {
+        "message": "ஒரு நேரத்தில் அதிகபட்சம் 50 படங்கள்."
+    },
+    "new_tab_convert_empty": {
+        "message": "முதலில் கோப்பைத் தேர்ந்தெடுக்கவும்."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "இந்தக் கோப்பு தேர்ந்தெடுத்த மாற்றத்துடன் பொருந்தவில்லை."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "படம்"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "தரவு"
+    },
+    "new_tab_convert_pick": {
+        "message": "ஒரு மாற்றத்தைத் தேர்ந்தெடு"
+    },
+    "new_tab_tools_title": {
+        "message": "கருவிகள்"
+    },
+    "new_tab_tools_organize": {
+        "message": "கருவிகளை ஒழுங்குபடுத்து"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "கருவிகளை ஒழுங்குபடுத்து"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "இழுத்து வரிசைப்படுத்து · × அகற்று · கீழே சேர்க்கலாம் · மூடினால் பொருந்தும்"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "கோப்பகத்திலிருந்து சேர்"
+    },
+    "new_tab_tools_remove": {
+        "message": "அகற்று"
+    },
+    "new_tab_tools_empty": {
+        "message": "இன்னும் கருவிகள் இல்லை"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "சேர்க்க ஒழுங்குபடுத்து என்பதை அழுத்தவும்"
+    },
+    "new_tab_category_pin": {
+        "message": "மேலே பொருத்து"
+    },
+    "new_tab_folder_tip": {
+        "message": "திறக்க கிளிக் செய்யவும் · திருத்த «ஒழுங்குபடுத்து» என்பதைக் கிளிக் செய்யவும்"
+    },
+    "new_tab_folder_edit": {
+        "message": "குறுக்குவழிகளைத் திருத்து"
+    },
+    "new_tab_folder_organize": {
+        "message": "ஒழுங்குபடுத்து"
+    },
+    "new_tab_folder_done": {
+        "message": "முடிந்தது"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "இழுத்து வரிசைப்படுத்து · × முகப்புக்கு நகர்த்து · கீழே சேர்க்கலாம் · மூடினால் பொருந்தும்"
+    },
+    "new_tab_folder_name": {
+        "message": "கோப்புறை பெயர்"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "கோப்புறை பெயர்"
+    },
+    "new_tab_folder_default_name": {
+        "message": "புதிய கோப்புறை"
+    },
+    "new_tab_folder_add": {
+        "message": "சேர்"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "இந்தப் பக்கத்திலிருந்து சேர்"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "அல்லது தனிப்பயன் இணைப்பைச் சேர்"
+    },
+    "new_tab_folder_pick": {
+        "message": "ஒரு குறுக்குவழியைத் தேர்ந்தெடு…"
+    },
+    "new_tab_folder_eject": {
+        "message": "முகப்புக்கு நகர்த்து"
+    },
+    "new_tab_add_folder": {
+        "message": "கோப்புறையைச் சேர்"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "குறுக்குவழியைக் கோப்புறை வரிசையில் இழுத்து விடவும். முகப்பில் கோப்புறையைத் திறந்து «ஒழுங்குபடுத்து» என்பதையும் கிளிக் செய்யலாம்."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars புதிய தாவல்"
+    },
+    "new_tab_greeting_morning": {
+        "message": "காலை வணக்கம் — ஆராயத் தயாரா"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "மதிய வணக்கம் — ஆர்வத்தைக் காக்கவும்"
+    },
+    "new_tab_greeting_evening": {
+        "message": "மாலை வணக்கம் — முக்கியமானதைக் கண்டுபிடிக்கவும்"
+    },
+    "new_tab_greeting_night": {
+        "message": "இரவு ஆழ்ந்தது, அமைதியாக உலாவுங்கள்"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "தனிப்பயன் தேடல்"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "உலாவி இயல்புநிலை"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "குரல் அறிதல் நடக்கிறது"
+    },
+    "new_tab_speech_search_error": {
+        "message": "குரல் தேடல் ஆதரிக்கப்படவில்லை"
+    },
+    "new_tab_search_placeholder": {
+        "message": "ஏதாவது உள்ளிடுங்கள்..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "புத்தகக்குறிகள்"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "தேடல் அமைப்பு"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "தேடல்"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "புத்தகக்குறிகள்"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "வரலாறு"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "பெயர்"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "முகப்பு"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "வினவல் இணைப்பு"
+    },
+    "new_tab_img_change_sug": {
+        "message": "VIP பயனர்கள் மட்டுமே பின்புலத்தை மாற்றலாம்"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "இந்த அம்சத்திற்கு உள்நுழைவு தேவை"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "குறுக்குவழி திருத்தம்"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "ஒரு வரிசையில் இழுத்தால் அந்த இடம் ஆக்கிரமிக்கப்படும், பழைய வரிசை ஒரு இடம் பின்னுக்கு நகரும்."
+    },
+    "new_tab_setting": {
+        "message": "அமைப்புகள்"
+    },
+    "new_tab_link_edit": {
+        "message": "குறுக்குவழிகளைத் திருத்து"
+    },
+    "new_tab_bg_server_change": {
+        "message": "பின்புலத்தை மாற்று"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "பின்புலத்தைப் பதிவேற்று"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "தனிப்பயனாகச் சேர்"
+    },
+    "new_tab_navigation_title": {
+        "message": "பெயர்"
+    },
+    "new_tab_navigation_url": {
+        "message": "இணைப்பு"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "சேர்"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "பயன்படுத்த முதலில் உள்நுழையவும்"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "பெயர் காலியாக இருக்கக்கூடாது, அதிகபட்சம் {1} எழுத்துகள்"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "விவரம் அதிகபட்சம் {1} எழுத்துகள்"
+    },
+    "collect_create_folder_first": {
+        "message": "முதலில் குறைந்தது ஒரு சேகரிப்பை உருவாக்கவும்"
+    },
+    "collect_choose_folder_please": {
+        "message": "ஒரு சேகரிப்பைத் தேர்ந்தெடுக்கவும்"
+    },
+    "collect_successfully": {
+        "message": "சேகரிப்பு வெற்றி"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

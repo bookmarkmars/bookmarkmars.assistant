@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Asistent"
+    },
+    "extension_short_name": {
+        "message": "BM Asistent"
+    },
+    "extension_version": {
+        "message": "Verzija V"
+    },
+    "extension_new_version": {
+        "message": "Nova verzija V"
+    },
+    "extension_need_upgrade": {
+        "message": "Nova verzija"
+    },
+    "extension_upgrade_address": {
+        "message": "Adresa ažuriranja"
+    },
+    "extension_upgrade": {
+        "message": "Novo"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Uvjeti privatnosti"
+    },
+    "extension_ball_reset": {
+        "message": "Ponovno postavi prizivnu kuglu"
+    },
+    "extension_ball_not_open": {
+        "message": "Prizivna kugla nije uključena. Uključite je u postavkama."
+    },
+    "extension_desc": {
+        "message": "Višenamjenski alat za upravljanje knjižnim oznakama u pregledniku: lokalno i udaljeno pretraživanje, ručna i automatska sinkronizacija, izvoz i uvoz knjižnih oznaka, postavke sučelja za upravljanje, dodavanje, brisanje i uređivanje knjižnih oznaka, uljepšavanje nove kartice i druge značajke."
+    },
+    "extension_last_update": {
+        "message": "Zadnji put ažurirano {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Privremeno sakrij prizivnu kuglu"
+    },
+    "header_bookmarks": {
+        "message": "Knjižne oznake"
+    },
+    "header_toolbox_official": {
+        "message": "Službena stranica"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Moje"
+    },
+    "header_toolbox_tool": {
+        "message": "Alati"
+    },
+    "header_toolbox_setting": {
+        "message": "Postavke"
+    },
+    "header_search_box_local": {
+        "message": "Lokalno"
+    },
+    "header_search_box_server": {
+        "message": "Udaljeno"
+    },
+    "header_search_box_remote_search": {
+        "message": "Pretraži udaljeno"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Pretraži {1} lokalnih knjižnih oznaka"
+    },
+    "sidebar_search_no_results": {
+        "message": "Nema rezultata"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Poveznica je kopirana"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Prazna mapa"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Često korišteno ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Uredi"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Premjesti"
+    },
+    "sidebar_opreate_add": {
+        "message": "Dodaj"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Osvježi"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Nema knjižnih oznaka"
+    },
+    "sidebar_filter": {
+        "message": "Filtar"
+    },
+    "sidebar_filter_default": {
+        "message": "Zadano"
+    },
+    "sidebar_filter_create": {
+        "message": "Vrijeme stvaranja"
+    },
+    "sidebar_filter_used": {
+        "message": "Zadnji posjet"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Učestalost posjeta"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Silazno"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Uzlazno"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Zadano"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Uredi knjižnu oznaku"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Uredi direktorij"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Uredi razdjelnik"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Izbriši knjižnu oznaku"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Izbriši direktorij"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Izbriši razdjelnik"
+    },
+    "contextmenu_copy": {
+        "message": "Kopiraj poveznicu"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Dodaj knjižnu oznaku"
+    },
+    "contextmenu_add_pin": {
+        "message": "Dodaj u često korišteno"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Ukloni iz često korištenog"
+    },
+    "contextmenu_add": {
+        "message": "Dodaj {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Otvori BookmarkMars Asistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Zatvori BookmarkMars Asistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Otvori ili zatvori asistenta"
+    },
+    "contextmenu_add_website": {
+        "message": "Spremi stranicu"
+    },
+    "contextmenu_add_folder": {
+        "message": "Dodaj zbirku"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Uredi zbirku"
+    },
+    "overlay_bookmark_title": {
+        "message": "Naslov"
+    },
+    "overlay_bookmark_url": {
+        "message": "Poveznica"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Ostale informacije"
+    },
+    "overlay_cancel": {
+        "message": "Odustani"
+    },
+    "overlay_close": {
+        "message": "Zatvori"
+    },
+    "overlay_save": {
+        "message": "Spremi"
+    },
+    "overlay_delete": {
+        "message": "Izbriši"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Želite li zaista otvoriti svih {1} knjižnih oznaka, uključujući knjižne oznake u podmapama odabrane mape?"
+    },
+    "overlay_open_children": {
+        "message": "Otvori sve"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Želite li zaista otvoriti svih {1} knjižnih oznaka u podmapama?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Sakrij s bočne trake"
+    },
+    "overlay_label_bookmark": {
+        "message": "Knjižna oznaka"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Imajte na umu: neke nam poveznice mogu donijeti proviziju."
+    },
+    "overlay_label_dir": {
+        "message": "Direktorij"
+    },
+    "overlay_label_separator": {
+        "message": "Razdjelnik"
+    },
+    "overlay_add_position": {
+        "message": "Položaj"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Umetni na početak"
+    },
+    "overlay_add_position_append": {
+        "message": "Umetni na kraj"
+    },
+    "overlay_delete_selected": {
+        "message": "Izbriši odabrane stavke"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Želite li zaista izbrisati odabrane stavke? Izbrisat će se i sve knjižne oznake u podmapama odabranih mapa."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Preglednik {1} podržava samo čitanje. Možete spremiti pomoću Ctrl+D."
+    },
+    "overlay_collect": {
+        "message": "Spremi"
+    },
+    "overlay_collect_title": {
+        "message": "Naslov stranice"
+    },
+    "overlay_collect_url": {
+        "message": "Poveznica"
+    },
+    "overlay_collect_folder": {
+        "message": "Odaberite zbirku"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Dodaj zbirku"
+    },
+    "overlay_collect_confirm": {
+        "message": "Potvrdi"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Uredi"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Naziv zbirke"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Opis zbirke"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Javna (vidljiva svima)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privatna (vidljiva samo vama)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Gotovo"
+    },
+    "overlay_add_folder_return": {
+        "message": "Natrag"
+    },
+    "onboarding_title": {
+        "message": "Bočna ploča"
+    },
+    "onboarding_declaration": {
+        "message": "*Izjava: ovo proširenje sadrži partnerske poveznice. Klik na njih može nam donijeti proviziju."
+    },
+    "onboarding_headline": {
+        "message": "Dobrodošli u BookmarkMars Asistent"
+    },
+    "onboarding_config_size": {
+        "message": "Postavite veličinu prizivne kugle"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Postavi novu karticu"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Preporučujemo dopuštenje. Nova kartica bit će ljepša."
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Nemoj dopustiti"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Dopusti"
+    },
+    "onboarding_auth_or": {
+        "message": "ili"
+    },
+    "onboarding_size_tip": {
+        "message": "Odaberite veličinu prizivne kugle"
+    },
+    "onboarding_finished": {
+        "message": "Započni"
+    },
+    "onboarding_moon": {
+        "message": "Čarobna mjesečina"
+    },
+    "onboarding_water": {
+        "message": "Blagi valići"
+    },
+    "onboarding_sun": {
+        "message": "Jutarnja svjetlost"
+    },
+    "onboarding_desc": {
+        "message": "Otvorite knjižne oznake s lijevog ruba preglednika."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Pomaknite miš na lijevi rub da biste otvorili"
+    },
+    "panel_guide_right": {
+        "message": "Pomaknite miš na desni rub i kliknite da biste otvorili knjižne oznake."
+    },
+    "panel_guide_left": {
+        "message": "Pomaknite miš na lijevi rub i kliknite da biste otvorili knjižne oznake."
+    },
+    "panel_guide_from": {
+        "message": "Od {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Kliknite <strong>Zadrži promjene</strong> kako biste koristili novu karticu."
+    },
+    "manage_title": {
+        "message": "Upravljanje"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Imate nespremljen sadržaj. Želite li zaista otići?"
+    },
+    "manage_menu_setting": {
+        "message": "Postavke"
+    },
+    "manage_need_login": {
+        "message": "Ova značajka zahtijeva prijavu. Kliknite za prijavu."
+    },
+    "manage_menu_tool": {
+        "message": "Alati"
+    },
+    "manage_menu_ucenter": {
+        "message": "Moje"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Osnovne informacije"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Središte proširenja"
+    },
+    "manage_menu_about": {
+        "message": "O programu"
+    },
+    "manage_menu_about_intro": {
+        "message": "Uvod"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privatnost"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Otvori"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Mala kugla {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Odaberite stil prizivne kugle koji vam se sviđa"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Srednja kugla {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Velika kugla {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Preporučujemo da prizivnu kuglu postavite ispod 60px i povučete je u kut stranice kako je slučajno ne biste dodirnuli pri pregledavanju."
+    },
+    "manage_menu_setting_function": {
+        "message": "Značajke"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Sinkronizacija podataka"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Jednostavna značajka"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Sinkronizacija knjižnih oznaka prenosi vaše knjižne oznake na naše poslužitelje. Nećemo ih mijenjati ni objavljivati. Imajte to na umu."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Pogodnosti: korisnici koji nisu VIP mogu svakih {1} dana sinkronizirati {2} puta i zadržati najviše {3} najnovijih kopija. VIP članovi nemaju ograničenje i mogu zadržati {4} kopija."
+    },
+    "manage_tool_backup_right": {
+        "message": "Opis pogodnosti"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Autorizacija značajke"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Ručna sinkronizacija knjižnih oznaka"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Kliknite za sinkronizaciju"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Automatska sinkronizacija knjižnih oznaka"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Rezultat sinkronizacije"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Neuspjeh"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Ova je značajka dostupna samo VIP članovima"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Niste prijavljeni. Najprije se prijavite."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automatska sinkronizacija zahtijeva autorizaciju"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Asistent: automatska sinkronizacija knjižnih oznaka nije uključena. Radi sigurnosti preporučujemo da je uključite!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automatska sinkronizacija podržava samo manje od {1} knjižnih oznaka. Sinkronizirajte ručno."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Za ovu radnju morate autorizirati značajku."
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Izvoz knjižnih oznaka"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Prijenos knjižnih oznaka"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Možete sinkronizirati knjižne oznake do {1} MB"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Knjižne oznake su sinkronizirane"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Sinkronizacija knjižnih oznaka nije uspjela"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Provjera poveznica"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Uvoz i izvoz"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informacije"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Moje knjižne oznake"
+    },
+    "manage_setting_ball_style": {
+        "message": "Stil prizivne kugle"
+    },
+    "manage_setting_ball_size": {
+        "message": "Veličina prizivne kugle"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Odaberite način otvaranja"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Svi načini"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Otvori prizivnom kuglom"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Otvori prizivnom pločom"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Prema zadanim postavkama otvara se bočna ploča. Po potrebi ovdje možete uključiti prizivnu kuglu."
+    },
+    "manage_setting_panel_width": {
+        "message": "Širina prizivne ploče"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Ovdje možete odabrati prikladnu širinu prizivne ploče kako biste lakše otvorili asistenta."
+    },
+    "manage_setting_style": {
+        "message": "Stil"
+    },
+    "manage_setting_style_default": {
+        "message": "Zadano"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasični"
+    },
+    "manage_setting_style_young": {
+        "message": "Svježi"
+    },
+    "manage_setting_style_happy": {
+        "message": "Svečani"
+    },
+    "manage_setting_linkaction": {
+        "message": "Otvaranje knjižne oznake"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Trenutačna stranica"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Nova kartica"
+    },
+    "manage_setting_font_family": {
+        "message": "Postavke fonta"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Zadano"
+    },
+    "manage_save": {
+        "message": "Spremi promjene"
+    },
+    "manage_saved_message": {
+        "message": "Promjene su spremljene"
+    },
+    "manage_recovery": {
+        "message": "Vrati zadano"
+    },
+    "manage_restore_confirm": {
+        "message": "Želite li vratiti zadanu konfiguraciju?"
+    },
+    "manage_restored_message": {
+        "message": "Konfiguracija je vraćena"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Odaberi sve"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Obrni odabir"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Imate više od {1} knjižnih oznaka. Prikazat će se samo direktoriji i to može usporiti rad."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Osvježi stablo knjižnih oznaka"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Uvezi knjižne oznake"
+    },
+    "manage_tool_export": {
+        "message": "Izvezi knjižne oznake"
+    },
+    "manage_check_powerful": {
+        "message": "Univerzalna provjera"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Kad pregledavate web-verziju BookmarkMarsa, asistent unaprijed provjerava sve neispravne poveznice kako ne biste kliknuli na nevažeći sadržaj. Sustav je optimiziran i ne troši puno performansi ni propusnosti."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Sve moje mape knjižnih oznaka"
+    },
+    "manage_check_directions": {
+        "message": "Kliknite mapu za provjeru"
+    },
+    "manage_check_modal_name": {
+        "message": "Provjera-{1}/Referentni rezultati"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Preusmjeravanje"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Neispravno"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Duplikat"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Prazan direktorij"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Provjereno {1} knjižnih oznaka"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Ažuriraj odabrano"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Ukloni odabrano"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Nema rezultata"
+    },
+    "manage_tool_backup_name": {
+        "message": "Sinkronizacija BookmarkMars Asistent"
+    },
+    "manage_setting_newtab": {
+        "message": "Uljepšana stranica (preporučuje se dopuštenje)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Dopusti"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Nemoj dopustiti"
+    },
+    "manage_switch_close_tag": {
+        "message": "Isključeno"
+    },
+    "manage_switch_open_tag": {
+        "message": "Uključeno"
+    },
+    "manage_setting_language": {
+        "message": "Jezik"
+    },
+    "manage_language_default": {
+        "message": "Prati preglednik"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Sigurnosna kopija povijesti posjeta u oblaku"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Ovu značajku morate dobro razumjeti. Kad je uključena, povijest vaših posjeta sigurnosno se kopira u oblak. Ti se podaci ne objavljuju. Sami odlučite želite li to dopustiti."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "O BookmarkMarsu"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars je platforma za dijeljenje knjižnih oznaka preglednika. Knjižne oznake obično skupljaju web-mjesta koja svatko smatra korisnima i slažu ih po kategorijama. Po toj zamisli i vaše knjižne oznake mogu biti korisne drugima. Hoće li to drugi prihvatiti, još je hrabar pokušaj."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Asistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Snažno upravljanje knjižnim oznakama, uključujući dodavanje, brisanje i uređivanje"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Snažno pretraživanje lokalnih knjižnih oznaka"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Snažna sinkronizacija knjižnih oznaka kako ih ne biste izgubili"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Snažan izvoz i dijeljenje knjižnih oznaka, što se može koristiti zajedno s web-mjestom"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Snažna provjera poveznica koja unaprijed prepoznaje nevažeće poveznice"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Objava zabranjenih mrežnih platformi"
+    },
+    "search_context_menus_title": {
+        "message": "Pretraživanje knjižnih oznaka"
+    },
+    "user_vip_type1": {
+        "message": "Premium VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super doživotni VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Kliknite za VIP članstvo"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Kliknite za obnovu VIP članstva"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars se ne može koristiti na ovoj stranici"
+    },
+    "not_found_fallback_desc": {
+        "message": "To može biti zbog vlastitih ograničenja dozvola preglednika ili zato što je dio sadržaja stranice na crnoj listi."
+    },
+    "more_link": {
+        "message": "Kliknite da saznate više"
+    },
+    "friendly_suggestion": {
+        "message": "Toplo preporučujemo da dopustite uljepšanu stranicu BookmarkMarsa."
+    },
+    "ucenter_not_login_desc": {
+        "message": "Niste prijavljeni, pa osobni podaci ne mogu biti prikazani."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Kliknite za prijavu"
+    },
+    "ucenter_motto_today": {
+        "message": "Sve što kažeš je točno — tko bi te pustio da griješiš?"
+    },
+    "ucenter_welcome": {
+        "message": "Dobrodošli u BookmarkMars Asistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Trajanje registracije"
+    },
+    "subscribe_title": {
+        "message": "Otključajte BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ je značajka samo za pretplatnike."
+    },
+    "subscribe_desc": {
+        "message": "Pretplatite se i koristite sve Pro značajke:"
+    },
+    "subscribe_view_plans": {
+        "message": "Pogledajte planove pretplate"
+    },
+    "subscribe_later": {
+        "message": "Ne sada"
+    },
+    "subscribe_f_sync": {
+        "message": "Sinkronizacija u oblaku"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Više sigurnosnih kopija u oblaku"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatska sinkronizacija"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Prilagođena pozadina"
+    },
+    "subscribe_f_convert": {
+        "message": "Pretvorba datoteka"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Provjera poveznica"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Izvezi kao HTML"
+    },
+    "subscription_days_left": {
+        "message": "Preostalo {1} dana"
+    },
+    "subscription_free_desc": {
+        "message": "Otključajte sinkronizaciju u oblaku, automatsku sinkronizaciju, provjeru poveznica i više."
+    },
+    "subscription_renew": {
+        "message": "Obnovi"
+    },
+    "subscribe_required": {
+        "message": "Ovo je značajka samo za pretplatnike. Pretplatite se da biste je koristili."
+    },
+    "subscribe_button": {
+        "message": "Pretplati se odmah"
+    },
+    "subscription_manage": {
+        "message": "Upravljaj pretplatom"
+    },
+    "ucenter_subscription": {
+        "message": "Status pretplate"
+    },
+    "subscription_free": {
+        "message": "Besplatna verzija"
+    },
+    "subscription_until": {
+        "message": "Pretplaćeni ste, vrijedi do {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Doživotna pretplata"
+    },
+    "subscription_all_free": {
+        "message": "Trenutačno su sve značajke besplatne"
+    },
+    "ucenter_account_type": {
+        "message": "Vrsta računa"
+    },
+    "ucenter_open_vip": {
+        "message": "Kliknite za VIP i povlastice"
+    },
+    "ucenter_greeting": {
+        "message": "Bok, "
+    },
+    "ucenter_logout": {
+        "message": "Odjava"
+    },
+    "network_error": {
+        "message": "Mreža ne radi ili poslužitelj ima kvar"
+    },
+    "not_login_notice": {
+        "message": "Niste prijavljeni"
+    },
+    "backup_success_notice": {
+        "message": "Asistent: knjižne oznake su automatski sinkronizirane"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Prečaci su vraćeni iz oblaka"
+    },
+    "new_tab_memo_title": {
+        "message": "Bilješke"
+    },
+    "new_tab_memo_hint": {
+        "message": "Kliknite redak za uređivanje · sprema se automatski"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Zapiši nešto…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Današnja misao…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Pogledaj kasnije…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Ne zaboravi…"
+    },
+    "new_tab_convert_title": {
+        "message": "Pretvorba datoteka"
+    },
+    "new_tab_convert_one": {
+        "message": "Jedna datoteka odjednom, najviše 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Možete odabrati više slika odjednom. Redoslijed odabira je redoslijed stranica u PDF-u."
+    },
+    "new_tab_convert_choose": {
+        "message": "Odaberi datoteku"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Odaberi slike"
+    },
+    "new_tab_convert_start": {
+        "message": "Započni pretvorbu"
+    },
+    "new_tab_convert_working": {
+        "message": "Pretvaranje…"
+    },
+    "new_tab_convert_download": {
+        "message": "Preuzmi"
+    },
+    "new_tab_convert_login": {
+        "message": "Prijavite se prije pretvorbe datoteka."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Prijava"
+    },
+    "new_tab_convert_limit": {
+        "message": "Današnje pretvorbe su iskorištene. ({1} puta dnevno)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Pretvorba nije uspjela"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Jedna datoteka ne smije biti veća od 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Odjednom možete pretvoriti najviše 50 slika."
+    },
+    "new_tab_convert_empty": {
+        "message": "Najprije odaberite datoteku."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Ova datoteka ne odgovara odabranoj pretvorbi."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Slike"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Podaci"
+    },
+    "new_tab_convert_pick": {
+        "message": "Odaberite pretvorbu"
+    },
+    "new_tab_tools_title": {
+        "message": "Alati"
+    },
+    "new_tab_tools_organize": {
+        "message": "Organiziraj alate"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Organiziraj alate"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Povucite za redoslijed · × uklanja · dodajte ispod · zatvorite da se primijeni"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Dodaj iz kataloga"
+    },
+    "new_tab_tools_remove": {
+        "message": "Ukloni"
+    },
+    "new_tab_tools_empty": {
+        "message": "Još nema alata"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Kliknite Organiziraj za dodavanje"
+    },
+    "new_tab_category_pin": {
+        "message": "Prikvači na vrh"
+    },
+    "new_tab_folder_tip": {
+        "message": "Kliknite za otvaranje · kliknite Organiziraj za uređivanje"
+    },
+    "new_tab_folder_edit": {
+        "message": "Uredi prečace"
+    },
+    "new_tab_folder_organize": {
+        "message": "Organiziraj"
+    },
+    "new_tab_folder_done": {
+        "message": "Gotovo"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Povucite za redoslijed · × natrag na početnu · dodajte ispod · zatvorite da se primijeni"
+    },
+    "new_tab_folder_name": {
+        "message": "Naziv mape"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Naziv mape"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Nova mapa"
+    },
+    "new_tab_folder_add": {
+        "message": "Dodaj"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Dodaj s ove stranice"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Ili dodajte prilagođenu poveznicu"
+    },
+    "new_tab_folder_pick": {
+        "message": "Odaberite prečac…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Vrati na početnu"
+    },
+    "new_tab_add_folder": {
+        "message": "Dodaj mapu"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Povucite prečac na redak mape da ga stavite unutra. Možete i otvoriti mapu na početnoj stranici i kliknuti Organiziraj."
+    },
+    "new_tab_title": {
+        "message": "Nova kartica BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Dobro jutro — spremni za istraživanje"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Dobar dan — ostani znatiželjan"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Dobra večer — pronađi ono važno"
+    },
+    "new_tab_greeting_night": {
+        "message": "Kasno je, pregledavaj u miru"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Prilagođeno pretraživanje"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Zadano u pregledniku"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Prepoznavanje govora"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Glasovno pretraživanje nije podržano"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Upišite nešto..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Knjižne oznake"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Postavke pretraživanja"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Pretraživanje"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Knjižne oznake"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Povijest"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Naziv"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Početna stranica"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Poveznica upita"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Samo VIP korisnici mogu mijenjati pozadinu"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Ova značajka zahtijeva prijavu"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Uređivanje prečaca"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Ispustite na redak da zauzmete to mjesto. Izvorni redak pomiče se za jedno mjesto unatrag."
+    },
+    "new_tab_setting": {
+        "message": "Postavke"
+    },
+    "new_tab_link_edit": {
+        "message": "Uredi prečace"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Promijeni pozadinu"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Prenesi pozadinu"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Prilagođeno dodavanje"
+    },
+    "new_tab_navigation_title": {
+        "message": "Naziv"
+    },
+    "new_tab_navigation_url": {
+        "message": "Poveznica"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Dodaj"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Najprije se prijavite"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Naziv ne smije biti prazan i može imati najviše {1} znakova"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Opis može imati najviše {1} znakova"
+    },
+    "collect_create_folder_first": {
+        "message": "Najprije stvorite barem jednu zbirku"
+    },
+    "collect_choose_folder_please": {
+        "message": "Odaberite zbirku"
+    },
+    "collect_successfully": {
+        "message": "Uspješno spremljeno"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

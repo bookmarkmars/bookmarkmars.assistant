@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Βοηθός"
+    },
+    "extension_short_name": {
+        "message": "BM Βοηθός"
+    },
+    "extension_version": {
+        "message": "Έκδοση V"
+    },
+    "extension_new_version": {
+        "message": "Νέα έκδοση V"
+    },
+    "extension_need_upgrade": {
+        "message": "Νέα έκδοση"
+    },
+    "extension_upgrade_address": {
+        "message": "Διεύθυνση ενημέρωσης"
+    },
+    "extension_upgrade": {
+        "message": "Νέο"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Πολιτική απορρήτου"
+    },
+    "extension_ball_reset": {
+        "message": "Επαναφορά μπάλας επίκλησης"
+    },
+    "extension_ball_not_open": {
+        "message": "Η μπάλα επίκλησης δεν είναι ανοιχτή. Ανοίξτε την από τις ρυθμίσεις"
+    },
+    "extension_desc": {
+        "message": "Πολυλειτουργικό εργαλείο διαχείρισης σελιδοδεικτών προγράμματος περιήγησης, με τοπική και απομακρυσμένη αναζήτηση, μη αυτόματο και αυτόματο συγχρονισμό, εξαγωγή και εισαγωγή, ρυθμίσεις της διεπαφής διαχείρισης, προσθήκη, διαγραφή και επεξεργασία σελιδοδεικτών, καλλωπισμό νέας καρτέλας και άλλες λειτουργίες"
+    },
+    "extension_last_update": {
+        "message": "Τελευταία ενημέρωση {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Προσωρινή απόκρυψη της μπάλας επίκλησης"
+    },
+    "header_bookmarks": {
+        "message": "Σελιδοδείκτες"
+    },
+    "header_toolbox_official": {
+        "message": "Επίσημος ιστότοπος"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Δικά μου"
+    },
+    "header_toolbox_tool": {
+        "message": "Εργαλεία"
+    },
+    "header_toolbox_setting": {
+        "message": "Ρυθμίσεις"
+    },
+    "header_search_box_local": {
+        "message": "Τοπικά"
+    },
+    "header_search_box_server": {
+        "message": "Απομακρυσμένα"
+    },
+    "header_search_box_remote_search": {
+        "message": "Απομακρυσμένη αναζήτηση"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Τοπική αναζήτηση, {1} σελιδοδείκτες"
+    },
+    "sidebar_search_no_results": {
+        "message": "Δεν υπάρχουν αποτελέσματα"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Ο σύνδεσμος αντιγράφηκε"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Κενός φάκελος"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Συχνά ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Επεξεργασία"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Μετακίνηση"
+    },
+    "sidebar_opreate_add": {
+        "message": "Προσθήκη"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Ανανέωση"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Δεν υπάρχουν σελιδοδείκτες"
+    },
+    "sidebar_filter": {
+        "message": "Φίλτρο"
+    },
+    "sidebar_filter_default": {
+        "message": "Προεπιλογή"
+    },
+    "sidebar_filter_create": {
+        "message": "Χρόνος δημιουργίας"
+    },
+    "sidebar_filter_used": {
+        "message": "Τελευταία επίσκεψη"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Συχνότητα επισκέψεων"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Φθίνουσα"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Αύξουσα"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Προεπιλογή"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Επεξεργασία σελιδοδείκτη"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Επεξεργασία καταλόγου"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Επεξεργασία διαχωριστικού"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Διαγραφή σελιδοδείκτη"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Διαγραφή καταλόγου"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Διαγραφή διαχωριστικού"
+    },
+    "contextmenu_copy": {
+        "message": "Αντιγραφή συνδέσμου"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Προσθήκη σελιδοδείκτη"
+    },
+    "contextmenu_add_pin": {
+        "message": "Προσθήκη στα συχνά"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Αφαίρεση από τα συχνά"
+    },
+    "contextmenu_add": {
+        "message": "Προσθήκη {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Άνοιγμα BookmarkMars Βοηθός"
+    },
+    "contextmenu_close_helper": {
+        "message": "Κλείσιμο BookmarkMars Βοηθός"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Άνοιγμα ή κλείσιμο βοηθού"
+    },
+    "contextmenu_add_website": {
+        "message": "Αποθήκευση σελίδας στα αγαπημένα"
+    },
+    "contextmenu_add_folder": {
+        "message": "Προσθήκη φακέλου αγαπημένων"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Επεξεργασία φακέλου αγαπημένων"
+    },
+    "overlay_bookmark_title": {
+        "message": "Τίτλος"
+    },
+    "overlay_bookmark_url": {
+        "message": "Σύνδεσμος"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Άλλες πληροφορίες"
+    },
+    "overlay_cancel": {
+        "message": "Ακύρωση"
+    },
+    "overlay_close": {
+        "message": "Κλείσιμο"
+    },
+    "overlay_save": {
+        "message": "Αποθήκευση"
+    },
+    "overlay_delete": {
+        "message": "Διαγραφή"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Θέλετε πραγματικά να ανοίξετε όλους τους {1} σελιδοδείκτες, μαζί με τους σελιδοδείκτες στους υποφακέλους του επιλεγμένου φακέλου;"
+    },
+    "overlay_open_children": {
+        "message": "Άνοιγμα όλων"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Θέλετε πραγματικά να ανοίξετε όλους τους {1} σελιδοδείκτες των υποφακέλων;"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Απόκρυψη από την πλαϊνή στήλη"
+    },
+    "overlay_label_bookmark": {
+        "message": "Σελιδοδείκτης"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Σημείωση: ορισμένοι σύνδεσμοι ενδέχεται να μας αποφέρουν προμήθεια"
+    },
+    "overlay_label_dir": {
+        "message": "Κατάλογος"
+    },
+    "overlay_label_separator": {
+        "message": "Διαχωριστικό"
+    },
+    "overlay_add_position": {
+        "message": "Θέση"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Εισαγωγή στην αρχή"
+    },
+    "overlay_add_position_append": {
+        "message": "Εισαγωγή στο τέλος"
+    },
+    "overlay_delete_selected": {
+        "message": "Διαγραφή επιλεγμένων στοιχείων"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Θέλετε σίγουρα να διαγράψετε τα επιλεγμένα στοιχεία; Θα διαγραφούν και όλοι οι σελιδοδείκτες στους υποφακέλους του επιλεγμένου φακέλου."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Το πρόγραμμα περιήγησης {1} υποστηρίζει μόνο λειτουργία ανάγνωσης. Μπορείτε να αποθηκεύσετε με Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Αγαπημένο"
+    },
+    "overlay_collect_title": {
+        "message": "Τίτλος σελίδας"
+    },
+    "overlay_collect_url": {
+        "message": "Σύνδεσμος"
+    },
+    "overlay_collect_folder": {
+        "message": "Επιλογή φακέλου αγαπημένων"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Προσθήκη φακέλου αγαπημένων"
+    },
+    "overlay_collect_confirm": {
+        "message": "Επιβεβαίωση"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Επεξεργασία"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Όνομα φακέλου αγαπημένων"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Περιγραφή φακέλου αγαπημένων"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Δημόσιο (ορατό σε όλους)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Ιδιωτικό (ορατό μόνο σε εσάς)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Τέλος"
+    },
+    "overlay_add_folder_return": {
+        "message": "Επιστροφή"
+    },
+    "onboarding_title": {
+        "message": "Πλαϊνό πλαίσιο"
+    },
+    "onboarding_declaration": {
+        "message": "*Δήλωση: αυτή η επέκταση περιέχει συνδέσμους συνεργατών και το κλικ μπορεί να μας αποφέρει προμήθεια"
+    },
+    "onboarding_headline": {
+        "message": "Καλώς ήρθατε στο BookmarkMars Βοηθός"
+    },
+    "onboarding_config_size": {
+        "message": "Ρύθμιση μεγέθους μπάλας επίκλησης"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Ρύθμιση νέας καρτέλας"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Συνιστούμε την εξουσιοδότηση, ώστε η νέα καρτέλα να είναι ομορφότερη"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Χωρίς εξουσιοδότηση"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Εξουσιοδότηση"
+    },
+    "onboarding_auth_or": {
+        "message": "ή"
+    },
+    "onboarding_size_tip": {
+        "message": "Επιλέξτε μέγεθος μπάλας επίκλησης"
+    },
+    "onboarding_finished": {
+        "message": "Ξεκινήστε"
+    },
+    "onboarding_moon": {
+        "message": "Μαγικό φεγγαρόφωτο"
+    },
+    "onboarding_water": {
+        "message": "Απαλοί κυματισμοί"
+    },
+    "onboarding_sun": {
+        "message": "Πρωινό φως"
+    },
+    "onboarding_desc": {
+        "message": "Ανοίξτε τους σελιδοδείκτες από το αριστερό άκρο του προγράμματος περιήγησης."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Μετακινήστε το ποντίκι στο αριστερό άκρο για να ανοίξει"
+    },
+    "panel_guide_right": {
+        "message": "Μετακινήστε το ποντίκι στο δεξί άκρο και κάντε κλικ για να ανοίξετε τους σελιδοδείκτες."
+    },
+    "panel_guide_left": {
+        "message": "Μετακινήστε το ποντίκι στο αριστερό άκρο και κάντε κλικ για να ανοίξετε τους σελιδοδείκτες."
+    },
+    "panel_guide_from": {
+        "message": "Από {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Κάντε κλικ στο <strong>Διατήρηση αλλαγών</strong> για να χρησιμοποιήσετε τη νέα καρτέλα."
+    },
+    "manage_title": {
+        "message": "Διαχείριση"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Έχετε μη αποθηκευμένο περιεχόμενο. Θέλετε σίγουρα να φύγετε;"
+    },
+    "manage_menu_setting": {
+        "message": "Ρυθμίσεις"
+    },
+    "manage_need_login": {
+        "message": "Αυτή η λειτουργία απαιτεί σύνδεση. Κάντε κλικ για είσοδο"
+    },
+    "manage_menu_tool": {
+        "message": "Εργαλεία"
+    },
+    "manage_menu_ucenter": {
+        "message": "Δικά μου"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Βασικά στοιχεία"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Κέντρο επεκτάσεων"
+    },
+    "manage_menu_about": {
+        "message": "Σχετικά"
+    },
+    "manage_menu_about_intro": {
+        "message": "Εισαγωγή"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Απόρρητο"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Άνοιγμα"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Μικρή μπάλα {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Επιλέξτε ένα στυλ μπάλας επίκλησης που σας αρέσει"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Μεσαία μπάλα {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Μεγάλη μπάλα {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Συνιστούμε να ορίσετε τη μπάλα επίκλησης κάτω από 60px και να τη σύρετε σε μια γωνία της σελίδας, ώστε να μην την αγγίζετε κατά λάθος κατά την περιήγηση"
+    },
+    "manage_menu_setting_function": {
+        "message": "Λειτουργίες"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Συγχρονισμός δεδομένων"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Απλή λειτουργία"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Ο συγχρονισμός στέλνει τους σελιδοδείκτες σας στον διακομιστή μας. Δεν τους αλλάζουμε ούτε τους δημοσιοποιούμε. Παρακαλούμε να το γνωρίζετε"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Προνόμια: τα μέλη χωρίς VIP μπορούν κάθε {1} ημέρες να συγχρονίζουν {2} φορές και να κρατούν έως {3} πρόσφατα αντίγραφα. Τα μέλη VIP έχουν απεριόριστες φορές και μπορούν να κρατούν {4} αντίγραφα"
+    },
+    "manage_tool_backup_right": {
+        "message": "Περιγραφή προνομίων"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Εξουσιοδότηση λειτουργίας"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Μη αυτόματος συγχρονισμός σελιδοδεικτών"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Κλικ για συγχρονισμό"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Αυτόματος συγχρονισμός σελιδοδεικτών"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Αποτέλεσμα συγχρονισμού"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Απέτυχε"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Αυτή η λειτουργία είναι μόνο για μέλη VIP"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Δεν έχετε συνδεθεί. Συνδεθείτε πρώτα"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Ο αυτόματος συγχρονισμός απαιτεί εξουσιοδότηση της λειτουργίας"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Βοηθός: δεν έχετε ενεργοποιήσει τον αυτόματο συγχρονισμό σελιδοδεικτών. Για ασφάλεια, συνιστούμε να τον ενεργοποιήσετε!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Ο αυτόματος συγχρονισμός υποστηρίζει μόνο λιγότερους από {1} σελιδοδείκτες. Συγχρονίστε μη αυτόματα"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Αυτή η ενέργεια απαιτεί την εξουσιοδότησή σας για τη λειτουργία"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Γίνεται εξαγωγή σελιδοδεικτών"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Γίνεται μεταφόρτωση σελιδοδεικτών"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Μπορούν να συγχρονιστούν σελιδοδείκτες έως {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Οι σελιδοδείκτες συγχρονίστηκαν"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Ο συγχρονισμός σελιδοδεικτών απέτυχε"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Έλεγχος συνδέσμων"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Εισαγωγή και εξαγωγή"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Πληροφορίες"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Οι σελιδοδείκτες μου"
+    },
+    "manage_setting_ball_style": {
+        "message": "Στυλ μπάλας επίκλησης"
+    },
+    "manage_setting_ball_size": {
+        "message": "Μέγεθος μπάλας επίκλησης"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Επιλογή τρόπου ανοίγματος"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Όλοι οι τρόποι"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Άνοιγμα με τη μπάλα επίκλησης"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Άνοιγμα με το πλαίσιο επίκλησης"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Από προεπιλογή ανοίγει με το πλαϊνό πλαίσιο. Όταν χρειάζεται, μπορείτε να ενεργοποιήσετε εδώ τη μπάλα επίκλησης."
+    },
+    "manage_setting_panel_width": {
+        "message": "Πλάτος πλαισίου επίκλησης"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Εδώ μπορείτε να επιλέξετε ένα κατάλληλο πλάτος για το πλαίσιο επίκλησης, ώστε να ανοίγετε ευκολότερα τον βοηθό"
+    },
+    "manage_setting_style": {
+        "message": "Στυλ"
+    },
+    "manage_setting_style_default": {
+        "message": "Προεπιλογή"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Κλασικό"
+    },
+    "manage_setting_style_young": {
+        "message": "Δροσερό"
+    },
+    "manage_setting_style_happy": {
+        "message": "Εορταστικό"
+    },
+    "manage_setting_linkaction": {
+        "message": "Άνοιγμα σελιδοδείκτη"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Τρέχουσα σελίδα"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Νέα καρτέλα"
+    },
+    "manage_setting_font_family": {
+        "message": "Ρυθμίσεις γραμματοσειράς"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Προεπιλογή"
+    },
+    "manage_save": {
+        "message": "Αποθήκευση αλλαγών"
+    },
+    "manage_saved_message": {
+        "message": "Οι αλλαγές αποθηκεύτηκαν"
+    },
+    "manage_recovery": {
+        "message": "Επαναφορά προεπιλογών"
+    },
+    "manage_restore_confirm": {
+        "message": "Επαναφορά της προεπιλεγμένης διαμόρφωσης;"
+    },
+    "manage_restored_message": {
+        "message": "Η διαμόρφωση επαναφέρθηκε"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Επιλογή όλων"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Αντιστροφή επιλογής"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Έχετε περισσότερους από {1} σελιδοδείκτες. Θα εμφανίζονται μόνο οι κατάλογοι και η ταχύτητα μπορεί να επηρεαστεί"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Ανανέωση δέντρου σελιδοδεικτών"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Εισαγωγή σελιδοδεικτών"
+    },
+    "manage_tool_export": {
+        "message": "Εξαγωγή σελιδοδεικτών"
+    },
+    "manage_check_powerful": {
+        "message": "Καθολικός έλεγχος"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Όταν περιηγείστε στην έκδοση ιστού του BookmarkMars, ο βοηθός ελέγχει εκ των προτέρων τους ανενεργούς συνδέσμους, ώστε να μην κάνετε κλικ σε άκυρο περιεχόμενο. Το σύστημα είναι βελτιστοποιημένο και δεν καταναλώνει πολλή απόδοση ή εύρος ζώνης"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Όλοι οι φάκελοι σελιδοδεικτών μου"
+    },
+    "manage_check_directions": {
+        "message": "Κάντε κλικ σε φάκελο για έλεγχο"
+    },
+    "manage_check_modal_name": {
+        "message": "Έλεγχος-{1}/Αποτελέσματα αναφοράς"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Ανακατεύθυνση"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Ανενεργός"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Διπλότυπο"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Κενός κατάλογος"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Ελέγχθηκαν {1} σελιδοδείκτες"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Ενημέρωση επιλεγμένων"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Εκκαθάριση επιλεγμένων"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Δεν υπάρχουν αποτελέσματα"
+    },
+    "manage_tool_backup_name": {
+        "message": "Συγχρονισμός BookmarkMars Βοηθός"
+    },
+    "manage_setting_newtab": {
+        "message": "Καλλωπισμένη σελίδα (συνιστάται εξουσιοδότηση)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Εξουσιοδότηση"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Χωρίς εξουσιοδότηση"
+    },
+    "manage_switch_close_tag": {
+        "message": "Ανενεργό"
+    },
+    "manage_switch_open_tag": {
+        "message": "Ενεργό"
+    },
+    "manage_setting_language": {
+        "message": "Γλώσσα"
+    },
+    "manage_language_default": {
+        "message": "Σύμφωνα με το πρόγραμμα περιήγησης"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Αντίγραφο ασφαλείας στο νέφος της διαδρομής επισκέψεων"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Πρέπει να κατανοείτε καλά αυτή τη λειτουργία. Μετά την ενεργοποίηση, η διαδρομή επισκέψεών σας αντιγράφεται στο νέφος. Τα δεδομένα δεν δημοσιοποιούνται. Αποφασίστε μόνοι σας αν θα το επιτρέψετε"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Σχετικά με το BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "Το BookmarkMars είναι μια πλατφόρμα για κοινή χρήση σελιδοδεικτών του προγράμματος περιήγησης. Οι σελιδοδείκτες συνήθως μαζεύουν ιστότοπους που ο καθένας βρίσκει χρήσιμους και τους ταξινομούν σε κατηγορίες. Με αυτή την ιδέα, οι δικοί σας σελιδοδείκτες μπορεί επίσης να είναι χρήσιμοι για άλλους. Το αν θα γίνουν αποδεκτοί παραμένει μια τολμηρή απόπειρα."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Βοηθός"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Ισχυρή διαχείριση σελιδοδεικτών, με προσθήκη, διαγραφή και επεξεργασία"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Ισχυρή αναζήτηση στους τοπικούς σελιδοδείκτες"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Ισχυρός συγχρονισμός ώστε οι σελιδοδείκτες σας να μην χαθούν"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Ισχυρή εξαγωγή και κοινοποίηση σελιδοδεικτών, για χρήση μαζί με τον ιστότοπο"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Ισχυρός έλεγχος συνδέσμων που εντοπίζει νωρίς τους άκυρους συνδέσμους"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Δημοσιοποίηση απαγορευμένων δικτυακών πλατφορμών"
+    },
+    "search_context_menus_title": {
+        "message": "Αναζήτηση σελιδοδεικτών"
+    },
+    "user_vip_type1": {
+        "message": "Προηγμένο VIP"
+    },
+    "user_vip_type2": {
+        "message": "Σούπερ ισόβιο VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Κλικ για ενεργοποίηση συνδρομής VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Κλικ για ανανέωση συνδρομής VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "Το BookmarkMars δεν μπορεί να χρησιμοποιηθεί σε αυτή τη σελίδα"
+    },
+    "not_found_fallback_desc": {
+        "message": "Αυτό μπορεί να οφείλεται στους περιορισμούς δικαιωμάτων του ίδιου του προγράμματος περιήγησης ή στο ότι μέρος του περιεχομένου της σελίδας έχει προστεθεί στη μαύρη λίστα"
+    },
+    "more_link": {
+        "message": "Κλικ για να μάθετε περισσότερα"
+    },
+    "friendly_suggestion": {
+        "message": "Συνιστούμε έντονα να κάνετε κλικ για να εξουσιοδοτήσετε την καλλωπισμένη σελίδα BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Δεν έχετε συνδεθεί, οπότε τα προσωπικά στοιχεία δεν μπορούν να εμφανιστούν"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Κλικ για είσοδο"
+    },
+    "ucenter_motto_today": {
+        "message": "Όσα λες είναι σωστά· ποιος θα σε έκανε αυτόν που κάνει λάθος;"
+    },
+    "ucenter_welcome": {
+        "message": "Καλώς ήρθατε στο BookmarkMars Βοηθός"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Διάρκεια εγγραφής"
+    },
+    "subscribe_title": {
+        "message": "Ξεκλείδωμα BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "Το «{1}» είναι λειτουργία μόνο για συνδρομητές."
+    },
+    "subscribe_desc": {
+        "message": "Μετά τη συνδρομή απολαμβάνετε όλες τις λειτουργίες Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Προβολή προγραμμάτων συνδρομής"
+    },
+    "subscribe_later": {
+        "message": "Όχι τώρα"
+    },
+    "subscribe_f_sync": {
+        "message": "Συγχρονισμός στο νέφος"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Περισσότερα αντίγραφα ασφαλείας στο νέφος"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Αυτόματος συγχρονισμός"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Προσαρμοσμένη ταπετσαρία"
+    },
+    "subscribe_f_convert": {
+        "message": "Μετατροπή αρχείων"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Έλεγχος συνδέσμων"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Εξαγωγή ως HTML"
+    },
+    "subscription_days_left": {
+        "message": "Απομένουν {1} ημέρες"
+    },
+    "subscription_free_desc": {
+        "message": "Ξεκλειδώστε συγχρονισμό στο νέφος, αυτόματο συγχρονισμό, έλεγχο συνδέσμων και άλλα."
+    },
+    "subscription_renew": {
+        "message": "Ανανέωση"
+    },
+    "subscribe_required": {
+        "message": "Αυτή είναι λειτουργία μόνο για συνδρομητές. Με συνδρομή μπορείτε να τη χρησιμοποιήσετε."
+    },
+    "subscribe_button": {
+        "message": "Συνδρομή τώρα"
+    },
+    "subscription_manage": {
+        "message": "Διαχείριση συνδρομής"
+    },
+    "ucenter_subscription": {
+        "message": "Κατάσταση συνδρομής"
+    },
+    "subscription_free": {
+        "message": "Δωρεάν έκδοση"
+    },
+    "subscription_until": {
+        "message": "Με συνδρομή, ισχύει έως {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Ισόβια συνδρομή"
+    },
+    "subscription_all_free": {
+        "message": "Όλες οι λειτουργίες είναι προς το παρόν δωρεάν"
+    },
+    "ucenter_account_type": {
+        "message": "Τύπος λογαριασμού"
+    },
+    "ucenter_open_vip": {
+        "message": "Κλικ για ενεργοποίηση VIP και απόλαυση προνομίων"
+    },
+    "ucenter_greeting": {
+        "message": "Γεια, "
+    },
+    "ucenter_logout": {
+        "message": "Αποσύνδεση"
+    },
+    "network_error": {
+        "message": "Το δίκτυο δεν αποκρίνεται ή ο διακομιστής έχει βλάβη"
+    },
+    "not_login_notice": {
+        "message": "Χωρίς σύνδεση"
+    },
+    "backup_success_notice": {
+        "message": "Βοηθός: ο αυτόματος συγχρονισμός σελιδοδεικτών πέτυχε"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Οι συντομεύσεις επαναφέρθηκαν από το νέφος"
+    },
+    "new_tab_memo_title": {
+        "message": "Σημειώσεις"
+    },
+    "new_tab_memo_hint": {
+        "message": "Κλικ σε μια γραμμή για επεξεργασία · Αυτόματη αποθήκευση"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Μια σύντομη σημείωση…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Η σκέψη της ημέρας…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Για αργότερα…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Μην ξεχάσεις…"
+    },
+    "new_tab_convert_title": {
+        "message": "Μετατροπή αρχείων"
+    },
+    "new_tab_convert_one": {
+        "message": "Ένα αρχείο τη φορά, έως 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Μπορείτε να επιλέξετε πολλές εικόνες μαζί. Η σειρά επιλογής είναι η σειρά σελίδων του PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Επιλογή αρχείου"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Επιλογή εικόνων"
+    },
+    "new_tab_convert_start": {
+        "message": "Έναρξη μετατροπής"
+    },
+    "new_tab_convert_working": {
+        "message": "Μετατροπή σε εξέλιξη…"
+    },
+    "new_tab_convert_download": {
+        "message": "Λήψη"
+    },
+    "new_tab_convert_login": {
+        "message": "Συνδεθείτε πρώτα και μετά μετατρέψτε το αρχείο."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Σύνδεση"
+    },
+    "new_tab_convert_limit": {
+        "message": "Οι μετατροπές για σήμερα τελείωσαν. ({1} φορές την ημέρα)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Η μετατροπή απέτυχε"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Κάθε αρχείο δεν μπορεί να ξεπερνά τα 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Έως 50 εικόνες κάθε φορά."
+    },
+    "new_tab_convert_empty": {
+        "message": "Επιλέξτε πρώτα ένα αρχείο."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Αυτό το αρχείο δεν ταιριάζει με την επιλεγμένη μετατροπή."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Εικόνα"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Δεδομένα"
+    },
+    "new_tab_convert_pick": {
+        "message": "Επιλέξτε μια μετατροπή"
+    },
+    "new_tab_tools_title": {
+        "message": "Εργαλεία"
+    },
+    "new_tab_tools_organize": {
+        "message": "Οργάνωση εργαλείων"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Οργάνωση εργαλείων"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Σύρετε για σειρά · × αφαίρεση · προσθήκη από κάτω · το κλείσιμο εφαρμόζει"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Προσθήκη από κατάλογο"
+    },
+    "new_tab_tools_remove": {
+        "message": "Αφαίρεση"
+    },
+    "new_tab_tools_empty": {
+        "message": "Δεν υπάρχουν εργαλεία ακόμα"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Πατήστε Οργάνωση για προσθήκη"
+    },
+    "new_tab_category_pin": {
+        "message": "Καρφίτσωμα επάνω"
+    },
+    "new_tab_folder_tip": {
+        "message": "Κλικ για άνοιγμα · πατήστε «Οργάνωση» για επεξεργασία"
+    },
+    "new_tab_folder_edit": {
+        "message": "Επεξεργασία συντομεύσεων"
+    },
+    "new_tab_folder_organize": {
+        "message": "Οργάνωση"
+    },
+    "new_tab_folder_done": {
+        "message": "Τέλος"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Σύρετε για σειρά · × επιστροφή στην αρχική · προσθήκη από κάτω · το κλείσιμο εφαρμόζει"
+    },
+    "new_tab_folder_name": {
+        "message": "Όνομα φακέλου"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Όνομα φακέλου"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Νέος φάκελος"
+    },
+    "new_tab_folder_add": {
+        "message": "Προσθήκη"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Προσθήκη από αυτή τη σελίδα"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Ή προσθέστε έναν προσαρμοσμένο σύνδεσμο"
+    },
+    "new_tab_folder_pick": {
+        "message": "Επιλέξτε μια συντόμευση…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Επιστροφή στην αρχική"
+    },
+    "new_tab_add_folder": {
+        "message": "Προσθήκη φακέλου"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Σύρετε μια συντόμευση στη γραμμή του φακέλου για να μπει μέσα. Μπορείτε επίσης να ανοίξετε τον φάκελο στην αρχική και να πατήσετε «Οργάνωση»."
+    },
+    "new_tab_title": {
+        "message": "Νέα καρτέλα BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Καλημέρα — έτοιμοι για εξερεύνηση"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Καλό απόγευμα — κράτα την περιέργεια"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Καλησπέρα — βρες ό,τι είναι σημαντικό"
+    },
+    "new_tab_greeting_night": {
+        "message": "Βράδιασε, περιηγήσου με ησυχία"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Προσαρμοσμένη αναζήτηση"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Προεπιλογή προγράμματος περιήγησης"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Αναγνώριση ομιλίας"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Η φωνητική αναζήτηση δεν υποστηρίζεται"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Πληκτρολογήστε κάτι..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Σελιδοδείκτες"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Ρύθμιση αναζήτησης"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Αναζήτηση"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Σελιδοδείκτες"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Ιστορικό"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Όνομα"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Αρχική σελίδα"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Σύνδεσμος αναζήτησης"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Μόνο οι χρήστες VIP μπορούν να αλλάξουν την ταπετσαρία"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Αυτή η λειτουργία απαιτεί σύνδεση"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Επεξεργασία συντομεύσεων"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Σύρετε σε μια γραμμή για να πάρετε τη θέση της. Η αρχική γραμμή μετακινείται μία θέση πίσω."
+    },
+    "new_tab_setting": {
+        "message": "Ρυθμίσεις"
+    },
+    "new_tab_link_edit": {
+        "message": "Επεξεργασία συντομεύσεων"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Αλλαγή φόντου"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Μεταφόρτωση φόντου"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Προσαρμοσμένη προσθήκη"
+    },
+    "new_tab_navigation_title": {
+        "message": "Όνομα"
+    },
+    "new_tab_navigation_url": {
+        "message": "Σύνδεσμος"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Προσθήκη"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Συνδεθείτε πριν από τη χρήση"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Το όνομα δεν μπορεί να είναι κενό και έως {1} χαρακτήρες"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Η περιγραφή έως {1} χαρακτήρες"
+    },
+    "collect_create_folder_first": {
+        "message": "Δημιουργήστε πρώτα τουλάχιστον έναν φάκελο αγαπημένων"
+    },
+    "collect_choose_folder_please": {
+        "message": "Επιλέξτε έναν φάκελο αγαπημένων"
+    },
+    "collect_successfully": {
+        "message": "Προστέθηκε στα αγαπημένα"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

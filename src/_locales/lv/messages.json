@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars asistents"
+    },
+    "extension_short_name": {
+        "message": "BM asistents"
+    },
+    "extension_version": {
+        "message": "Versija V"
+    },
+    "extension_new_version": {
+        "message": "Jauna versija V"
+    },
+    "extension_need_upgrade": {
+        "message": "Ir jauna versija"
+    },
+    "extension_upgrade_address": {
+        "message": "Atjauninājuma adrese"
+    },
+    "extension_upgrade": {
+        "message": "Jauns"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Privātuma noteikumi"
+    },
+    "extension_ball_reset": {
+        "message": "Atiestatīt izsaukuma bumbu"
+    },
+    "extension_ball_not_open": {
+        "message": "Izsaukuma bumba nav ieslēgta. Dodieties uz iestatījumiem un ieslēdziet to"
+    },
+    "extension_desc": {
+        "message": "Daudzfunkcionāls pārlūka grāmatzīmju pārvaldības rīks: vietējā un attālā grāmatzīmju meklēšana, manuāla un automātiska sinhronizācija, grāmatzīmju eksportēšana un importēšana, pārvaldības saskarnes iestatījumi, grāmatzīmju pievienošana, dzēšana un rediģēšana, jaunas cilnes izdaiļošana un citas funkcijas"
+    },
+    "extension_last_update": {
+        "message": "Pēdējo reizi atjaunināts {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Īslaicīgi paslēpt izsaukuma bumbu"
+    },
+    "header_bookmarks": {
+        "message": "Grāmatzīmes"
+    },
+    "header_toolbox_official": {
+        "message": "Oficiālā vietne"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Mans"
+    },
+    "header_toolbox_tool": {
+        "message": "Rīki"
+    },
+    "header_toolbox_setting": {
+        "message": "Iestatījumi"
+    },
+    "header_search_box_local": {
+        "message": "Lokāli"
+    },
+    "header_search_box_server": {
+        "message": "Attālināti"
+    },
+    "header_search_box_remote_search": {
+        "message": "Meklēt attālināti"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Meklējiet lokāli, kopā {1} grāmatzīmes"
+    },
+    "sidebar_search_no_results": {
+        "message": "Nav rezultātu"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Saite nokopēta"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tukša mape"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Bieži izmantots ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Rediģēt"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Pārvietot"
+    },
+    "sidebar_opreate_add": {
+        "message": "Pievienot"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Atsvaidzināt"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Nav grāmatzīmju"
+    },
+    "sidebar_filter": {
+        "message": "Filtrs"
+    },
+    "sidebar_filter_default": {
+        "message": "Noklusējums"
+    },
+    "sidebar_filter_create": {
+        "message": "Izveides laiks"
+    },
+    "sidebar_filter_used": {
+        "message": "Pēdējais apmeklējums"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Apmeklējumu biežums"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Dilstoši"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Augoši"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Noklusējums"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Rediģēt grāmatzīmi"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Rediģēt katalogu"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Rediģēt atdalītāju"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Dzēst grāmatzīmi"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Dzēst katalogu"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Dzēst atdalītāju"
+    },
+    "contextmenu_copy": {
+        "message": "Kopēt saiti"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Pievienot grāmatzīmi"
+    },
+    "contextmenu_add_pin": {
+        "message": "Pievienot bieži lietotajiem"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Noņemt no bieži lietotajiem"
+    },
+    "contextmenu_add": {
+        "message": "Pievienot {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Atvērt BookmarkMars asistentu"
+    },
+    "contextmenu_close_helper": {
+        "message": "Aizvērt BookmarkMars asistentu"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Atvērt vai aizvērt asistentu"
+    },
+    "contextmenu_add_website": {
+        "message": "Pievienot lapu izlasei"
+    },
+    "contextmenu_add_folder": {
+        "message": "Pievienot izlases mapi"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Rediģēt izlases mapi"
+    },
+    "overlay_bookmark_title": {
+        "message": "Nosaukums"
+    },
+    "overlay_bookmark_url": {
+        "message": "Saite"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Cita informācija"
+    },
+    "overlay_cancel": {
+        "message": "Atcelt"
+    },
+    "overlay_close": {
+        "message": "Aizvērt"
+    },
+    "overlay_save": {
+        "message": "Saglabāt"
+    },
+    "overlay_delete": {
+        "message": "Dzēst"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Vai tiešām vēlaties atvērt visas {1} grāmatzīmes, tostarp atlasītās mapes apakšmapju grāmatzīmes?"
+    },
+    "overlay_open_children": {
+        "message": "Atvērt visu"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Vai tiešām vēlaties atvērt visas {1} apakšmapju grāmatzīmes?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Paslēpt no sānu joslas"
+    },
+    "overlay_label_bookmark": {
+        "message": "Grāmatzīme"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Ņemiet vērā: dažas saites var mums nest komisiju"
+    },
+    "overlay_label_dir": {
+        "message": "Katalogs"
+    },
+    "overlay_label_separator": {
+        "message": "Atdalītājs"
+    },
+    "overlay_add_position": {
+        "message": "Vieta"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Ievietot sākumā"
+    },
+    "overlay_add_position_append": {
+        "message": "Ievietot beigās"
+    },
+    "overlay_delete_selected": {
+        "message": "Dzēst atlasītos vienumus"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Vai tiešām vēlaties dzēst atlasītos vienumus? Tiks dzēstas arī visas atlasīto mapju apakšmapju grāmatzīmes."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Pārlūkprogramma {1} atbalsta tikai lasīšanas režīmu. Varat saglabāt, nospiežot Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Izlase"
+    },
+    "overlay_collect_title": {
+        "message": "Lapas nosaukums"
+    },
+    "overlay_collect_url": {
+        "message": "Saite"
+    },
+    "overlay_collect_folder": {
+        "message": "Izvēlieties izlases mapi"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Pievienot izlases mapi"
+    },
+    "overlay_collect_confirm": {
+        "message": "Apstiprināt"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Rediģēt"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Izlases mapes nosaukums"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Izlases mapes apraksts"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Publiska (redzama visiem)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privāta (redzama tikai man)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Pabeigts"
+    },
+    "overlay_add_folder_return": {
+        "message": "Atpakaļ"
+    },
+    "onboarding_title": {
+        "message": "Sānu panelis"
+    },
+    "onboarding_declaration": {
+        "message": "*Paziņojums: šajā paplašinājumā ir partneru saites. Noklikšķinot uz tām, mēs varam saņemt komisiju"
+    },
+    "onboarding_headline": {
+        "message": "Laipni lūgti BookmarkMars asistentā"
+    },
+    "onboarding_config_size": {
+        "message": "Konfigurējiet izsaukuma bumbas izmēru"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Iestatīt jauno cilni"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Iesakām autorizēt — jaunā cilne būs skaistāka"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Neautorizēt"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Autorizēt"
+    },
+    "onboarding_auth_or": {
+        "message": "vai"
+    },
+    "onboarding_size_tip": {
+        "message": "Izvēlieties izsaukuma bumbas izmēru"
+    },
+    "onboarding_finished": {
+        "message": "Sākt"
+    },
+    "onboarding_moon": {
+        "message": "Burvju mēnessgaisma"
+    },
+    "onboarding_water": {
+        "message": "Maigi vilnīši"
+    },
+    "onboarding_sun": {
+        "message": "Rīta gaisma"
+    },
+    "onboarding_desc": {
+        "message": "Atveriet grāmatzīmes no pārlūka kreisās malas."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Pārvietojiet peli uz kreiso malu, lai atvērtu"
+    },
+    "panel_guide_right": {
+        "message": "Pārvietojiet peli uz labo malu un noklikšķiniet, lai atvērtu grāmatzīmes."
+    },
+    "panel_guide_left": {
+        "message": "Pārvietojiet peli uz kreiso malu un noklikšķiniet, lai atvērtu grāmatzīmes."
+    },
+    "panel_guide_from": {
+        "message": "No {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Noklikšķiniet uz <strong>«Paturēt izmaiņas»</strong>, lai izmantotu jauno cilni."
+    },
+    "manage_title": {
+        "message": "Pārvaldība"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Jums ir nesaglabāts saturs. Vai tiešām vēlaties aiziet?"
+    },
+    "manage_menu_setting": {
+        "message": "Iestatījumi"
+    },
+    "manage_need_login": {
+        "message": "Šai funkcijai nepieciešama pieteikšanās. Noklikšķiniet, lai pieteiktos"
+    },
+    "manage_menu_tool": {
+        "message": "Rīki"
+    },
+    "manage_menu_ucenter": {
+        "message": "Mans"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Pamatinformācija"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Spraudņu centrs"
+    },
+    "manage_menu_about": {
+        "message": "Par"
+    },
+    "manage_menu_about_intro": {
+        "message": "Ievads"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privātums"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Atvērt"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Maza bumba {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Izvēlieties izsaukuma bumbas stilu, kas jums patīk"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Vidēja bumba {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Liela bumba {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Iesakām iestatīt izsaukuma bumbu mazāku par 60px un vilkt to uz lapas stūri, lai pārlūkošanas laikā to nejauši nepieskartos"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funkcijas"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Datu sinhronizācija"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Vienkāršas funkcijas"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Grāmatzīmju sinhronizācija nosūta jūsu grāmatzīmes uz mūsu serveriem. Mēs tās nemainīsim un nepublicēsim. Lūdzu, ņemiet to vērā"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Priekšrocības: lietotāji, kas nav VIP, ik pēc {1} dienām var sinhronizēt {2} reizes un saglabāt ne vairāk kā {3} jaunākās kopijas. VIP dalībniekiem reižu skaits nav ierobežots, un viņi var saglabāt {4} kopijas"
+    },
+    "manage_tool_backup_right": {
+        "message": "Priekšrocību apraksts"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Funkcijas autorizācija"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Manuāla grāmatzīmju sinhronizācija"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Noklikšķiniet, lai sinhronizētu"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Automātiska grāmatzīmju sinhronizācija"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Sinhronizācijas rezultāts"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Neizdevās"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Šī funkcija ir pieejama tikai VIP dalībniekiem"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Jūs neesat pieteicies. Lūdzu, vispirms piesakieties"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automātiskajai sinhronizācijai nepieciešama funkcijas autorizācija"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars asistents: jūs neesat ieslēdzis automātisko grāmatzīmju sinhronizāciju. Drošības labad iesakām to ieslēgt!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automātiskā sinhronizācija atbalsta tikai mazāk nekā {1} grāmatzīmes. Sinhronizējiet manuāli"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Šai darbībai nepieciešama jūsu funkcijas autorizācija"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Notiek grāmatzīmju eksportēšana"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Notiek grāmatzīmju augšupielāde"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Maksimālais sinhronizējamo grāmatzīmju apjoms ir {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Grāmatzīmes veiksmīgi sinhronizētas"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Neizdevās sinhronizēt grāmatzīmes"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Saišu pārbaude"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Importēšana un eksportēšana"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informācija"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Manas grāmatzīmes"
+    },
+    "manage_setting_ball_style": {
+        "message": "Izsaukuma bumbas stils"
+    },
+    "manage_setting_ball_size": {
+        "message": "Izsaukuma bumbas izmērs"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Izvēlieties atvēršanas veidu"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Visi veidi"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Atvērt ar izsaukuma bumbu"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Atvērt ar izsaukuma paneli"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Pēc noklusējuma atveras sānu panelis. Vajadzības gadījumā šeit varat ieslēgt izsaukuma bumbu."
+    },
+    "manage_setting_panel_width": {
+        "message": "Izsaukuma paneļa platuma iestatījums"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Šeit varat izvēlēties jums piemērotu izsaukuma paneļa platumu, lai ērtāk atvērtu asistentu"
+    },
+    "manage_setting_style": {
+        "message": "Stils"
+    },
+    "manage_setting_style_default": {
+        "message": "Noklusējums"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasisks"
+    },
+    "manage_setting_style_young": {
+        "message": "Svaigs"
+    },
+    "manage_setting_style_happy": {
+        "message": "Svētku"
+    },
+    "manage_setting_linkaction": {
+        "message": "Grāmatzīmju atvēršana"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Pašreizējā lapa"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Jauna cilne"
+    },
+    "manage_setting_font_family": {
+        "message": "Fonta iestatījumi"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Noklusējums"
+    },
+    "manage_save": {
+        "message": "Saglabāt izmaiņas"
+    },
+    "manage_saved_message": {
+        "message": "Izmaiņas veiksmīgi saglabātas"
+    },
+    "manage_recovery": {
+        "message": "Atjaunot noklusējumu"
+    },
+    "manage_restore_confirm": {
+        "message": "Vai atjaunot noklusējuma iestatījumus?"
+    },
+    "manage_restored_message": {
+        "message": "Iestatījumi veiksmīgi atjaunoti"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Atlasīt visu"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Invertēt atlasi"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Jums ir vairāk nekā {1} grāmatzīmes. Tiks rādīti tikai katalogi, un tas var palēnināt darbību"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Atsvaidzināt grāmatzīmju koku"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importēt grāmatzīmes"
+    },
+    "manage_tool_export": {
+        "message": "Eksportēt grāmatzīmes"
+    },
+    "manage_check_powerful": {
+        "message": "Universāla pārbaude"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Pārlūkojot BookmarkMars tīmekļa versiju, asistents iepriekš pārbauda visas nederīgās saites, lai nenoklikšķinātu uz nederīga satura. Sistēma ir optimizēta un būtiski nepalielinās veiktspējas un joslas platuma patēriņu"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Visas manas grāmatzīmju mapes"
+    },
+    "manage_check_directions": {
+        "message": "Noklikšķiniet uz mapes, lai to pārbaudītu"
+    },
+    "manage_check_modal_name": {
+        "message": "Pārbaude-{1}/atsauces rezultāti"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Novirzīšana"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Nederīgs"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Dublikāts"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tukšs katalogs"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Kopā pārbaudītas {1} grāmatzīmes"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Atjaunināt atlasītos"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Noņemt atlasītos"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Nav rezultātu"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars asistenta sinhronizācija"
+    },
+    "manage_setting_newtab": {
+        "message": "Izskaistināta lapa (iesakām autorizēt)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Autorizēt"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Neautorizēt"
+    },
+    "manage_switch_close_tag": {
+        "message": "Izslēgt"
+    },
+    "manage_switch_open_tag": {
+        "message": "Ieslēgt"
+    },
+    "manage_setting_language": {
+        "message": "Valoda"
+    },
+    "manage_language_default": {
+        "message": "Kā pārlūkprogrammā"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Apmeklējumu vēstures dublējums mākonī"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Jums pilnībā jāizprot šī funkcija. Pēc ieslēgšanas jūsu apmeklējumu vēsture tiks dublēta mākonī. Šie dati netiks publicēti. Izlemiet paši, vai to atļaut"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Par BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars ir pārlūka grāmatzīmju kopīgošanas platforma. Grāmatzīmēs parasti tiek apkopotas vietnes, kuras cilvēks uzskata par noderīgām, un tās tiek sakārtotas pa kategorijām. Pēc šīs ieceres arī jūsu grāmatzīmes var būt noderīgas citiem. Vai sabiedrība tās pieņems, joprojām ir drosmīgs mēģinājums."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars asistents"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Jaudīga grāmatzīmju pārvaldība, tostarp pievienošana, dzēšana un rediģēšana"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Jaudīga vietējo grāmatzīmju meklēšana"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Jaudīga grāmatzīmju sinhronizācija, lai tās nepazaudētu"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Jaudīga grāmatzīmju eksportēšana un kopīgošana, ko var izmantot kopā ar vietni"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Jaudīga saišu pārbaude, kas laikus atpazīst nederīgas saites"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Aizliegto tīkla platformu publisks saraksts"
+    },
+    "search_context_menus_title": {
+        "message": "Grāmatzīmju meklēšana"
+    },
+    "user_vip_type1": {
+        "message": "Augstākā līmeņa VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super mūža VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Noklikšķiniet, lai aktivizētu VIP dalību"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Noklikšķiniet, lai atjaunotu VIP dalību"
+    },
+    "not_found_title": {
+        "message": "404 Nav atrasts"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars nevar izmantot šajā lapā"
+    },
+    "not_found_fallback_desc": {
+        "message": "Tas var būt paša pārlūka atļauju ierobežojumu dēļ vai tāpēc, ka daļa lapas satura ir iekļauta melnajā sarakstā"
+    },
+    "more_link": {
+        "message": "Noklikšķiniet, lai uzzinātu vairāk"
+    },
+    "friendly_suggestion": {
+        "message": "Stingri iesakām noklikšķināt un autorizēt BookmarkMars izskaistināto lapu"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Jūs neesat pieteicies, tāpēc nevaram parādīt personas informāciju"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Noklikšķiniet, lai pieteiktos"
+    },
+    "ucenter_motto_today": {
+        "message": "Viss, ko saki, ir pareizi — kurš teiktu, ka maldies"
+    },
+    "ucenter_welcome": {
+        "message": "Laipni lūgti BookmarkMars asistentā"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Reģistrācijas ilgums"
+    },
+    "subscribe_title": {
+        "message": "Atbloķējiet BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ ir funkcija tikai abonentiem."
+    },
+    "subscribe_desc": {
+        "message": "Pēc abonēšanas varēsiet brīvi izmantot visas Pro funkcijas:"
+    },
+    "subscribe_view_plans": {
+        "message": "Skatīt abonementa plānus"
+    },
+    "subscribe_later": {
+        "message": "Pagaidām nevajag"
+    },
+    "subscribe_f_sync": {
+        "message": "Sinhronizācija mākonī"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Vairāk dublējumu mākonī"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automātiska sinhronizācija"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Pielāgota tapete"
+    },
+    "subscribe_f_convert": {
+        "message": "Failu konvertēšana"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Saišu pārbaude"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Eksportēt kā HTML"
+    },
+    "subscription_days_left": {
+        "message": "Atlikušas {1} dienas"
+    },
+    "subscription_free_desc": {
+        "message": "Atbloķējiet sinhronizāciju mākonī, automātisko sinhronizāciju, saišu pārbaudi un citas funkcijas."
+    },
+    "subscription_renew": {
+        "message": "Atjaunot"
+    },
+    "subscribe_required": {
+        "message": "Šī ir funkcija tikai abonentiem. Pēc abonēšanas varēsiet to izmantot."
+    },
+    "subscribe_button": {
+        "message": "Abonēt tūlīt"
+    },
+    "subscription_manage": {
+        "message": "Pārvaldīt abonementu"
+    },
+    "ucenter_subscription": {
+        "message": "Abonementa statuss"
+    },
+    "subscription_free": {
+        "message": "Bezmaksas versija"
+    },
+    "subscription_until": {
+        "message": "Abonēts, derīgs līdz {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Mūža abonements"
+    },
+    "subscription_all_free": {
+        "message": "Pašlaik visas funkcijas ir pieejamas bez maksas"
+    },
+    "ucenter_account_type": {
+        "message": "Konta veids"
+    },
+    "ucenter_open_vip": {
+        "message": "Noklikšķiniet, lai aktivizētu VIP un baudītu priekšrocības"
+    },
+    "ucenter_greeting": {
+        "message": "Sveiki, "
+    },
+    "ucenter_logout": {
+        "message": "Izrakstīties"
+    },
+    "network_error": {
+        "message": "Nav tīkla savienojuma vai servera kļūme"
+    },
+    "not_login_notice": {
+        "message": "Nav pieteicies"
+    },
+    "backup_success_notice": {
+        "message": "Asistents: grāmatzīmes automātiski sinhronizētas"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Saīsnes atjaunotas no mākoņa"
+    },
+    "new_tab_memo_title": {
+        "message": "Piezīmes"
+    },
+    "new_tab_memo_hint": {
+        "message": "Noklikšķiniet uz rindas, lai rediģētu · Saglabājas automātiski"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Ātra piezīme…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Šodienas doma…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Apskatīt vēlāk…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Neaizmirsti…"
+    },
+    "new_tab_convert_title": {
+        "message": "Failu konvertēšana"
+    },
+    "new_tab_convert_one": {
+        "message": "Viens fails vienlaikus, ne vairāk kā 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Varat atlasīt vairākus attēlus vienlaikus. Atlases secība ir PDF lapu secība."
+    },
+    "new_tab_convert_choose": {
+        "message": "Izvēlēties failu"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Izvēlēties attēlus"
+    },
+    "new_tab_convert_start": {
+        "message": "Sākt konvertēšanu"
+    },
+    "new_tab_convert_working": {
+        "message": "Notiek konvertēšana…"
+    },
+    "new_tab_convert_download": {
+        "message": "Lejupielādēt"
+    },
+    "new_tab_convert_login": {
+        "message": "Vispirms piesakieties un tikai tad konvertējiet failus."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Pieteikties"
+    },
+    "new_tab_convert_limit": {
+        "message": "Šodienas konvertēšanas reižu skaits ir izlietots. ({1} reizes dienā)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Konvertēšana neizdevās"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Viens fails nedrīkst pārsniegt 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Vienā reizē var konvertēt ne vairāk kā 50 attēlus."
+    },
+    "new_tab_convert_empty": {
+        "message": "Vispirms izvēlieties failu."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Šis fails neatbilst atlasītajai konvertēšanai."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Attēli"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Dati"
+    },
+    "new_tab_convert_pick": {
+        "message": "Izvēlieties konvertēšanas veidu"
+    },
+    "new_tab_tools_title": {
+        "message": "Rīki"
+    },
+    "new_tab_tools_organize": {
+        "message": "Kārtot rīkus"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Kārtot rīkus"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Velciet, lai kārtotu · × noņem · zemāk var pievienot · aizveriet, lai stātos spēkā"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Pievienot no kataloga"
+    },
+    "new_tab_tools_remove": {
+        "message": "Noņemt"
+    },
+    "new_tab_tools_empty": {
+        "message": "Vēl nav rīku"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Pieskarieties Kārtot, lai pievienotu"
+    },
+    "new_tab_category_pin": {
+        "message": "Piespraust augšā"
+    },
+    "new_tab_folder_tip": {
+        "message": "Noklikšķiniet, lai atvērtu · pieskarieties „Kārtot“, lai rediģētu"
+    },
+    "new_tab_folder_edit": {
+        "message": "Rediģēt saīsnes"
+    },
+    "new_tab_folder_organize": {
+        "message": "Kārtot"
+    },
+    "new_tab_folder_done": {
+        "message": "Pabeigts"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Velciet, lai kārtotu · × atgriež sākumlapā · zemāk var pievienot · aizveriet, lai stātos spēkā"
+    },
+    "new_tab_folder_name": {
+        "message": "Mapes nosaukums"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Mapes nosaukums"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Jauna mape"
+    },
+    "new_tab_folder_add": {
+        "message": "Pievienot"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Pievienot no šīs lapas"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Vai pievienojiet pielāgotu saiti"
+    },
+    "new_tab_folder_pick": {
+        "message": "Izvēlieties saīsni…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Atgriezt sākumlapā"
+    },
+    "new_tab_add_folder": {
+        "message": "Pievienot mapi"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Velciet saīsni uz mapes rindas, lai to ievietotu. Varat arī sākumlapā atvērt mapi un pieskarties „Kārtot“."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars jaunā cilne"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Labrīt — gatavi doties pētīt"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Labdien — palieciet zinātkāri"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Labvakar — atrodiet to, kas svarīgs"
+    },
+    "new_tab_greeting_night": {
+        "message": "Jau vēls — pārlūkojiet mierīgi"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Pielāgota meklēšana"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Pārlūka noklusējums"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Notiek runas atpazīšana"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Balss meklēšana netiek atbalstīta"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Ierakstiet kaut ko..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Grāmatzīmes"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Meklēšanas iestatījumi"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Meklēšana"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Grāmatzīmes"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Vēsture"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nosaukums"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Sākumlapa"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Vaicājuma saite"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Tikai VIP lietotāji var mainīt tapeti"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Šo funkciju var izmantot tikai pēc pieteikšanās"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Saīšņu rediģēšana"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Velciet uz rindas, lai ieņemtu šo vietu; sākotnējā rinda pārvietojas vienu vietu atpakaļ."
+    },
+    "new_tab_setting": {
+        "message": "Iestatījumi"
+    },
+    "new_tab_link_edit": {
+        "message": "Rediģēt saīsnes"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Mainīt fonu"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Augšupielādēt fonu"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Pievienot pielāgotu"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nosaukums"
+    },
+    "new_tab_navigation_url": {
+        "message": "Saite"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Pievienot"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Vispirms piesakieties, lai izmantotu"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Nosaukums nedrīkst būt tukšs, un tajā var būt ne vairāk kā {1} rakstzīmes"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Aprakstā var būt ne vairāk kā {1} rakstzīmes"
+    },
+    "collect_create_folder_first": {
+        "message": "Vispirms izveidojiet vismaz vienu izlases mapi"
+    },
+    "collect_choose_folder_please": {
+        "message": "Izvēlieties izlases mapi"
+    },
+    "collect_successfully": {
+        "message": "Pievienots izlasei"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

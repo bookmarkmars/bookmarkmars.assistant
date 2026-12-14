@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Katulong"
+    },
+    "extension_short_name": {
+        "message": "BM Katulong"
+    },
+    "extension_version": {
+        "message": "Bersyon V"
+    },
+    "extension_new_version": {
+        "message": "Bagong bersyon V"
+    },
+    "extension_need_upgrade": {
+        "message": "May bagong bersyon"
+    },
+    "extension_upgrade_address": {
+        "message": "Address ng update"
+    },
+    "extension_upgrade": {
+        "message": "Bago"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Mga tuntunin ng privacy"
+    },
+    "extension_ball_reset": {
+        "message": "I-reset ang bola ng pagtawag"
+    },
+    "extension_ball_not_open": {
+        "message": "Hindi bukas ang bola ng pagtawag. Pumunta sa Mga Setting para buksan ito."
+    },
+    "extension_desc": {
+        "message": "Tool na may maraming gamit para pamahalaan ang mga bookmark ng browser: lokal at remote na paghahanap, manu-mano at awtomatikong pag-sync, pag-export at pag-import, mga setting ng interface ng pamamahala, pagdagdag, pagbura at pag-edit ng bookmark, pagpapaganda ng bagong tab, at iba pang function."
+    },
+    "extension_last_update": {
+        "message": "Huling na-update noong {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Pansamantalang itago ang bola ng pagtawag"
+    },
+    "header_bookmarks": {
+        "message": "Mga bookmark"
+    },
+    "header_toolbox_official": {
+        "message": "Opisyal na site"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Akin"
+    },
+    "header_toolbox_tool": {
+        "message": "Mga tool"
+    },
+    "header_toolbox_setting": {
+        "message": "Mga setting"
+    },
+    "header_search_box_local": {
+        "message": "Lokal"
+    },
+    "header_search_box_server": {
+        "message": "Malayo"
+    },
+    "header_search_box_remote_search": {
+        "message": "Maghanap sa malayo"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Hanapin sa {1} lokal na bookmark"
+    },
+    "sidebar_search_no_results": {
+        "message": "Walang resulta"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Nakopya ang link"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Walang lamang folder"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Madalas gamitin ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "I-edit"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Ilipat"
+    },
+    "sidebar_opreate_add": {
+        "message": "Idagdag"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "I-refresh"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Walang bookmark"
+    },
+    "sidebar_filter": {
+        "message": "I-filter"
+    },
+    "sidebar_filter_default": {
+        "message": "Default"
+    },
+    "sidebar_filter_create": {
+        "message": "Oras ng paggawa"
+    },
+    "sidebar_filter_used": {
+        "message": "Huling binuksan"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Dalas ng pagbisita"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Pababa"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Pataas"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Default"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "I-edit ang bookmark"
+    },
+    "contextmenu_edit_dir": {
+        "message": "I-edit ang direktoryo"
+    },
+    "contextmenu_edit_separator": {
+        "message": "I-edit ang panghiwalay"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Tanggalin ang bookmark"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Tanggalin ang direktoryo"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Tanggalin ang panghiwalay"
+    },
+    "contextmenu_copy": {
+        "message": "Kopyahin ang link"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Magdagdag ng bookmark"
+    },
+    "contextmenu_add_pin": {
+        "message": "Idagdag sa madalas"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Alisin sa madalas"
+    },
+    "contextmenu_add": {
+        "message": "Idagdag ang {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Buksan ang BookmarkMars Katulong"
+    },
+    "contextmenu_close_helper": {
+        "message": "Isara ang BookmarkMars Katulong"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Buksan o isara ang katulong"
+    },
+    "contextmenu_add_website": {
+        "message": "I-save ang pahina"
+    },
+    "contextmenu_add_folder": {
+        "message": "Magdagdag ng folder ng koleksyon"
+    },
+    "contextmenu_edit_folder": {
+        "message": "I-edit ang folder ng koleksyon"
+    },
+    "overlay_bookmark_title": {
+        "message": "Pamagat"
+    },
+    "overlay_bookmark_url": {
+        "message": "Link"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Iba pang impormasyon"
+    },
+    "overlay_cancel": {
+        "message": "Kanselahin"
+    },
+    "overlay_close": {
+        "message": "Isara"
+    },
+    "overlay_save": {
+        "message": "I-save"
+    },
+    "overlay_delete": {
+        "message": "Tanggalin"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Gusto mo ba talagang buksan ang lahat ng {1} bookmark, kasama ang mga bookmark sa subfolder ng napiling folder?"
+    },
+    "overlay_open_children": {
+        "message": "Buksan lahat"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Gusto mo ba talagang buksan ang lahat ng {1} bookmark sa mga subfolder?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Itago mula sa sidebar"
+    },
+    "overlay_label_bookmark": {
+        "message": "Bookmark"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Pakitandaan: maaaring magbigay sa amin ng komisyon ang ilang link"
+    },
+    "overlay_label_dir": {
+        "message": "Direktoryo"
+    },
+    "overlay_label_separator": {
+        "message": "Panghiwalay"
+    },
+    "overlay_add_position": {
+        "message": "Posisyon"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Ilagay sa pinakauna"
+    },
+    "overlay_add_position_append": {
+        "message": "Ilagay sa pinakahuli"
+    },
+    "overlay_delete_selected": {
+        "message": "Tanggalin ang mga napiling item"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Sigurado ka bang gusto mong tanggalin ang mga napiling item? Matatanggal din ang lahat ng bookmark sa mga subfolder ng napiling folder."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Ang browser na {1} ay para sa pagbabasa lang. Maaari mong pindutin ang Ctrl+D para i-save."
+    },
+    "overlay_collect": {
+        "message": "I-save"
+    },
+    "overlay_collect_title": {
+        "message": "Pamagat ng pahina"
+    },
+    "overlay_collect_url": {
+        "message": "Link"
+    },
+    "overlay_collect_folder": {
+        "message": "Pumili ng folder ng koleksyon"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Magdagdag ng folder ng koleksyon"
+    },
+    "overlay_collect_confirm": {
+        "message": "Kumpirmahin"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "I-edit"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Pangalan ng folder ng koleksyon"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Paglalarawan ng folder ng koleksyon"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Pampubliko (nakikita ng lahat)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Pribado (ikaw lang ang makakakita)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Tapos"
+    },
+    "overlay_add_folder_return": {
+        "message": "Bumalik"
+    },
+    "onboarding_title": {
+        "message": "Side panel"
+    },
+    "onboarding_declaration": {
+        "message": "*Pahayag: may mga affiliate na link ang extension na ito. Maaaring magbigay sa amin ng komisyon ang pag-click sa mga iyon."
+    },
+    "onboarding_headline": {
+        "message": "Maligayang paggamit ng BookmarkMars Katulong"
+    },
+    "onboarding_config_size": {
+        "message": "I-configure ang laki ng bola ng pagtawag"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Itakda ang bagong tab"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Inirerekomendang pahintulutan, mas maganda ang bagong tab"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Huwag pahintulutan"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Pahintulutan"
+    },
+    "onboarding_auth_or": {
+        "message": "o"
+    },
+    "onboarding_size_tip": {
+        "message": "Piliin ang laki ng bola ng pagtawag"
+    },
+    "onboarding_finished": {
+        "message": "Simulan ang karanasan"
+    },
+    "onboarding_moon": {
+        "message": "Mahiwagang liwanag ng buwan"
+    },
+    "onboarding_water": {
+        "message": "Banayad na alon"
+    },
+    "onboarding_sun": {
+        "message": "Araw sa umaga"
+    },
+    "onboarding_desc": {
+        "message": "Buksan ang mga bookmark mula sa kaliwang gilid ng browser."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Ilipat ang mouse sa kaliwang gilid para buksan"
+    },
+    "panel_guide_right": {
+        "message": "Ilipat ang mouse sa kanang gilid at i-click para buksan ang mga bookmark."
+    },
+    "panel_guide_left": {
+        "message": "Ilipat ang mouse sa kaliwang gilid at i-click para buksan ang mga bookmark."
+    },
+    "panel_guide_from": {
+        "message": "Mula sa {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "I-click ang <strong>Panatilihin ang mga pagbabago</strong> para magamit ang bagong tab."
+    },
+    "manage_title": {
+        "message": "Pamahalaan"
+    },
+    "manage_beforeunload_desc": {
+        "message": "May hindi pa nase-save na nilalaman. Sigurado ka bang aalis?"
+    },
+    "manage_menu_setting": {
+        "message": "Mga setting"
+    },
+    "manage_need_login": {
+        "message": "Kailangan mag-log in para magamit ito. I-click ako para mag-log in"
+    },
+    "manage_menu_tool": {
+        "message": "Mga tool"
+    },
+    "manage_menu_ucenter": {
+        "message": "Akin"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Pangunahing impormasyon"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Sentro ng plugin"
+    },
+    "manage_menu_about": {
+        "message": "Tungkol"
+    },
+    "manage_menu_about_intro": {
+        "message": "Pagpapakilala"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privacy"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Buksan"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Maliit na bola {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Pumili ng istilo ng bola ng pagtawag na gusto mo"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Katamtamang bola {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Malaking bola {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Iminumungkahi naming itakda ang bola ng pagtawag sa ilalim ng 60px at i-drag ito sa sulok ng pahina, para maiwasan ang aksidenteng pagpindot habang nagba-browse."
+    },
+    "manage_menu_setting_function": {
+        "message": "Mga function"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Pag-sync ng data"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Simpleng mga function"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Isi-sync ng function na ito ang mga bookmark mo sa aming server. Hindi namin babaguhin o isasapubliko ang mga ito. Pakitandaan."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Mga benepisyo: ang hindi VIP ay maaaring mag-sync ng {2} beses bawat {1} araw at magpanatili ng hanggang {3} pinakabagong kopya. Walang limitasyon sa bilang ang VIP at maaaring magpanatili ng {4} kopya."
+    },
+    "manage_tool_backup_right": {
+        "message": "Paglalarawan ng mga benepisyo"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Pahintulot sa function"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Manu-manong i-sync ang mga bookmark"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "I-click ako para mag-sync"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Awtomatikong i-sync ang mga bookmark"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Resulta ng pag-sync"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Nabigo"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "VIP lang ang maaaring gumamit ng function na ito"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Hindi ka naka-log in. Mag-log in muna."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Kailangan ng pahintulot sa function ang awtomatikong pag-sync"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Katulong: hindi mo binuksan ang awtomatikong pag-sync ng mga bookmark. Para sa seguridad, inirerekomendang buksan ito!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Ang awtomatikong pag-sync ay sumusuporta lang sa mas mababa sa {1} bookmark. Mag-sync nang manu-mano."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Kailangan mong pahintulutan ang function bago gawin ito"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Ine-export ang mga bookmark"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Ina-upload ang mga bookmark"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Hanggang {1}M ng mga bookmark ang maaaring i-sync"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Na-sync ang mga bookmark"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Nabigong i-sync ang mga bookmark"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Pagsusuri ng link"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "I-import at i-export"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Impormasyon"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Mga bookmark ko"
+    },
+    "manage_setting_ball_style": {
+        "message": "Istilo ng bola ng pagtawag"
+    },
+    "manage_setting_ball_size": {
+        "message": "Laki ng bola ng pagtawag"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Piliin kung paano buksan"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Lahat ng paraan"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Buksan gamit ang bola ng pagtawag"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Buksan gamit ang panel ng pagtawag"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Bilang default, bumubukas gamit ang side panel. Kapag kailangan, maaari mong buksan ang bola ng pagtawag dito."
+    },
+    "manage_setting_panel_width": {
+        "message": "Setting ng lapad ng panel ng pagtawag"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Dito maaari kang pumili ng lapad ng panel ng pagtawag na bagay sa iyo para mas madaling buksan ang katulong."
+    },
+    "manage_setting_style": {
+        "message": "Istilo"
+    },
+    "manage_setting_style_default": {
+        "message": "Default"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasiko"
+    },
+    "manage_setting_style_young": {
+        "message": "Sariwa"
+    },
+    "manage_setting_style_happy": {
+        "message": "Masigla"
+    },
+    "manage_setting_linkaction": {
+        "message": "Pagbukas ng bookmark"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Kasalukuyang pahina"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Bagong tab"
+    },
+    "manage_setting_font_family": {
+        "message": "Setting ng font"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Default"
+    },
+    "manage_save": {
+        "message": "I-save ang mga pagbabago"
+    },
+    "manage_saved_message": {
+        "message": "Na-save ang mga pagbabago"
+    },
+    "manage_recovery": {
+        "message": "Ibalik ang default"
+    },
+    "manage_restore_confirm": {
+        "message": "Kumpirmahin ang pagbabalik sa default na config?"
+    },
+    "manage_restored_message": {
+        "message": "Naibalik ang config"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Piliin lahat"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Baligtarin ang pagpili"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Lampas sa {1} ang mga bookmark mo. Mga direktoryo lang ang ipapakita, at maaaring bumagal ang pagpapatakbo."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "I-refresh ang puno ng bookmark"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "I-import ang mga bookmark"
+    },
+    "manage_tool_export": {
+        "message": "I-export ang mga bookmark"
+    },
+    "manage_check_powerful": {
+        "message": "Pangkalahatang pagsusuri"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Habang nagba-browse sa web na bersyon ng BookmarkMars, susuriin muna ng katulong ang lahat ng sirang link para maiwasan ang pag-click sa walang bisang nilalaman. Na-optimize na ang system at hindi masyadong kumukonsumo ng performance at bandwidth."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Lahat ng folder ng bookmark ko"
+    },
+    "manage_check_directions": {
+        "message": "I-click ang folder para suriin"
+    },
+    "manage_check_modal_name": {
+        "message": "Pagsusuri-{1}/resultang sanggunian"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Na-redirect"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Sira"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Doble"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Walang lamang direktoryo"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "{1} bookmark ang nasuri"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "I-update ang napili"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Alisin ang napili"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Walang resulta"
+    },
+    "manage_tool_backup_name": {
+        "message": "Pag-sync ng BookmarkMars Katulong"
+    },
+    "manage_setting_newtab": {
+        "message": "Pinagandang pahina (inirerekomendang pahintulutan)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Pahintulutan"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Huwag pahintulutan"
+    },
+    "manage_switch_close_tag": {
+        "message": "Naka-off"
+    },
+    "manage_switch_open_tag": {
+        "message": "Naka-on"
+    },
+    "manage_setting_language": {
+        "message": "Wika"
+    },
+    "manage_language_default": {
+        "message": "Sundin ang browser"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Cloud backup ng trail ng pagbisita"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Dapat mong lubos na maunawaan ang function na ito. Kapag binuksan, maba-back up sa cloud ang trail ng pagbisita mo. Hindi ito ilalabas sa publiko. Ikaw ang magpapasya."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Tungkol sa BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "Ang BookmarkMars ay isang platform para magbahagi ng mga bookmark ng browser. Karaniwang nagtitipon ang mga bookmark ng mga site na itinuturing na kapaki-pakinabang ng bawat tao, at inayos ayon sa kategorya. Sa ideyang iyon, maaari ring maging kapaki-pakinabang sa iba ang sarili mong mga bookmark. Kung tatanggapin ito ng lahat, isa pa rin itong matapang na pagsubok."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Katulong"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Mahusay na pamamahala ng bookmark, kabilang ang pagdagdag, pagbura at pag-edit"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Mahusay na paghahanap, maaaring hanapin ang mga lokal na bookmark"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Mahusay na pag-sync ng bookmark, para hindi mawala ang mga bookmark mo"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Mahusay na pag-export at pagbabahagi ng bookmark, na magagamit kasama ng website"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Mahusay na pagsusuri ng link, na maagang kinikilala ang mga invalid na link para sa iyo"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Pampublikong listahan ng mga naka-ban na platform"
+    },
+    "search_context_menus_title": {
+        "message": "Paghahanap ng bookmark"
+    },
+    "user_vip_type1": {
+        "message": "VIP na advanced"
+    },
+    "user_vip_type2": {
+        "message": "Super VIP habambuhay"
+    },
+    "user_vip_suggestion": {
+        "message": "I-click ako para i-activate ang VIP"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "I-click ako para i-renew ang VIP"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "Hindi magagamit ang BookmarkMars sa pahinang ito"
+    },
+    "not_found_fallback_desc": {
+        "message": "Maaaring dahil ito sa limitasyon ng pahintulot ng mismong browser, o dahil idinagdag sa blacklist ang ilang nilalaman ng pahina."
+    },
+    "more_link": {
+        "message": "I-click ako para malaman pa"
+    },
+    "friendly_suggestion": {
+        "message": "Lubos na inirerekomendang i-click mo ang pagpapahintulot sa pinagandang pahina ng BookmarkMars"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Hindi ka pa naka-log in, kaya hindi maipapakita ang personal na impormasyon."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "I-click ako para mag-log in"
+    },
+    "ucenter_motto_today": {
+        "message": "Tama ang lahat ng sinasabi mo. Sino bang papayag na ikaw ang mali?"
+    },
+    "ucenter_welcome": {
+        "message": "Maligayang pagdating sa BookmarkMars Katulong"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Tagal ng pagkarehistro"
+    },
+    "subscribe_title": {
+        "message": "I-unlock ang BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "Ang “{1}” ay function na para lang sa mga subscriber."
+    },
+    "subscribe_desc": {
+        "message": "Mag-subscribe para ma-enjoy ang lahat ng Pro function:"
+    },
+    "subscribe_view_plans": {
+        "message": "Tingnan ang mga planong subscription"
+    },
+    "subscribe_later": {
+        "message": "Hindi muna"
+    },
+    "subscribe_f_sync": {
+        "message": "Cloud sync"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Mas maraming cloud backup"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Awtomatikong pag-sync"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Custom na wallpaper"
+    },
+    "subscribe_f_convert": {
+        "message": "Pag-convert ng file"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Pagsusuri ng link"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "I-export bilang HTML"
+    },
+    "subscription_days_left": {
+        "message": "{1} araw ang natitira"
+    },
+    "subscription_free_desc": {
+        "message": "I-unlock ang cloud sync, awtomatikong pag-sync, pagsusuri ng link, at marami pa."
+    },
+    "subscription_renew": {
+        "message": "I-renew"
+    },
+    "subscribe_required": {
+        "message": "Function ito na para lang sa mga subscriber. Mag-subscribe para magamit."
+    },
+    "subscribe_button": {
+        "message": "Mag-subscribe ngayon"
+    },
+    "subscription_manage": {
+        "message": "Pamahalaan ang subscription"
+    },
+    "ucenter_subscription": {
+        "message": "Katayuan ng subscription"
+    },
+    "subscription_free": {
+        "message": "Libreng bersyon"
+    },
+    "subscription_until": {
+        "message": "Naka-subscribe, may bisa hanggang {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Panghabambuhay na subscription"
+    },
+    "subscription_all_free": {
+        "message": "Libre ang lahat ng function sa ngayon"
+    },
+    "ucenter_account_type": {
+        "message": "Uri ng account"
+    },
+    "ucenter_open_vip": {
+        "message": "I-click ako para i-activate ang VIP at i-enjoy ang mga pribilehiyo"
+    },
+    "ucenter_greeting": {
+        "message": "Hi,"
+    },
+    "ucenter_logout": {
+        "message": "Mag-log out"
+    },
+    "network_error": {
+        "message": "Walang koneksyon o may sira ang server"
+    },
+    "not_login_notice": {
+        "message": "Hindi naka-log in"
+    },
+    "backup_success_notice": {
+        "message": "Katulong: awtomatikong na-sync ang mga bookmark"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Naibalik mula sa cloud ang mga shortcut"
+    },
+    "new_tab_memo_title": {
+        "message": "Memo"
+    },
+    "new_tab_memo_hint": {
+        "message": "I-click ang isang linya para i-edit · awtomatikong nase-save"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Isulat ang gusto…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Ideya ngayon…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Tingnan mamaya…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Huwag kalimutan…"
+    },
+    "new_tab_convert_title": {
+        "message": "Pag-convert ng file"
+    },
+    "new_tab_convert_one": {
+        "message": "Isang file kada beses, hindi lalampas sa 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Maaari kang pumili ng maraming larawan nang sabay. Ang pagkakasunod ng pagpili ang magiging pagkakasunod ng pahina ng PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Pumili ng file"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Pumili ng mga larawan"
+    },
+    "new_tab_convert_start": {
+        "message": "Simulan ang pag-convert"
+    },
+    "new_tab_convert_working": {
+        "message": "Kino-convert…"
+    },
+    "new_tab_convert_download": {
+        "message": "I-download"
+    },
+    "new_tab_convert_login": {
+        "message": "Mag-log in muna bago i-convert ang file."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Mag-log in"
+    },
+    "new_tab_convert_limit": {
+        "message": "Ubos na ang conversion ngayong araw. ({1} beses bawat araw)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Nabigo ang pag-convert"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Hindi maaaring lumampas sa 10 MB ang isang file."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Hanggang 50 larawan kada conversion."
+    },
+    "new_tab_convert_empty": {
+        "message": "Pumili muna ng file."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Hindi tumutugma ang file na ito sa napiling conversion."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Larawan"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Datos"
+    },
+    "new_tab_convert_pick": {
+        "message": "Pumili ng isang conversion"
+    },
+    "new_tab_tools_title": {
+        "message": "Mga tool"
+    },
+    "new_tab_tools_organize": {
+        "message": "Ayusin ang mga tool"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Ayusin ang mga tool"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "I-drag para ayusin · × alisin · magdagdag sa ibaba · i-click ang Isara para magkabisa"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Idagdag mula sa direktoryo"
+    },
+    "new_tab_tools_remove": {
+        "message": "Alisin"
+    },
+    "new_tab_tools_empty": {
+        "message": "Wala pang tool"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "I-click ang Ayusin para magdagdag"
+    },
+    "new_tab_category_pin": {
+        "message": "I-pin sa itaas"
+    },
+    "new_tab_folder_tip": {
+        "message": "I-click para buksan · i-click ang Ayusin para i-edit"
+    },
+    "new_tab_folder_edit": {
+        "message": "I-edit ang mga shortcut"
+    },
+    "new_tab_folder_organize": {
+        "message": "Ayusin"
+    },
+    "new_tab_folder_done": {
+        "message": "Tapos"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "I-drag para ayusin · × ibalik sa home · magdagdag sa ibaba · i-click ang Isara para magkabisa"
+    },
+    "new_tab_folder_name": {
+        "message": "Pangalan ng folder"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Pangalan ng folder"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Bagong folder"
+    },
+    "new_tab_folder_add": {
+        "message": "Idagdag"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Idagdag mula sa pahinang ito"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "O magdagdag ng custom na link"
+    },
+    "new_tab_folder_pick": {
+        "message": "Pumili ng isang shortcut…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Ibalik sa home"
+    },
+    "new_tab_add_folder": {
+        "message": "Magdagdag ng folder"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "I-drag ang shortcut sa row ng folder para ilagay ito. Maaari ring buksan ang folder sa home at i-click ang Ayusin."
+    },
+    "new_tab_title": {
+        "message": "Bagong tab ng BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Magandang umaga — handa nang mag-explore"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Magandang hapon — manatiling mausisa"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Magandang gabi — hanapin ang mahalaga"
+    },
+    "new_tab_greeting_night": {
+        "message": "Gabi na, mag-browse nang mahinahon"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Custom na paghahanap"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Default ng browser"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Kinikilala ang boses"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Hindi suportado ang paghahanap gamit ang boses"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Mag-type ng kahit ano..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Mga bookmark"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Config ng paghahanap"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Paghahanap"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Mga bookmark"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Kasaysayan"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Pangalan"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Home"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Link ng query"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Mga VIP user lang ang maaaring magpalit ng wallpaper"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Mag-log in muna para magamit ang function na ito"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Pag-edit ng shortcut"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "I-drag sa isang row para kunin ang puwesto. Ang dating row ay uuurong ng isang puwesto."
+    },
+    "new_tab_setting": {
+        "message": "Mga setting"
+    },
+    "new_tab_link_edit": {
+        "message": "I-edit ang mga shortcut"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Palitan ang background"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "I-upload ang background"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Custom na pagdagdag"
+    },
+    "new_tab_navigation_title": {
+        "message": "Pangalan"
+    },
+    "new_tab_navigation_url": {
+        "message": "Link"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Idagdag"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Mag-log in muna bago gamitin"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Hindi puwedeng walang laman ang pangalan, at hanggang {1} karakter lang"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Hanggang {1} karakter ang paglalarawan"
+    },
+    "collect_create_folder_first": {
+        "message": "Gumawa muna ng kahit isang folder ng koleksyon"
+    },
+    "collect_choose_folder_please": {
+        "message": "Pumili ng isang folder ng koleksyon"
+    },
+    "collect_successfully": {
+        "message": "Na-save"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

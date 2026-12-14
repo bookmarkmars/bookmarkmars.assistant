@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars asistentas"
+    },
+    "extension_short_name": {
+        "message": "BM asistentas"
+    },
+    "extension_version": {
+        "message": "Versija V"
+    },
+    "extension_new_version": {
+        "message": "Nauja versija V"
+    },
+    "extension_need_upgrade": {
+        "message": "Yra nauja versija"
+    },
+    "extension_upgrade_address": {
+        "message": "Atnaujinimo adresas"
+    },
+    "extension_upgrade": {
+        "message": "Nauja"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Privatumo sąlygos"
+    },
+    "extension_ball_reset": {
+        "message": "Atstatyti iškvietimo rutulį"
+    },
+    "extension_ball_not_open": {
+        "message": "Iškvietimo rutulys neįjungtas. Eikite į nustatymus ir jį įjunkite"
+    },
+    "extension_desc": {
+        "message": "Daugiafunkcė naršyklės žymių tvarkymo priemonė: vietinė ir nuotolinė žymių paieška, rankinis ir automatinis sinchronizavimas, žymių eksportas ir importas, valdymo sąsajos nustatymai, žymių pridėjimas, šalinimas ir keitimas, naujo skirtuko pagražinimas ir kitos funkcijos"
+    },
+    "extension_last_update": {
+        "message": "Paskutinį kartą atnaujinta {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Laikinai slėpti iškvietimo rutulį"
+    },
+    "header_bookmarks": {
+        "message": "Žymės"
+    },
+    "header_toolbox_official": {
+        "message": "Oficiali svetainė"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Mano"
+    },
+    "header_toolbox_tool": {
+        "message": "Įrankiai"
+    },
+    "header_toolbox_setting": {
+        "message": "Nustatymai"
+    },
+    "header_search_box_local": {
+        "message": "Vietinė"
+    },
+    "header_search_box_server": {
+        "message": "Nuotolinė"
+    },
+    "header_search_box_remote_search": {
+        "message": "Ieškoti nuotoliniu būdu"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Ieškokite vietoje, iš viso {1} žymių"
+    },
+    "sidebar_search_no_results": {
+        "message": "Nėra rezultatų"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Nuoroda nukopijuota"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tuščias aplankas"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Dažnai naudojama ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Redaguoti"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Perkelti"
+    },
+    "sidebar_opreate_add": {
+        "message": "Pridėti"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Atnaujinti"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Nėra žymių"
+    },
+    "sidebar_filter": {
+        "message": "Filtras"
+    },
+    "sidebar_filter_default": {
+        "message": "Numatytasis"
+    },
+    "sidebar_filter_create": {
+        "message": "Sukūrimo laikas"
+    },
+    "sidebar_filter_used": {
+        "message": "Paskutinis apsilankymas"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Apsilankymų dažnis"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Mažėjančiai"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Didėjančiai"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Numatytasis"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Redaguoti žymę"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Redaguoti katalogą"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Redaguoti skyriklį"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Ištrinti žymę"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Ištrinti katalogą"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Ištrinti skyriklį"
+    },
+    "contextmenu_copy": {
+        "message": "Kopijuoti nuorodą"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Pridėti žymę"
+    },
+    "contextmenu_add_pin": {
+        "message": "Įtraukti į dažnai naudojamus"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Pašalinti iš dažnai naudojamų"
+    },
+    "contextmenu_add": {
+        "message": "Pridėti {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Atidaryti BookmarkMars asistentą"
+    },
+    "contextmenu_close_helper": {
+        "message": "Uždaryti BookmarkMars asistentą"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Atidaryti arba uždaryti asistentą"
+    },
+    "contextmenu_add_website": {
+        "message": "Įtraukti puslapį į parankinius"
+    },
+    "contextmenu_add_folder": {
+        "message": "Pridėti parankinių aplanką"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Redaguoti parankinių aplanką"
+    },
+    "overlay_bookmark_title": {
+        "message": "Pavadinimas"
+    },
+    "overlay_bookmark_url": {
+        "message": "Nuoroda"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Kita informacija"
+    },
+    "overlay_cancel": {
+        "message": "Atšaukti"
+    },
+    "overlay_close": {
+        "message": "Uždaryti"
+    },
+    "overlay_save": {
+        "message": "Išsaugoti"
+    },
+    "overlay_delete": {
+        "message": "Ištrinti"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Ar tikrai norite atidaryti visas {1} žymes, įskaitant pasirinkto aplanko poaplankių žymes?"
+    },
+    "overlay_open_children": {
+        "message": "Atidaryti viską"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Ar tikrai norite atidaryti visas {1} poaplankių žymes?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Slėpti iš šoninės juostos"
+    },
+    "overlay_label_bookmark": {
+        "message": "Žymė"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Atminkite: kai kurios nuorodos gali mums atnešti komisinių"
+    },
+    "overlay_label_dir": {
+        "message": "Katalogas"
+    },
+    "overlay_label_separator": {
+        "message": "Skyriklis"
+    },
+    "overlay_add_position": {
+        "message": "Vieta"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Įterpti pradžioje"
+    },
+    "overlay_add_position_append": {
+        "message": "Įterpti pabaigoje"
+    },
+    "overlay_delete_selected": {
+        "message": "Ištrinti pasirinktus elementus"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Ar tikrai norite ištrinti pasirinktus elementus? Taip pat bus ištrintos visos pasirinktų aplankų poaplankių žymės."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Naršyklė {1} palaiko tik skaitymo režimą. Galite įrašyti paspausdami Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Parankinis"
+    },
+    "overlay_collect_title": {
+        "message": "Puslapio pavadinimas"
+    },
+    "overlay_collect_url": {
+        "message": "Nuoroda"
+    },
+    "overlay_collect_folder": {
+        "message": "Pasirinkite parankinių aplanką"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Pridėti parankinių aplanką"
+    },
+    "overlay_collect_confirm": {
+        "message": "Patvirtinti"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Redaguoti"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Parankinių aplanko pavadinimas"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Parankinių aplanko aprašas"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Vieša (matoma visiems)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privati (matoma tik man)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Atlikta"
+    },
+    "overlay_add_folder_return": {
+        "message": "Atgal"
+    },
+    "onboarding_title": {
+        "message": "Šoninis skydelis"
+    },
+    "onboarding_declaration": {
+        "message": "*Pastaba: šiame plėtinyje yra partnerių nuorodų. Spustelėjus jas galime gauti komisinių"
+    },
+    "onboarding_headline": {
+        "message": "Sveiki atvykę į BookmarkMars asistentą"
+    },
+    "onboarding_config_size": {
+        "message": "Nustatykite iškvietimo rutulio dydį"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Nustatyti naują skirtuką"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Rekomenduojame suteikti leidimą — naujas skirtukas bus gražesnis"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Neleisti"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Leisti"
+    },
+    "onboarding_auth_or": {
+        "message": "arba"
+    },
+    "onboarding_size_tip": {
+        "message": "Pasirinkite iškvietimo rutulio dydį"
+    },
+    "onboarding_finished": {
+        "message": "Pradėti"
+    },
+    "onboarding_moon": {
+        "message": "Stebuklinga mėnesiena"
+    },
+    "onboarding_water": {
+        "message": "Švelnios bangelės"
+    },
+    "onboarding_sun": {
+        "message": "Ryto šviesa"
+    },
+    "onboarding_desc": {
+        "message": "Atidarykite žymes nuo naršyklės kairiojo krašto."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Užveskite pelę ant kairiojo krašto, kad atidarytumėte"
+    },
+    "panel_guide_right": {
+        "message": "Užveskite pelę ant dešiniojo krašto ir spustelėkite, kad atidarytumėte žymes."
+    },
+    "panel_guide_left": {
+        "message": "Užveskite pelę ant kairiojo krašto ir spustelėkite, kad atidarytumėte žymes."
+    },
+    "panel_guide_from": {
+        "message": "Iš {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Spustelėkite <strong>„Palikti pakeitimus“</strong>, kad galėtumėte naudoti naują skirtuką."
+    },
+    "manage_title": {
+        "message": "Valdymas"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Turite neišsaugoto turinio. Ar tikrai norite išeiti?"
+    },
+    "manage_menu_setting": {
+        "message": "Nustatymai"
+    },
+    "manage_need_login": {
+        "message": "Šiai funkcijai reikia prisijungti. Spustelėkite, kad prisijungtumėte"
+    },
+    "manage_menu_tool": {
+        "message": "Įrankiai"
+    },
+    "manage_menu_ucenter": {
+        "message": "Mano"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Pagrindinė informacija"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Priedų centras"
+    },
+    "manage_menu_about": {
+        "message": "Apie"
+    },
+    "manage_menu_about_intro": {
+        "message": "Įvadas"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privatumas"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Atidaryti"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Mažas rutulys {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Pasirinkite jums patinkantį iškvietimo rutulio stilių"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Vidutinis rutulys {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Didelis rutulys {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Rekomenduojame iškvietimo rutulį nustatyti mažesnį nei 60px ir nuvilkti jį į puslapio kampą, kad naršydami jo netyčia nepaliestumėte"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funkcijos"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Duomenų sinchronizavimas"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Paprastos funkcijos"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Žymių sinchronizavimas siunčia jūsų žymes į mūsų serverius. Jų nekeisime ir neskelbsime viešai. Būtinai tai žinokite"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Privalumai: ne VIP nariai kas {1} dienas gali sinchronizuoti {2} kartus ir išsaugoti daugiausia {3} naujausias kopijas. VIP nariams kartų skaičius neribotas ir jie gali išsaugoti {4} kopijas"
+    },
+    "manage_tool_backup_right": {
+        "message": "Privalumų aprašas"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Funkcijos leidimas"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Rankinis žymių sinchronizavimas"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Spustelėkite, kad sinchronizuotumėte"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Automatinis žymių sinchronizavimas"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Sinchronizavimo rezultatas"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Nepavyko"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Ši funkcija prieinama tik VIP nariams"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Neprisijungėte. Pirmiausia prisijunkite"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automatiniam sinchronizavimui reikia funkcijos leidimo"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars asistentas: neįjungėte automatinio žymių sinchronizavimo. Saugumo sumetimais rekomenduojame jį įjungti!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automatinis sinchronizavimas palaiko tik mažiau nei {1} žymių. Sinchronizuokite rankiniu būdu"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Šiam veiksmui reikia jūsų funkcijos leidimo"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Žymės eksportuojamos"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Žymės įkeliamos"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Didžiausias sinchronizuojamų žymių dydis yra {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Žymės sėkmingai sinchronizuotos"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Nepavyko sinchronizuoti žymių"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Nuorodų tikrinimas"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Importas ir eksportas"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informacija"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Mano žymės"
+    },
+    "manage_setting_ball_style": {
+        "message": "Iškvietimo rutulio stilius"
+    },
+    "manage_setting_ball_size": {
+        "message": "Iškvietimo rutulio dydis"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Pasirinkite atidarymo būdą"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Visi būdai"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Atidaryti iškvietimo rutuliu"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Atidaryti iškvietimo skydeliu"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Pagal numatytuosius nustatymus atidaromas šoninis skydelis. Prireikus čia galite įjungti iškvietimo rutulį."
+    },
+    "manage_setting_panel_width": {
+        "message": "Iškvietimo skydelio pločio nustatymas"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Čia galite pasirinkti jums tinkamą iškvietimo skydelio plotį, kad būtų patogiau atidaryti asistentą"
+    },
+    "manage_setting_style": {
+        "message": "Stilius"
+    },
+    "manage_setting_style_default": {
+        "message": "Numatytasis"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasikinis"
+    },
+    "manage_setting_style_young": {
+        "message": "Gaivus"
+    },
+    "manage_setting_style_happy": {
+        "message": "Šventiškas"
+    },
+    "manage_setting_linkaction": {
+        "message": "Žymių atidarymas"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Dabartinis puslapis"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Naujas skirtukas"
+    },
+    "manage_setting_font_family": {
+        "message": "Šrifto nustatymai"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Numatytasis"
+    },
+    "manage_save": {
+        "message": "Išsaugoti pakeitimus"
+    },
+    "manage_saved_message": {
+        "message": "Pakeitimai sėkmingai išsaugoti"
+    },
+    "manage_recovery": {
+        "message": "Atkurti numatytuosius"
+    },
+    "manage_restore_confirm": {
+        "message": "Atkurti numatytuosius nustatymus?"
+    },
+    "manage_restored_message": {
+        "message": "Nustatymai sėkmingai atkurti"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Pažymėti viską"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Invertuoti žymėjimą"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Turite daugiau nei {1} žymių. Bus rodomi tik katalogai, ir tai gali sulėtinti veikimą"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Atnaujinti žymių medį"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importuoti žymes"
+    },
+    "manage_tool_export": {
+        "message": "Eksportuoti žymes"
+    },
+    "manage_check_powerful": {
+        "message": "Universalus tikrinimas"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Kai naršote BookmarkMars žiniatinklio versiją, asistentas iš anksto patikrina visas neveikiančias nuorodas, kad nespustelėtumėte netinkamo turinio. Sistema optimizuota ir neapkraus našumo bei pralaidumo"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Visi mano žymių aplankai"
+    },
+    "manage_check_directions": {
+        "message": "Spustelėkite aplanką, kad jį patikrintumėte"
+    },
+    "manage_check_modal_name": {
+        "message": "Tikrinimas-{1}/orientaciniai rezultatai"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Peradresavimas"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Neveikia"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Dublikatas"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tuščias katalogas"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Iš viso patikrinta žymių: {1}"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Atnaujinti pažymėtus"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Pašalinti pažymėtus"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Nėra rezultatų"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars asistento sinchronizavimas"
+    },
+    "manage_setting_newtab": {
+        "message": "Pagražintas puslapis (rekomenduojame leisti)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Leisti"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Neleisti"
+    },
+    "manage_switch_close_tag": {
+        "message": "Išjungti"
+    },
+    "manage_switch_open_tag": {
+        "message": "Įjungti"
+    },
+    "manage_setting_language": {
+        "message": "Kalba"
+    },
+    "manage_language_default": {
+        "message": "Kaip naršyklėje"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Apsilankymų istorijos atsarginė kopija debesyje"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Turite gerai suprasti šią funkciją. Įjungus, jūsų apsilankymų istorija bus atsarginiu būdu kopijuojama į debesį. Šie duomenys nebus skelbiami. Patys nuspręskite, ar tai leisti"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Apie BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars yra naršyklės žymių dalijimosi platforma. Žymėse paprastai surenkamos svetainės, kurias žmogus laiko naudingomis, ir jos suskirstomos pagal kategorijas. Pagal šią mintį ir jūsų žymės gali būti naudingos kitiems. Ar bendruomenė jas priims, tebėra drąsus bandymas."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars asistentas"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Galingas žymių tvarkymas, įskaitant pridėjimą, šalinimą ir keitimą"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Galinga vietinių žymių paieška"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Galingas žymių sinchronizavimas, kad jų nepamestumėte"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Galingas žymių eksportas ir dalijimasis, kurį galima naudoti kartu su svetaine"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Galingas nuorodų tikrinimas, kuris iš anksto atpažįsta negaliojančias nuorodas"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Uždraustų tinklo platformų paskelbimas"
+    },
+    "search_context_menus_title": {
+        "message": "Žymių paieška"
+    },
+    "user_vip_type1": {
+        "message": "Aukščiausios klasės VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super viso gyvenimo VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Spustelėkite, kad įjungtumėte VIP narystę"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Spustelėkite, kad atnaujintumėte VIP narystę"
+    },
+    "not_found_title": {
+        "message": "404 Nerasta"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars negalima naudoti šiame puslapyje"
+    },
+    "not_found_fallback_desc": {
+        "message": "Taip gali būti dėl pačios naršyklės leidimų apribojimų arba todėl, kad dalis puslapio turinio įtraukta į draudžiamųjų sąrašą"
+    },
+    "more_link": {
+        "message": "Spustelėkite, kad sužinotumėte daugiau"
+    },
+    "friendly_suggestion": {
+        "message": "Primygtinai rekomenduojame spustelėti ir leisti BookmarkMars pagražintą puslapį"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Neprisijungėte, todėl negalime parodyti asmeninės informacijos"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Spustelėkite, kad prisijungtumėte"
+    },
+    "ucenter_motto_today": {
+        "message": "Viskas, ką sakai, yra tiesa — kas gi sakytų, kad klysti"
+    },
+    "ucenter_welcome": {
+        "message": "Sveiki atvykę į BookmarkMars asistentą"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Registracijos trukmė"
+    },
+    "subscribe_title": {
+        "message": "Atrakinkite BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ yra funkcija tik prenumeratoriams."
+    },
+    "subscribe_desc": {
+        "message": "Užsiprenumeravę galėsite naudotis visomis Pro funkcijomis:"
+    },
+    "subscribe_view_plans": {
+        "message": "Peržiūrėti prenumeratos planus"
+    },
+    "subscribe_later": {
+        "message": "Kol kas nereikia"
+    },
+    "subscribe_f_sync": {
+        "message": "Sinchronizavimas debesyje"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Daugiau atsarginių kopijų debesyje"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatinis sinchronizavimas"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Pasirinktinis darbalaukio fonas"
+    },
+    "subscribe_f_convert": {
+        "message": "Failų konvertavimas"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Nuorodų tikrinimas"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Eksportuoti kaip HTML"
+    },
+    "subscription_days_left": {
+        "message": "Liko {1} dienos"
+    },
+    "subscription_free_desc": {
+        "message": "Atrakinkite sinchronizavimą debesyje, automatinį sinchronizavimą, nuorodų tikrinimą ir kitas funkcijas."
+    },
+    "subscription_renew": {
+        "message": "Pratęsti"
+    },
+    "subscribe_required": {
+        "message": "Tai funkcija tik prenumeratoriams. Užsiprenumeravę galėsite ja naudotis."
+    },
+    "subscribe_button": {
+        "message": "Prenumeruoti dabar"
+    },
+    "subscription_manage": {
+        "message": "Tvarkyti prenumeratą"
+    },
+    "ucenter_subscription": {
+        "message": "Prenumeratos būsena"
+    },
+    "subscription_free": {
+        "message": "Nemokama versija"
+    },
+    "subscription_until": {
+        "message": "Prenumeruota, galioja iki {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Viso gyvenimo prenumerata"
+    },
+    "subscription_all_free": {
+        "message": "Šiuo metu visos funkcijos yra nemokamos"
+    },
+    "ucenter_account_type": {
+        "message": "Paskyros tipas"
+    },
+    "ucenter_open_vip": {
+        "message": "Spustelėkite, kad įjungtumėte VIP ir naudotumėtės privilegijomis"
+    },
+    "ucenter_greeting": {
+        "message": "Sveiki, "
+    },
+    "ucenter_logout": {
+        "message": "Atsijungti"
+    },
+    "network_error": {
+        "message": "Nėra tinklo ryšio arba serverio gedimas"
+    },
+    "not_login_notice": {
+        "message": "Neprisijungta"
+    },
+    "backup_success_notice": {
+        "message": "Asistentas: žymės automatiškai sinchronizuotos"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Sparčiosios nuorodos atkurtos iš debesies"
+    },
+    "new_tab_memo_title": {
+        "message": "Užrašai"
+    },
+    "new_tab_memo_hint": {
+        "message": "Spustelėkite eilutę, kad redaguotumėte · Išsaugoma automatiškai"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Greita pastaba…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Šiandienos mintis…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Pažiūrėti vėliau…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Nepamiršk…"
+    },
+    "new_tab_convert_title": {
+        "message": "Failų konvertavimas"
+    },
+    "new_tab_convert_one": {
+        "message": "Vienas failas vienu metu, ne daugiau kaip 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Galite pasirinkti kelis vaizdus iš karto. Pasirinkimo tvarka yra PDF puslapių tvarka."
+    },
+    "new_tab_convert_choose": {
+        "message": "Pasirinkti failą"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Pasirinkti vaizdus"
+    },
+    "new_tab_convert_start": {
+        "message": "Pradėti konvertavimą"
+    },
+    "new_tab_convert_working": {
+        "message": "Konvertuojama…"
+    },
+    "new_tab_convert_download": {
+        "message": "Atsisiųsti"
+    },
+    "new_tab_convert_login": {
+        "message": "Pirmiausia prisijunkite, tada konvertuokite failus."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Prisijungti"
+    },
+    "new_tab_convert_limit": {
+        "message": "Šiandienos konvertavimų skaičius išnaudotas. ({1} kartus per dieną)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Konvertavimas nepavyko"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Vienas failas negali viršyti 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Vienu metu galima konvertuoti ne daugiau kaip 50 vaizdų."
+    },
+    "new_tab_convert_empty": {
+        "message": "Pirmiausia pasirinkite failą."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Šis failas neatitinka pasirinkto konvertavimo."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Vaizdai"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Duomenys"
+    },
+    "new_tab_convert_pick": {
+        "message": "Pasirinkite konvertavimo tipą"
+    },
+    "new_tab_tools_title": {
+        "message": "Įrankiai"
+    },
+    "new_tab_tools_organize": {
+        "message": "Tvarkyti įrankius"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Tvarkyti įrankius"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Vilkite, kad rikiuotumėte · × pašalina · žemiau galite pridėti · uždarykite, kad įsigaliotų"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Pridėti iš katalogo"
+    },
+    "new_tab_tools_remove": {
+        "message": "Pašalinti"
+    },
+    "new_tab_tools_empty": {
+        "message": "Įrankių dar nėra"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Palieskite Tvarkyti, kad pridėtumėte"
+    },
+    "new_tab_category_pin": {
+        "message": "Prisegti viršuje"
+    },
+    "new_tab_folder_tip": {
+        "message": "Spustelėkite, kad atidarytumėte · palieskite „Tvarkyti“, kad redaguotumėte"
+    },
+    "new_tab_folder_edit": {
+        "message": "Redaguoti sparčiąsias nuorodas"
+    },
+    "new_tab_folder_organize": {
+        "message": "Tvarkyti"
+    },
+    "new_tab_folder_done": {
+        "message": "Atlikta"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Vilkite, kad rikiuotumėte · × grąžina į pradžią · žemiau galite pridėti · uždarykite, kad įsigaliotų"
+    },
+    "new_tab_folder_name": {
+        "message": "Aplanko pavadinimas"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Aplanko pavadinimas"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Naujas aplankas"
+    },
+    "new_tab_folder_add": {
+        "message": "Pridėti"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Pridėti iš šio puslapio"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Arba pridėkite pasirinktinę nuorodą"
+    },
+    "new_tab_folder_pick": {
+        "message": "Pasirinkite sparčiąją nuorodą…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Grąžinti į pradžią"
+    },
+    "new_tab_add_folder": {
+        "message": "Pridėti aplanką"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Nuvilkite sparčiąją nuorodą ant aplanko eilutės, kad ją įdėtumėte. Taip pat pradžios puslapyje galite atidaryti aplanką ir paliesti „Tvarkyti“."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars naujas skirtukas"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Labas rytas — pasiruošę tyrinėti"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Laba diena — išlikite smalsūs"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Labas vakaras — raskite tai, kas svarbu"
+    },
+    "new_tab_greeting_night": {
+        "message": "Jau vėlu — naršykite ramiai"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Pasirinktinė paieška"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Naršyklės numatytoji"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Atpažįstama kalba"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Balso paieška nepalaikoma"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Įveskite ką nors..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Žymės"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Paieškos nustatymai"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Paieška"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Žymės"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Istorija"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Pavadinimas"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Pagrindinis puslapis"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Užklausos nuoroda"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Tik VIP naudotojai gali keisti darbalaukio foną"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Šia funkcija galima naudotis tik prisijungus"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Sparčiųjų nuorodų redagavimas"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Nuvilkite ant eilutės, kad užimtumėte tą vietą; buvusi eilutė pasislenka viena vieta atgal."
+    },
+    "new_tab_setting": {
+        "message": "Nustatymai"
+    },
+    "new_tab_link_edit": {
+        "message": "Redaguoti sparčiąsias nuorodas"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Keisti foną"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Įkelti foną"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Pridėti pasirinktinį"
+    },
+    "new_tab_navigation_title": {
+        "message": "Pavadinimas"
+    },
+    "new_tab_navigation_url": {
+        "message": "Nuoroda"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Pridėti"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Pirmiausia prisijunkite, kad galėtumėte naudoti"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Pavadinimas negali būti tuščias ir gali būti ne ilgesnis nei {1} simbolių"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Aprašas gali būti ne ilgesnis nei {1} simbolių"
+    },
+    "collect_create_folder_first": {
+        "message": "Pirmiausia sukurkite bent vieną parankinių aplanką"
+    },
+    "collect_choose_folder_please": {
+        "message": "Pasirinkite parankinių aplanką"
+    },
+    "collect_successfully": {
+        "message": "Įtraukta į parankinius"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

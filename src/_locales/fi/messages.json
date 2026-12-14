@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Avustaja"
+    },
+    "extension_short_name": {
+        "message": "BM Avustaja"
+    },
+    "extension_version": {
+        "message": "Versio V"
+    },
+    "extension_new_version": {
+        "message": "Uusi versio V"
+    },
+    "extension_need_upgrade": {
+        "message": "Uusi versio"
+    },
+    "extension_upgrade_address": {
+        "message": "Päivityksen osoite"
+    },
+    "extension_upgrade": {
+        "message": "Uusi"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Tietosuojaehdot"
+    },
+    "extension_ball_reset": {
+        "message": "Palauta kutsupallo"
+    },
+    "extension_ball_not_open": {
+        "message": "Kutsupallo ei ole käytössä. Ota se käyttöön asetuksista."
+    },
+    "extension_desc": {
+        "message": "Monipuolinen kirjanmerkkien hallintatyökalu selaimeen: paikallinen ja etähaku, manuaalinen ja automaattinen synkronointi, kirjanmerkkien vienti ja tuonti, hallintanäkymän asetukset, kirjanmerkkien lisääminen, poistaminen ja muokkaaminen, uuden välilehden kaunistaminen ja muita toimintoja."
+    },
+    "extension_last_update": {
+        "message": "Viimeksi päivitetty {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Piilota kutsupallo tilapäisesti"
+    },
+    "header_bookmarks": {
+        "message": "Kirjanmerkit"
+    },
+    "header_toolbox_official": {
+        "message": "Virallinen sivu"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Oma"
+    },
+    "header_toolbox_tool": {
+        "message": "Työkalut"
+    },
+    "header_toolbox_setting": {
+        "message": "Asetukset"
+    },
+    "header_search_box_local": {
+        "message": "Paikallinen"
+    },
+    "header_search_box_server": {
+        "message": "Etä"
+    },
+    "header_search_box_remote_search": {
+        "message": "Hae etänä"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Hae {1} paikallista kirjanmerkkiä"
+    },
+    "sidebar_search_no_results": {
+        "message": "Ei tuloksia"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Linkki kopioitu"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tyhjä kansio"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Usein käytetyt ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Muokkaa"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Siirrä"
+    },
+    "sidebar_opreate_add": {
+        "message": "Lisää"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Päivitä"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Ei kirjanmerkkejä"
+    },
+    "sidebar_filter": {
+        "message": "Suodatin"
+    },
+    "sidebar_filter_default": {
+        "message": "Oletus"
+    },
+    "sidebar_filter_create": {
+        "message": "Luontiaika"
+    },
+    "sidebar_filter_used": {
+        "message": "Viimeksi avattu"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Käyntitiheys"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Laskeva"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Nouseva"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Oletus"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Muokkaa kirjanmerkkiä"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Muokkaa hakemistoa"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Muokkaa erotinta"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Poista kirjanmerkki"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Poista hakemisto"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Poista erotin"
+    },
+    "contextmenu_copy": {
+        "message": "Kopioi linkki"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Lisää kirjanmerkki"
+    },
+    "contextmenu_add_pin": {
+        "message": "Lisää usein käytettyihin"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Poista usein käytetyistä"
+    },
+    "contextmenu_add": {
+        "message": "Lisää {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Avaa BookmarkMars Avustaja"
+    },
+    "contextmenu_close_helper": {
+        "message": "Sulje BookmarkMars Avustaja"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Avaa tai sulje avustaja"
+    },
+    "contextmenu_add_website": {
+        "message": "Tallenna sivu"
+    },
+    "contextmenu_add_folder": {
+        "message": "Lisää kokoelma"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Muokkaa kokoelmaa"
+    },
+    "overlay_bookmark_title": {
+        "message": "Otsikko"
+    },
+    "overlay_bookmark_url": {
+        "message": "Linkki"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Muut tiedot"
+    },
+    "overlay_cancel": {
+        "message": "Peruuta"
+    },
+    "overlay_close": {
+        "message": "Sulje"
+    },
+    "overlay_save": {
+        "message": "Tallenna"
+    },
+    "overlay_delete": {
+        "message": "Poista"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Haluatko varmasti avata kaikki {1} kirjanmerkkiä, myös valitun kansion alikansioiden kirjanmerkit?"
+    },
+    "overlay_open_children": {
+        "message": "Avaa kaikki"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Haluatko varmasti avata kaikki {1} alikansioiden kirjanmerkkiä?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Piilota sivupalkista"
+    },
+    "overlay_label_bookmark": {
+        "message": "Kirjanmerkki"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Huomio: osa linkeistä voi tuottaa meille provisio."
+    },
+    "overlay_label_dir": {
+        "message": "Hakemisto"
+    },
+    "overlay_label_separator": {
+        "message": "Erotin"
+    },
+    "overlay_add_position": {
+        "message": "Sijainti"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Lisää alkuun"
+    },
+    "overlay_add_position_append": {
+        "message": "Lisää loppuun"
+    },
+    "overlay_delete_selected": {
+        "message": "Poista valitut kohteet"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Haluatko varmasti poistaa valitut kohteet? Myös kaikki valittujen kansioiden alikansioiden kirjanmerkit poistetaan."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1}-selain tukee vain lukutilaa. Voit tallentaa painamalla Ctrl+D."
+    },
+    "overlay_collect": {
+        "message": "Tallenna"
+    },
+    "overlay_collect_title": {
+        "message": "Sivun otsikko"
+    },
+    "overlay_collect_url": {
+        "message": "Linkki"
+    },
+    "overlay_collect_folder": {
+        "message": "Valitse kokoelma"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Lisää kokoelma"
+    },
+    "overlay_collect_confirm": {
+        "message": "Vahvista"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Muokkaa"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Kokoelman nimi"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Kokoelman kuvaus"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Julkinen (näkyy kaikille)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Yksityinen (näkyy vain sinulle)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Valmis"
+    },
+    "overlay_add_folder_return": {
+        "message": "Takaisin"
+    },
+    "onboarding_title": {
+        "message": "Sivupaneeli"
+    },
+    "onboarding_declaration": {
+        "message": "*Vastuuvapaus: tämä laajennus sisältää kumppanilinkkejä. Niiden napsauttaminen voi tuottaa meille provisio."
+    },
+    "onboarding_headline": {
+        "message": "Tervetuloa käyttämään BookmarkMars Avustajaa"
+    },
+    "onboarding_config_size": {
+        "message": "Kutsupallon koon asetus"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Aseta uusi välilehti"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Valtuutusta suositellaan. Uusi välilehti on kauniimpi."
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Älä valtuuta"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Valtuuta"
+    },
+    "onboarding_auth_or": {
+        "message": "tai"
+    },
+    "onboarding_size_tip": {
+        "message": "Valitse kutsupallon koko"
+    },
+    "onboarding_finished": {
+        "message": "Aloita"
+    },
+    "onboarding_moon": {
+        "message": "Taianomainen kuutamo"
+    },
+    "onboarding_water": {
+        "message": "Lempeä väreily"
+    },
+    "onboarding_sun": {
+        "message": "Aamun auringonvalo"
+    },
+    "onboarding_desc": {
+        "message": "Avaa kirjanmerkit selaimen vasemmasta reunasta."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Avaa viemällä hiiri vasempaan reunaan"
+    },
+    "panel_guide_right": {
+        "message": "Siirrä hiiri oikeaan reunaan ja napsauta avataksesi kirjanmerkit."
+    },
+    "panel_guide_left": {
+        "message": "Siirrä hiiri vasempaan reunaan ja napsauta avataksesi kirjanmerkit."
+    },
+    "panel_guide_from": {
+        "message": "Lähteestä {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Napsauta <strong>Säilytä muutokset</strong>, niin voit käyttää uutta välilehteä."
+    },
+    "manage_title": {
+        "message": "Hallinta"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Sinulla on tallentamattomia muutoksia. Haluatko varmasti poistua?"
+    },
+    "manage_menu_setting": {
+        "message": "Asetukset"
+    },
+    "manage_need_login": {
+        "message": "Tämä toiminto vaatii kirjautumisen. Napsauta kirjautuaksesi."
+    },
+    "manage_menu_tool": {
+        "message": "Työkalut"
+    },
+    "manage_menu_ucenter": {
+        "message": "Oma"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Perustiedot"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Laajennuskeskus"
+    },
+    "manage_menu_about": {
+        "message": "Tietoja"
+    },
+    "manage_menu_about_intro": {
+        "message": "Esittely"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Tietosuoja"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Avaa"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Pieni pallo {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Valitse kutsupallon tyyli, josta pidät"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Keskikokoinen pallo {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Suuri pallo {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Suosittelemme asettamaan kutsupallon alle 60px ja vetämään sen sivun kulmaan, jotta siihen ei osu vahingossa sivuja selatessa."
+    },
+    "manage_menu_setting_function": {
+        "message": "Toiminnot"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Tietojen synkronointi"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Yksinkertainen toiminto"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Kirjanmerkkien synkronointi siirtää kirjanmerkkisi palvelimillemme. Emme muokkaa emmekä julkaise niitä. Ota tämä huomioon."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Edut: muut kuin VIP-jäsenet voivat {1} päivän välein synkronoida {2} kertaa ja säilyttää enintään {3} uusinta kopiota. VIP-jäsenet voivat synkronoida rajattomasti ja säilyttää {4} kopiota."
+    },
+    "manage_tool_backup_right": {
+        "message": "Etuuksien kuvaus"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Toiminnon valtuutus"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Synkronoi kirjanmerkit manuaalisesti"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Synkronoi napsauttamalla"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Synkronoi kirjanmerkit automaattisesti"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Synkronoinnin tulos"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Epäonnistui"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Tämä toiminto on vain VIP-jäsenille"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Et ole kirjautunut sisään. Kirjaudu ensin."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automaattinen synkronointi vaatii valtuutuksen"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Avustaja: kirjanmerkkien automaattinen synkronointi ei ole käytössä. Turvallisuuden vuoksi suosittelemme ottamaan sen käyttöön!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automaattinen synkronointi tukee vain alle {1} kirjanmerkkiä. Synkronoi manuaalisesti."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Tämä toiminto vaatii, että valtuutat ominaisuuden."
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Viedään kirjanmerkkejä"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Lähetetään kirjanmerkkejä"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Kirjanmerkkejä voi synkronoida enintään {1} MB"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Kirjanmerkit synkronoitiin"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Kirjanmerkkien synkronointi epäonnistui"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Linkkien tarkistus"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Tuonti ja vienti"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Tiedot"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Omat kirjanmerkit"
+    },
+    "manage_setting_ball_style": {
+        "message": "Kutsupallon tyyli"
+    },
+    "manage_setting_ball_size": {
+        "message": "Kutsupallon koko"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Valitse avaustapa"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Kaikki tavat"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Avaa kutsupallolla"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Avaa kutsupaneelilla"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Oletuksena avautuu sivupaneeli. Kutsupallon voi ottaa tässä käyttöön tarvittaessa."
+    },
+    "manage_setting_panel_width": {
+        "message": "Kutsupaneelin leveys"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Valitse itsellesi sopiva kutsupaneelin leveys, jotta avustajan avaaminen on helppoa."
+    },
+    "manage_setting_style": {
+        "message": "Tyyli"
+    },
+    "manage_setting_style_default": {
+        "message": "Oletus"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klassinen"
+    },
+    "manage_setting_style_young": {
+        "message": "Raikas"
+    },
+    "manage_setting_style_happy": {
+        "message": "Juhlava"
+    },
+    "manage_setting_linkaction": {
+        "message": "Kirjanmerkin avaaminen"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Nykyinen sivu"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Uusi välilehti"
+    },
+    "manage_setting_font_family": {
+        "message": "Fonttiasetukset"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Oletus"
+    },
+    "manage_save": {
+        "message": "Tallenna muutokset"
+    },
+    "manage_saved_message": {
+        "message": "Muutokset tallennettu"
+    },
+    "manage_recovery": {
+        "message": "Palauta oletukset"
+    },
+    "manage_restore_confirm": {
+        "message": "Palautetaanko oletusasetukset?"
+    },
+    "manage_restored_message": {
+        "message": "Asetukset palautettu"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Valitse kaikki"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Käänteinen valinta"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Kirjanmerkkejä on yli {1}. Näytetään vain hakemistot, ja toiminta voi hidastua."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Päivitä kirjanmerkkipuu"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Tuo kirjanmerkit"
+    },
+    "manage_tool_export": {
+        "message": "Vie kirjanmerkit"
+    },
+    "manage_check_powerful": {
+        "message": "Yleistarkistus"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Kun selaat BookmarkMarsin verkkosivua, avustaja tarkistaa toimimattomat linkit etukäteen, jotta et napsauta kelvotonta sisältöä. Järjestelmä on optimoitu eikä kuluta paljon tehoa tai kaistaa."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Kaikki kirjanmerkkikansioni"
+    },
+    "manage_check_directions": {
+        "message": "Tarkista napsauttamalla kansiota"
+    },
+    "manage_check_modal_name": {
+        "message": "Tarkistus-{1}/Viitetulokset"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Uudelleenohjaus"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Toimimaton"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Kaksoiskappale"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tyhjä hakemisto"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Tarkistettu {1} kirjanmerkkiä"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Päivitä valitut"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Poista valitut"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Ei tuloksia"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars Avustajan synkronointi"
+    },
+    "manage_setting_newtab": {
+        "message": "Kaunistettu sivu (valtuutusta suositellaan)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Valtuuta"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Älä valtuuta"
+    },
+    "manage_switch_close_tag": {
+        "message": "Pois"
+    },
+    "manage_switch_open_tag": {
+        "message": "Päällä"
+    },
+    "manage_setting_language": {
+        "message": "Kieli"
+    },
+    "manage_language_default": {
+        "message": "Selaimen mukaan"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Vierailuhistorian pilvivarmuuskopio"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Sinun tulee ymmärtää tämä toiminto hyvin. Kun se on käytössä, vierailuhistoriasi varmuuskopioidaan pilveen. Näitä tietoja ei julkaista. Päätä itse, sallitko sen."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "Tietoja BookmarkMarsista"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars on alusta selainkirjanmerkkien jakamiseen. Selainkirjanmerkit kokoavat yleensä sivustot, jotka kukin pitää hyödyllisinä, ja järjestävät ne luokkiin. Samalla ajatuksella omat kirjanmerkkisi voivat olla hyödyllisiä muillekin. Se, hyväksyvätkö ihmiset tämän, on yhä rohkea kokeilu."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Avustaja"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Tehokas kirjanmerkkien hallinta, mukaan lukien lisääminen, poistaminen ja muokkaaminen"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Tehokas haku, jolla voi hakea paikallisia kirjanmerkkejä"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Tehokas kirjanmerkkien synkronointi, jotta kirjanmerkkisi eivät katoa"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Tehokas kirjanmerkkien vienti ja jakaminen, jota voi käyttää yhdessä sivuston kanssa"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Tehokas linkkien tarkistus, joka tunnistaa toimimattomat linkit ajoissa"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Ilmoitus kielletyistä verkkoalustoista"
+    },
+    "search_context_menus_title": {
+        "message": "Kirjanmerkkien haku"
+    },
+    "user_vip_type1": {
+        "message": "Premium-VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super-elinikäinen VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Napsauta saadaksesi VIP-jäsenyyden"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Napsauta uusiaksesi VIP-jäsenyyden"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars ei toimi tällä sivulla"
+    },
+    "not_found_fallback_desc": {
+        "message": "Tämä voi johtua selaimen omista käyttöoikeusrajoituksista tai siitä, että osa sivun sisällöstä on mustalla listalla."
+    },
+    "more_link": {
+        "message": "Lue lisää napsauttamalla"
+    },
+    "friendly_suggestion": {
+        "message": "Suosittelemme vahvasti, että valtuutat BookmarkMarsin kaunistetun sivun."
+    },
+    "ucenter_not_login_desc": {
+        "message": "Et ole kirjautunut sisään, joten henkilötietoja ei voi näyttää."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Napsauta kirjautuaksesi"
+    },
+    "ucenter_motto_today": {
+        "message": "Kaikki mitä sanot, on oikein — kukapa antaisi sinun olla väärässä?"
+    },
+    "ucenter_welcome": {
+        "message": "Tervetuloa BookmarkMars Avustajaan"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Rekisteröitymisen kesto"
+    },
+    "subscribe_title": {
+        "message": "Avaa BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ on vain tilaajille."
+    },
+    "subscribe_desc": {
+        "message": "Tilaa, niin saat kaikki Pro-ominaisuudet:"
+    },
+    "subscribe_view_plans": {
+        "message": "Näytä tilausvaihtoehdot"
+    },
+    "subscribe_later": {
+        "message": "Ei nyt"
+    },
+    "subscribe_f_sync": {
+        "message": "Pilvisynkronointi"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Lisää pilvivarmuuskopioita"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automaattinen synkronointi"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Oma taustakuva"
+    },
+    "subscribe_f_convert": {
+        "message": "Tiedostonmuunnos"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Linkkien tarkistus"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Vie HTML-muodossa"
+    },
+    "subscription_days_left": {
+        "message": "{1} päivää jäljellä"
+    },
+    "subscription_free_desc": {
+        "message": "Avaa pilvisynkronointi, automaattinen synkronointi, linkkien tarkistus ja muita toimintoja."
+    },
+    "subscription_renew": {
+        "message": "Uudista"
+    },
+    "subscribe_required": {
+        "message": "Tämä on vain tilaajille. Tilaa käyttääksesi sitä."
+    },
+    "subscribe_button": {
+        "message": "Tilaa nyt"
+    },
+    "subscription_manage": {
+        "message": "Hallitse tilausta"
+    },
+    "ucenter_subscription": {
+        "message": "Tilauksen tila"
+    },
+    "subscription_free": {
+        "message": "Ilmaisversio"
+    },
+    "subscription_until": {
+        "message": "Tilattu, voimassa {1} asti"
+    },
+    "subscription_lifetime": {
+        "message": "Elinikäinen tilaus"
+    },
+    "subscription_all_free": {
+        "message": "Kaikki toiminnot ovat tällä hetkellä ilmaisia"
+    },
+    "ucenter_account_type": {
+        "message": "Tilin tyyppi"
+    },
+    "ucenter_open_vip": {
+        "message": "Napsauta saadaksesi VIP-jäsenyyden ja etuja"
+    },
+    "ucenter_greeting": {
+        "message": "Hei, "
+    },
+    "ucenter_logout": {
+        "message": "Kirjaudu ulos"
+    },
+    "network_error": {
+        "message": "Verkko ei toimi tai palvelimessa on vika"
+    },
+    "not_login_notice": {
+        "message": "Ei kirjauduttu"
+    },
+    "backup_success_notice": {
+        "message": "Avustaja: kirjanmerkit synkronoitiin automaattisesti"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Pikakuvakkeet palautettiin pilvestä"
+    },
+    "new_tab_memo_title": {
+        "message": "Muistiinpanot"
+    },
+    "new_tab_memo_hint": {
+        "message": "Muokkaa napsauttamalla riviä · tallentuu automaattisesti"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Kirjoita muistiinpano…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Tämän päivän ajatus…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Katso myöhemmin…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Muista…"
+    },
+    "new_tab_convert_title": {
+        "message": "Tiedostonmuunnos"
+    },
+    "new_tab_convert_one": {
+        "message": "Yksi tiedosto kerrallaan, enintään 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Voit valita useita kuvia kerralla. Valintajärjestys on PDF-tiedoston sivujärjestys."
+    },
+    "new_tab_convert_choose": {
+        "message": "Valitse tiedosto"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Valitse kuvat"
+    },
+    "new_tab_convert_start": {
+        "message": "Aloita muunnos"
+    },
+    "new_tab_convert_working": {
+        "message": "Muunnetaan…"
+    },
+    "new_tab_convert_download": {
+        "message": "Lataa"
+    },
+    "new_tab_convert_login": {
+        "message": "Kirjaudu sisään ennen tiedostojen muuntamista."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Kirjaudu"
+    },
+    "new_tab_convert_limit": {
+        "message": "Tämän päivän muunnokset on käytetty. ({1} kertaa päivässä)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Muunnos epäonnistui"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Yksi tiedosto ei voi olla yli 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Kerralla voi muuntaa enintään 50 kuvaa."
+    },
+    "new_tab_convert_empty": {
+        "message": "Valitse ensin tiedosto."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Tämä tiedosto ei vastaa valittua muunnosta."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Kuvat"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Tiedot"
+    },
+    "new_tab_convert_pick": {
+        "message": "Valitse muunnos"
+    },
+    "new_tab_tools_title": {
+        "message": "Työkalut"
+    },
+    "new_tab_tools_organize": {
+        "message": "Järjestä työkalut"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Järjestä työkalut"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Vedä järjestääksesi · × poistaa · lisää alta · sulje ottaaksesi käyttöön"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Lisää luettelosta"
+    },
+    "new_tab_tools_remove": {
+        "message": "Poista"
+    },
+    "new_tab_tools_empty": {
+        "message": "Ei työkaluja vielä"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Lisää napsauttamalla Järjestä"
+    },
+    "new_tab_category_pin": {
+        "message": "Kiinnitä ylös"
+    },
+    "new_tab_folder_tip": {
+        "message": "Avaa napsauttamalla · muokkaa napsauttamalla Järjestä"
+    },
+    "new_tab_folder_edit": {
+        "message": "Muokkaa pikakuvakkeita"
+    },
+    "new_tab_folder_organize": {
+        "message": "Järjestä"
+    },
+    "new_tab_folder_done": {
+        "message": "Valmis"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Vedä järjestääksesi · × takaisin etusivulle · lisää alta · sulje ottaaksesi käyttöön"
+    },
+    "new_tab_folder_name": {
+        "message": "Kansion nimi"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Kansion nimi"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Uusi kansio"
+    },
+    "new_tab_folder_add": {
+        "message": "Lisää"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Lisää tältä sivulta"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Tai lisää oma linkki"
+    },
+    "new_tab_folder_pick": {
+        "message": "Valitse pikakuvake…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Siirrä etusivulle"
+    },
+    "new_tab_add_folder": {
+        "message": "Lisää kansio"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Vedä pikakuvake kansion riville lisätäksesi sen kansioon. Voit myös avata kansion etusivulla ja napsauttaa Järjestä."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMarsin uusi välilehti"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Hyvää huomenta — valmiina tutkimaan"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Hyvää iltapäivää — pysy uteliaana"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Hyvää iltaa — löydä se, mikä on tärkeää"
+    },
+    "new_tab_greeting_night": {
+        "message": "On myöhä, selaa rauhassa"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Mukautettu haku"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Selaimen oletus"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Puheentunnistus käynnissä"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Puhehaku ei ole tuettu"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Kirjoita jotakin..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Kirjanmerkit"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Hakuasetukset"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Haku"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Kirjanmerkit"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Historia"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nimi"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Etusivu"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Hakuosoite"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Vain VIP-käyttäjät voivat vaihtaa taustakuvan"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Tämä toiminto vaatii kirjautumisen"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Pikakuvakkeiden muokkaus"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Pudota riville, niin se ottaa paikan ja alkuperäinen rivi siirtyy yhden taaksepäin."
+    },
+    "new_tab_setting": {
+        "message": "Asetukset"
+    },
+    "new_tab_link_edit": {
+        "message": "Muokkaa pikakuvakkeita"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Vaihda tausta"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Lähetä tausta"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Lisää oma"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nimi"
+    },
+    "new_tab_navigation_url": {
+        "message": "Linkki"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Lisää"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Kirjaudu sisään ennen käyttöä"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Nimi ei saa olla tyhjä, ja siinä saa olla enintään {1} merkkiä"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Kuvauksessa saa olla enintään {1} merkkiä"
+    },
+    "collect_create_folder_first": {
+        "message": "Luo ensin vähintään yksi kokoelma"
+    },
+    "collect_choose_folder_please": {
+        "message": "Valitse kokoelma"
+    },
+    "collect_successfully": {
+        "message": "Tallennettu kokoelmaan"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

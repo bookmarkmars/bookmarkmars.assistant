@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars assistent"
+    },
+    "extension_short_name": {
+        "message": "BM assistent"
+    },
+    "extension_version": {
+        "message": "Versioon V"
+    },
+    "extension_new_version": {
+        "message": "Uus versioon V"
+    },
+    "extension_need_upgrade": {
+        "message": "Uus versioon on saadaval"
+    },
+    "extension_upgrade_address": {
+        "message": "Värskenduse aadress"
+    },
+    "extension_upgrade": {
+        "message": "Uus"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Privaatsustingimused"
+    },
+    "extension_ball_reset": {
+        "message": "Lähtesta kutsumispall"
+    },
+    "extension_ball_not_open": {
+        "message": "Kutsumispall ei ole sisse lülitatud. Minge sätetesse ja lülitage see sisse"
+    },
+    "extension_desc": {
+        "message": "Mitmeotstarbeline brauseri järjehoidjate haldamise tööriist: kohalik ja kaugotsing, käsitsi ja automaatne sünkroonimine, järjehoidjate eksport ja import, haldusliidese sätted, järjehoidjate lisamine, kustutamine ja muutmine, uue vahelehe kujundamine ning muud funktsioonid"
+    },
+    "extension_last_update": {
+        "message": "Viimati uuendatud {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Peida kutsumispall ajutiselt"
+    },
+    "header_bookmarks": {
+        "message": "Järjehoidjad"
+    },
+    "header_toolbox_official": {
+        "message": "Ametlik veeb"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Minu"
+    },
+    "header_toolbox_tool": {
+        "message": "Tööriistad"
+    },
+    "header_toolbox_setting": {
+        "message": "Sätted"
+    },
+    "header_search_box_local": {
+        "message": "Kohalik"
+    },
+    "header_search_box_server": {
+        "message": "Kaug"
+    },
+    "header_search_box_remote_search": {
+        "message": "Otsi kaugelt"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Otsi kohalikult, kokku {1} järjehoidjat"
+    },
+    "sidebar_search_no_results": {
+        "message": "Tulemusi pole"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Link on kopeeritud"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Tühi kaust"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Sageli kasutatud ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Muuda"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Teisalda"
+    },
+    "sidebar_opreate_add": {
+        "message": "Lisa"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Värskenda"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Järjehoidjaid pole"
+    },
+    "sidebar_filter": {
+        "message": "Filter"
+    },
+    "sidebar_filter_default": {
+        "message": "Vaikimisi"
+    },
+    "sidebar_filter_create": {
+        "message": "Loomisaeg"
+    },
+    "sidebar_filter_used": {
+        "message": "Viimane külastus"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Külastussagedus"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Kahanevalt"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Kasvavalt"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Vaikimisi"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Muuda järjehoidjat"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Muuda kataloogi"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Muuda eraldajat"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Kustuta järjehoidja"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Kustuta kataloog"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Kustuta eraldaja"
+    },
+    "contextmenu_copy": {
+        "message": "Kopeeri link"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Lisa järjehoidja"
+    },
+    "contextmenu_add_pin": {
+        "message": "Lisa sageli kasutatavate hulka"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Eemalda sageli kasutatavate hulgast"
+    },
+    "contextmenu_add": {
+        "message": "Lisa {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Ava BookmarkMars assistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Sule BookmarkMars assistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Ava või sule assistent"
+    },
+    "contextmenu_add_website": {
+        "message": "Lisa leht lemmikutesse"
+    },
+    "contextmenu_add_folder": {
+        "message": "Lisa lemmikute kaust"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Muuda lemmikute kausta"
+    },
+    "overlay_bookmark_title": {
+        "message": "Pealkiri"
+    },
+    "overlay_bookmark_url": {
+        "message": "Link"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Muu teave"
+    },
+    "overlay_cancel": {
+        "message": "Tühista"
+    },
+    "overlay_close": {
+        "message": "Sule"
+    },
+    "overlay_save": {
+        "message": "Salvesta"
+    },
+    "overlay_delete": {
+        "message": "Kustuta"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Kas soovite tõesti avada kõik {1} järjehoidjat, sealhulgas valitud kausta alamkaustade järjehoidjad?"
+    },
+    "overlay_open_children": {
+        "message": "Ava kõik"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Kas soovite tõesti avada kõik {1} alamkaustade järjehoidjat?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Peida külgribalt"
+    },
+    "overlay_label_bookmark": {
+        "message": "Järjehoidja"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Pange tähele: mõned lingid võivad meile tuua komisjonitasu"
+    },
+    "overlay_label_dir": {
+        "message": "Kataloog"
+    },
+    "overlay_label_separator": {
+        "message": "Eraldaja"
+    },
+    "overlay_add_position": {
+        "message": "Asukoht"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Lisa algusesse"
+    },
+    "overlay_add_position_append": {
+        "message": "Lisa lõppu"
+    },
+    "overlay_delete_selected": {
+        "message": "Kustuta valitud kirjed"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Kas soovite tõesti valitud kirjed kustutada? Kustutatakse ka kõik valitud kaustade alamkaustade järjehoidjad."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Brauser {1} toetab ainult lugemisrežiimi. Saate salvestada klahvidega Ctrl+D"
+    },
+    "overlay_collect": {
+        "message": "Lemmik"
+    },
+    "overlay_collect_title": {
+        "message": "Lehe pealkiri"
+    },
+    "overlay_collect_url": {
+        "message": "Link"
+    },
+    "overlay_collect_folder": {
+        "message": "Valige lemmikute kaust"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Lisa lemmikute kaust"
+    },
+    "overlay_collect_confirm": {
+        "message": "Kinnita"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Muuda"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Lemmikute kausta nimi"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Lemmikute kausta kirjeldus"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Avalik (kõigile nähtav)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Privaatne (nähtav ainult mulle)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Valmis"
+    },
+    "overlay_add_folder_return": {
+        "message": "Tagasi"
+    },
+    "onboarding_title": {
+        "message": "Külgpaneel"
+    },
+    "onboarding_declaration": {
+        "message": "*Märkus: see laiendus sisaldab partnerluslinke. Nende klõpsamine võib meile tuua komisjonitasu"
+    },
+    "onboarding_headline": {
+        "message": "Tere tulemast BookmarkMars assistenti"
+    },
+    "onboarding_config_size": {
+        "message": "Seadistage kutsumispalli suurus"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Sea uus vaheleht"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Soovitame lubada — uus vaheleht on ilusam"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Ära luba"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Luba"
+    },
+    "onboarding_auth_or": {
+        "message": "või"
+    },
+    "onboarding_size_tip": {
+        "message": "Valige kutsumispalli suurus"
+    },
+    "onboarding_finished": {
+        "message": "Alusta"
+    },
+    "onboarding_moon": {
+        "message": "Maagiline kuuvalgus"
+    },
+    "onboarding_water": {
+        "message": "Õrnad lained"
+    },
+    "onboarding_sun": {
+        "message": "Hommikune valgus"
+    },
+    "onboarding_desc": {
+        "message": "Avage järjehoidjad brauseri vasakust servast."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Avamiseks viige hiir vasakule servale"
+    },
+    "panel_guide_right": {
+        "message": "Viige hiir paremale servale ja klõpsake, et avada järjehoidjad."
+    },
+    "panel_guide_left": {
+        "message": "Viige hiir vasakule servale ja klõpsake, et avada järjehoidjad."
+    },
+    "panel_guide_from": {
+        "message": "Kohast {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Klõpsake nuppu <strong>„Säilita muudatused“</strong>, et kasutada uut vahelehte."
+    },
+    "manage_title": {
+        "message": "Haldus"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Teil on salvestamata sisu. Kas soovite tõesti lahkuda?"
+    },
+    "manage_menu_setting": {
+        "message": "Sätted"
+    },
+    "manage_need_login": {
+        "message": "See funktsioon nõuab sisselogimist. Klõpsake, et sisse logida"
+    },
+    "manage_menu_tool": {
+        "message": "Tööriistad"
+    },
+    "manage_menu_ucenter": {
+        "message": "Minu"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Põhiteave"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Pluginakeskus"
+    },
+    "manage_menu_about": {
+        "message": "Teave"
+    },
+    "manage_menu_about_intro": {
+        "message": "Sissejuhatus"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Privaatsus"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Ava"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Väike pall {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Valige kutsumispalli stiil, mis teile meeldib"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Keskmine pall {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Suur pall {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Soovitame seada kutsumispalli väiksemaks kui 60px ja lohistada selle lehe nurka, et te seda veebilehti külastades kogemata ei puudutaks"
+    },
+    "manage_menu_setting_function": {
+        "message": "Funktsioonid"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Andmete sünkroonimine"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Lihtsad funktsioonid"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Järjehoidjate sünkroonimine saadab teie järjehoidjad meie serveritesse. Me ei muuda ega avalda neid. Palun võtke seda teadmiseks"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Eelised: kasutajad, kes ei ole VIP, saavad iga {1} päeva järel sünkroonida {2} korda ja säilitada kuni {3} uusimat koopiat. VIP-liikmetel pole kordade piirangut ja nad saavad säilitada {4} koopiat"
+    },
+    "manage_tool_backup_right": {
+        "message": "Eeliste kirjeldus"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Funktsiooni luba"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Käsitsi järjehoidjate sünkroonimine"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Klõpsake sünkroonimiseks"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Automaatne järjehoidjate sünkroonimine"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Sünkroonimise tulemus"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Ebaõnnestus"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "See funktsioon on saadaval ainult VIP-liikmetele"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Te pole sisse logitud. Palun logige esmalt sisse"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automaatne sünkroonimine nõuab funktsiooni luba"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars assistent: te ei ole automaatset järjehoidjate sünkroonimist sisse lülitanud. Turvalisuse huvides soovitame selle sisse lülitada!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automaatne sünkroonimine toetab ainult vähem kui {1} järjehoidjat. Sünkroonige käsitsi"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Selle toimingu jaoks on vaja teie funktsiooni luba"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Järjehoidjate eksportimine"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Järjehoidjate üleslaadimine"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Sünkroonitavate järjehoidjate suurim maht on {1}M"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Järjehoidjad on edukalt sünkroonitud"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Järjehoidjate sünkroonimine ebaõnnestus"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Linkide kontroll"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import ja eksport"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Teave"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Minu järjehoidjad"
+    },
+    "manage_setting_ball_style": {
+        "message": "Kutsumispalli stiil"
+    },
+    "manage_setting_ball_size": {
+        "message": "Kutsumispalli suurus"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Valige avamisviis"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Kõik viisid"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Ava kutsumispalliga"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Ava kutsumispaneeliga"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Vaikimisi avaneb külgpaneel. Vajaduse korral saate kutsumispalli siin sisse lülitada."
+    },
+    "manage_setting_panel_width": {
+        "message": "Kutsumispaneeli laiuse seadistus"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Siin saate valida teile sobiva kutsumispaneeli laiuse, et assistenti oleks mugavam avada"
+    },
+    "manage_setting_style": {
+        "message": "Stiil"
+    },
+    "manage_setting_style_default": {
+        "message": "Vaikimisi"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klassikaline"
+    },
+    "manage_setting_style_young": {
+        "message": "Värske"
+    },
+    "manage_setting_style_happy": {
+        "message": "Pidulik"
+    },
+    "manage_setting_linkaction": {
+        "message": "Järjehoidjate avamine"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Praegune leht"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Uus vaheleht"
+    },
+    "manage_setting_font_family": {
+        "message": "Fondi sätted"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Vaikimisi"
+    },
+    "manage_save": {
+        "message": "Salvesta muudatused"
+    },
+    "manage_saved_message": {
+        "message": "Muudatused on edukalt salvestatud"
+    },
+    "manage_recovery": {
+        "message": "Taasta vaikeväärtused"
+    },
+    "manage_restore_confirm": {
+        "message": "Kas taastada vaikesätted?"
+    },
+    "manage_restored_message": {
+        "message": "Sätted on edukalt taastatud"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Vali kõik"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Pööra valik ümber"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Teil on üle {1} järjehoidja. Kuvatakse ainult kataloogid ja see võib tööd aeglustada"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Värskenda järjehoidjate puud"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Impordi järjehoidjad"
+    },
+    "manage_tool_export": {
+        "message": "Ekspordi järjehoidjad"
+    },
+    "manage_check_powerful": {
+        "message": "Universaalne kontroll"
+    },
+    "manage_check_powerful_desc": {
+        "message": "BookmarkMarsi veebiversiooni sirvides kontrollib assistent ette kõik katkised lingid, et te ei klõpsaks kehtetul sisul. Süsteem on optimeeritud ega kuluta märkimisväärselt jõudlust ega ribalaiust"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Kõik minu järjehoidjate kaustad"
+    },
+    "manage_check_directions": {
+        "message": "Klõpsake kausta, et seda kontrollida"
+    },
+    "manage_check_modal_name": {
+        "message": "Kontroll-{1}/võrdlustulemused"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Ümbersuunamine"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Katki"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Duplikaat"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Tühi kataloog"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Kokku kontrollitud {1} järjehoidjat"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Uuenda valitud"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Eemalda valitud"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Tulemusi pole"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars assistendi sünkroonimine"
+    },
+    "manage_setting_newtab": {
+        "message": "Kujundatud leht (soovitame lubada)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Luba"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Ära luba"
+    },
+    "manage_switch_close_tag": {
+        "message": "Lülita välja"
+    },
+    "manage_switch_open_tag": {
+        "message": "Lülita sisse"
+    },
+    "manage_setting_language": {
+        "message": "Keel"
+    },
+    "manage_language_default": {
+        "message": "Järgi brauserit"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Külastusajaloo pilvevarukoopia"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Peate sellest funktsioonist täielikult aru saama. Pärast sisselülitamist varundatakse teie külastusajalugu pilve. Neid andmeid ei avaldata. Otsustage ise, kas lubate seda"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "BookmarkMarsi kohta"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars on brauseri järjehoidjate jagamise platvorm. Järjehoidjatesse kogutakse tavaliselt veebisaidid, mida keegi peab kasulikuks, ja need sorditakse kategooriatesse. Selle mõtte järgi võivad ka teie järjehoidjad olla teistele kasulikud. Kas kogukond need omaks võtab, on endiselt julge katse."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars assistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Võimas järjehoidjate haldus, sealhulgas lisamine, kustutamine ja muutmine"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Võimas kohalike järjehoidjate otsing"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Võimas järjehoidjate sünkroonimine, et te neid ei kaotaks"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Võimas järjehoidjate eksport ja jagamine, mida saab kasutada koos veebisaidiga"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Võimas linkide kontroll, mis tuvastab kehtetud lingid ette"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Keelatud võrguplatvormide avalik nimekiri"
+    },
+    "search_context_menus_title": {
+        "message": "Järjehoidjate otsing"
+    },
+    "user_vip_type1": {
+        "message": "Kõrgema taseme VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super eluaegne VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Klõpsake VIP-liikmesuse aktiveerimiseks"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Klõpsake VIP-liikmesuse pikendamiseks"
+    },
+    "not_found_title": {
+        "message": "404 Ei leitud"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMarsi ei saa sellel lehel kasutada"
+    },
+    "not_found_fallback_desc": {
+        "message": "Selle põhjuseks võivad olla brauseri enda õiguste piirangud või see, et osa lehe sisust on lisatud musta nimekirja"
+    },
+    "more_link": {
+        "message": "Klõpsake, et rohkem teada saada"
+    },
+    "friendly_suggestion": {
+        "message": "Soovitame tungivalt klõpsata ja lubada BookmarkMarsi kujundatud leht"
+    },
+    "ucenter_not_login_desc": {
+        "message": "Te pole sisse logitud, seega ei saa isikuandmeid kuvada"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Klõpsake, et sisse logida"
+    },
+    "ucenter_motto_today": {
+        "message": "Kõik, mida ütled, on õige — kes ütleks, et eksid"
+    },
+    "ucenter_welcome": {
+        "message": "Tere tulemast BookmarkMars assistenti"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Registreerimise kestus"
+    },
+    "subscribe_title": {
+        "message": "Avage BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ on ainult tellijatele mõeldud funktsioon."
+    },
+    "subscribe_desc": {
+        "message": "Pärast tellimist saate kasutada kõiki Pro funktsioone:"
+    },
+    "subscribe_view_plans": {
+        "message": "Vaata tellimuspakette"
+    },
+    "subscribe_later": {
+        "message": "Praegu pole vaja"
+    },
+    "subscribe_f_sync": {
+        "message": "Pilvesünkroonimine"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Rohkem pilvevarukoopiaid"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automaatne sünkroonimine"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Kohandatud tapeet"
+    },
+    "subscribe_f_convert": {
+        "message": "Failide teisendamine"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Linkide kontroll"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Ekspordi HTML-ina"
+    },
+    "subscription_days_left": {
+        "message": "Jäänud on {1} päeva"
+    },
+    "subscription_free_desc": {
+        "message": "Avage pilvesünkroonimine, automaatne sünkroonimine, linkide kontroll ja muud funktsioonid."
+    },
+    "subscription_renew": {
+        "message": "Pikenda"
+    },
+    "subscribe_required": {
+        "message": "See on ainult tellijatele mõeldud funktsioon. Pärast tellimist saate seda kasutada."
+    },
+    "subscribe_button": {
+        "message": "Telli kohe"
+    },
+    "subscription_manage": {
+        "message": "Halda tellimust"
+    },
+    "ucenter_subscription": {
+        "message": "Tellimuse olek"
+    },
+    "subscription_free": {
+        "message": "Tasuta versioon"
+    },
+    "subscription_until": {
+        "message": "Tellitud, kehtib kuni {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Eluaegne tellimus"
+    },
+    "subscription_all_free": {
+        "message": "Praegu on kõik funktsioonid tasuta avatud"
+    },
+    "ucenter_account_type": {
+        "message": "Konto tüüp"
+    },
+    "ucenter_open_vip": {
+        "message": "Klõpsake VIP-i aktiveerimiseks ja eelistest rõõmu tundmiseks"
+    },
+    "ucenter_greeting": {
+        "message": "Tere, "
+    },
+    "ucenter_logout": {
+        "message": "Logi välja"
+    },
+    "network_error": {
+        "message": "Võrk ei tööta või serveris on tõrge"
+    },
+    "not_login_notice": {
+        "message": "Pole sisse logitud"
+    },
+    "backup_success_notice": {
+        "message": "Assistent: järjehoidjad on automaatselt sünkroonitud"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Otseteed on pilvest taastatud"
+    },
+    "new_tab_memo_title": {
+        "message": "Märkmed"
+    },
+    "new_tab_memo_hint": {
+        "message": "Klõpsake real, et muuta · Salvestatakse automaatselt"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Kiire märge…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Tänane mõte…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Vaata hiljem…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Ära unusta…"
+    },
+    "new_tab_convert_title": {
+        "message": "Failide teisendamine"
+    },
+    "new_tab_convert_one": {
+        "message": "Üks fail korraga, mitte üle 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Saate korraga valida mitu pilti. Valiku järjekord on PDF-i lehekülgede järjekord."
+    },
+    "new_tab_convert_choose": {
+        "message": "Vali fail"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Vali pildid"
+    },
+    "new_tab_convert_start": {
+        "message": "Alusta teisendamist"
+    },
+    "new_tab_convert_working": {
+        "message": "Teisendamine…"
+    },
+    "new_tab_convert_download": {
+        "message": "Laadi alla"
+    },
+    "new_tab_convert_login": {
+        "message": "Palun logige esmalt sisse ja seejärel teisendage failid."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Logi sisse"
+    },
+    "new_tab_convert_limit": {
+        "message": "Tänased teisendused on otsas. ({1} korda päevas)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Teisendamine ebaõnnestus"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Üks fail ei tohi olla suurem kui 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Korraga saab teisendada kuni 50 pilti."
+    },
+    "new_tab_convert_empty": {
+        "message": "Palun valige esmalt fail."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "See fail ei sobi valitud teisendusega."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Pildid"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Andmed"
+    },
+    "new_tab_convert_pick": {
+        "message": "Valige teisenduse liik"
+    },
+    "new_tab_tools_title": {
+        "message": "Tööriistad"
+    },
+    "new_tab_tools_organize": {
+        "message": "Korralda tööriistad"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Korralda tööriistad"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Lohistage järjestamiseks · × eemaldab · all saab lisada · sulgege, et rakenduks"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Lisa kataloogist"
+    },
+    "new_tab_tools_remove": {
+        "message": "Eemalda"
+    },
+    "new_tab_tools_empty": {
+        "message": "Tööriistu veel pole"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Puudutage Korralda, et lisada"
+    },
+    "new_tab_category_pin": {
+        "message": "Kinnita üles"
+    },
+    "new_tab_folder_tip": {
+        "message": "Klõpsake avamiseks · puudutage „Korralda“, et muuta"
+    },
+    "new_tab_folder_edit": {
+        "message": "Muuda otseteid"
+    },
+    "new_tab_folder_organize": {
+        "message": "Korralda"
+    },
+    "new_tab_folder_done": {
+        "message": "Valmis"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Lohistage järjestamiseks · × viib avalehele tagasi · all saab lisada · sulgege, et rakenduks"
+    },
+    "new_tab_folder_name": {
+        "message": "Kausta nimi"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Kausta nimi"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Uus kaust"
+    },
+    "new_tab_folder_add": {
+        "message": "Lisa"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Lisa sellelt lehelt"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Või lisage kohandatud link"
+    },
+    "new_tab_folder_pick": {
+        "message": "Valige otsetee…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Vii avalehele tagasi"
+    },
+    "new_tab_add_folder": {
+        "message": "Lisa kaust"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Lohistage otsetee kaustareale, et see sisse panna. Võite ka avalehel kausta avada ja puudutada „Korralda“."
+    },
+    "new_tab_title": {
+        "message": "BookmarkMarsi uus vaheleht"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Tere hommikust — valmis avastama"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Tere päevast — jääge uudishimulikuks"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Tere õhtust — leidke see, mis on oluline"
+    },
+    "new_tab_greeting_night": {
+        "message": "On hilja — sirvige rahulikult"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Kohandatud otsing"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Brauseri vaikimisi"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Kõnet tuvastatakse"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Häälotsingut ei toetata"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Sisestage midagi..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Järjehoidjad"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Otsingu sätted"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Otsing"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Järjehoidjad"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "Ajalugu"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Nimi"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Avaleht"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Päringu link"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Ainult VIP-kasutajad saavad tapeeti vahetada"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Seda funktsiooni saab kasutada alles pärast sisselogimist"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Otseteede muutmine"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Lohistage reale, et see koht hõivata; algne rida liigub ühe koha võrra tahapoole."
+    },
+    "new_tab_setting": {
+        "message": "Sätted"
+    },
+    "new_tab_link_edit": {
+        "message": "Muuda otseteid"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Vaheta tausta"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Laadi taust üles"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Lisa kohandatud"
+    },
+    "new_tab_navigation_title": {
+        "message": "Nimi"
+    },
+    "new_tab_navigation_url": {
+        "message": "Link"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Lisa"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Kasutamiseks logige esmalt sisse"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Nimi ei tohi olla tühi ja võib olla kuni {1} tähemärki"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Kirjeldus võib olla kuni {1} tähemärki"
+    },
+    "collect_create_folder_first": {
+        "message": "Looge esmalt vähemalt üks lemmikute kaust"
+    },
+    "collect_choose_folder_please": {
+        "message": "Valige lemmikute kaust"
+    },
+    "collect_successfully": {
+        "message": "Lemmikutesse lisatud"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

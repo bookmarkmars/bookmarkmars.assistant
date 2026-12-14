@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars Asistent"
+    },
+    "extension_short_name": {
+        "message": "BM Asistent"
+    },
+    "extension_version": {
+        "message": "Verzia V"
+    },
+    "extension_new_version": {
+        "message": "Nová verzia V"
+    },
+    "extension_need_upgrade": {
+        "message": "Nová verzia"
+    },
+    "extension_upgrade_address": {
+        "message": "Adresa aktualizácie"
+    },
+    "extension_upgrade": {
+        "message": "Nové"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "Podmienky ochrany súkromia"
+    },
+    "extension_ball_reset": {
+        "message": "Obnoviť polohu vyvolávacej gule"
+    },
+    "extension_ball_not_open": {
+        "message": "Vyvolávacia guľa nie je zapnutá. Zapnite ju v nastaveniach."
+    },
+    "extension_desc": {
+        "message": "Viacúčelový nástroj na správu záložiek v prehliadači: lokálne a vzdialené vyhľadávanie, ručná a automatická synchronizácia, export a import záložiek, nastavenia správy, pridávanie, odstraňovanie a úprava záložiek, skrášlenie novej karty a ďalšie funkcie."
+    },
+    "extension_last_update": {
+        "message": "Naposledy aktualizované {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "Dočasne skryť vyvolávaciu guľu"
+    },
+    "header_bookmarks": {
+        "message": "Záložky"
+    },
+    "header_toolbox_official": {
+        "message": "Oficiálna stránka"
+    },
+    "header_toolbox_ucenter": {
+        "message": "Moje"
+    },
+    "header_toolbox_tool": {
+        "message": "Nástroje"
+    },
+    "header_toolbox_setting": {
+        "message": "Nastavenia"
+    },
+    "header_search_box_local": {
+        "message": "Lokálne"
+    },
+    "header_search_box_server": {
+        "message": "Vzdialené"
+    },
+    "header_search_box_remote_search": {
+        "message": "Hľadať vzdialene"
+    },
+    "sidebar_search_placeholder": {
+        "message": "Hľadať v {1} lokálnych záložkách"
+    },
+    "sidebar_search_no_results": {
+        "message": "Žiadne výsledky"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "Odkaz bol skopírovaný"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "Prázdny priečinok"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "Často používané ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "Upraviť"
+    },
+    "sidebar_opreate_drag": {
+        "message": "Presunúť"
+    },
+    "sidebar_opreate_add": {
+        "message": "Pridať"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "Obnoviť"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "Žiadne záložky"
+    },
+    "sidebar_filter": {
+        "message": "Filter"
+    },
+    "sidebar_filter_default": {
+        "message": "Predvolené"
+    },
+    "sidebar_filter_create": {
+        "message": "Čas vytvorenia"
+    },
+    "sidebar_filter_used": {
+        "message": "Posledná návšteva"
+    },
+    "sidebar_filter_frequency": {
+        "message": "Frekvencia návštev"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "Zostupne"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "Vzostupne"
+    },
+    "sidebar_filter_order_default": {
+        "message": "Predvolené"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "Upraviť záložku"
+    },
+    "contextmenu_edit_dir": {
+        "message": "Upraviť adresár"
+    },
+    "contextmenu_edit_separator": {
+        "message": "Upraviť oddeľovač"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "Odstrániť záložku"
+    },
+    "contextmenu_delete_dir": {
+        "message": "Odstrániť adresár"
+    },
+    "contextmenu_delete_separator": {
+        "message": "Odstrániť oddeľovač"
+    },
+    "contextmenu_copy": {
+        "message": "Kopírovať odkaz"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "Pridať záložku"
+    },
+    "contextmenu_add_pin": {
+        "message": "Pridať medzi často používané"
+    },
+    "contextmenu_add_unpin": {
+        "message": "Odstrániť z často používaných"
+    },
+    "contextmenu_add": {
+        "message": "Pridať {1}"
+    },
+    "contextmenu_open_helper": {
+        "message": "Otvoriť BookmarkMars Asistent"
+    },
+    "contextmenu_close_helper": {
+        "message": "Zavrieť BookmarkMars Asistent"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "Otvoriť alebo zavrieť asistenta"
+    },
+    "contextmenu_add_website": {
+        "message": "Uložiť stránku"
+    },
+    "contextmenu_add_folder": {
+        "message": "Pridať zbierku"
+    },
+    "contextmenu_edit_folder": {
+        "message": "Upraviť zbierku"
+    },
+    "overlay_bookmark_title": {
+        "message": "Názov"
+    },
+    "overlay_bookmark_url": {
+        "message": "Odkaz"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "Ďalšie informácie"
+    },
+    "overlay_cancel": {
+        "message": "Zrušiť"
+    },
+    "overlay_close": {
+        "message": "Zavrieť"
+    },
+    "overlay_save": {
+        "message": "Uložiť"
+    },
+    "overlay_delete": {
+        "message": "Odstrániť"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "Naozaj chcete otvoriť všetkých {1} záložiek vrátane záložiek v podpriečinkoch vybraného priečinka?"
+    },
+    "overlay_open_children": {
+        "message": "Otvoriť všetko"
+    },
+    "overlay_confirm_open_children": {
+        "message": "Naozaj chcete otvoriť všetkých {1} záložiek v podpriečinkoch?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "Skryť z bočného panela"
+    },
+    "overlay_label_bookmark": {
+        "message": "Záložka"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*Vezmite na vedomie: niektoré odkazy nám môžu priniesť províziu."
+    },
+    "overlay_label_dir": {
+        "message": "Adresár"
+    },
+    "overlay_label_separator": {
+        "message": "Oddeľovač"
+    },
+    "overlay_add_position": {
+        "message": "Pozícia"
+    },
+    "overlay_add_position_prepend": {
+        "message": "Vložiť na začiatok"
+    },
+    "overlay_add_position_append": {
+        "message": "Vložiť na koniec"
+    },
+    "overlay_delete_selected": {
+        "message": "Odstrániť vybrané položky"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "Naozaj chcete odstrániť vybrané položky? Odstránia sa aj všetky záložky v podpriečinkoch vybraných priečinkov."
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "Prehliadač {1} podporuje iba režim len na čítanie. Môžete uložiť stlačením Ctrl+D."
+    },
+    "overlay_collect": {
+        "message": "Uložiť"
+    },
+    "overlay_collect_title": {
+        "message": "Názov stránky"
+    },
+    "overlay_collect_url": {
+        "message": "Odkaz"
+    },
+    "overlay_collect_folder": {
+        "message": "Vyberte zbierku"
+    },
+    "overlay_add_collect_folder": {
+        "message": "Pridať zbierku"
+    },
+    "overlay_collect_confirm": {
+        "message": "Potvrdiť"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "Upraviť"
+    },
+    "overlay_collect_folder_title": {
+        "message": "Názov zbierky"
+    },
+    "overlay_collect_folder_description": {
+        "message": "Popis zbierky"
+    },
+    "overlay_collect_folder_public": {
+        "message": "Verejná (viditeľná pre všetkých)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "Súkromná (viditeľná len pre vás)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "Hotovo"
+    },
+    "overlay_add_folder_return": {
+        "message": "Späť"
+    },
+    "onboarding_title": {
+        "message": "Bočný panel"
+    },
+    "onboarding_declaration": {
+        "message": "*Vyhlásenie: toto rozšírenie obsahuje partnerské odkazy. Ich kliknutie nám môže priniesť províziu."
+    },
+    "onboarding_headline": {
+        "message": "Vitajte v BookmarkMars Asistent"
+    },
+    "onboarding_config_size": {
+        "message": "Nastavenie veľkosti vyvolávacej gule"
+    },
+    "onboarding_auth_newtab": {
+        "message": "Nastaviť novú kartu"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "Odporúčame povoliť. Nová karta bude krajšia."
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "Nepovoliť"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "Povoliť"
+    },
+    "onboarding_auth_or": {
+        "message": "alebo"
+    },
+    "onboarding_size_tip": {
+        "message": "Vyberte veľkosť vyvolávacej gule"
+    },
+    "onboarding_finished": {
+        "message": "Začať"
+    },
+    "onboarding_moon": {
+        "message": "Čarovný mesačný svit"
+    },
+    "onboarding_water": {
+        "message": "Jemné vlnky"
+    },
+    "onboarding_sun": {
+        "message": "Ranné slnko"
+    },
+    "onboarding_desc": {
+        "message": "Otvorte záložky z ľavého okraja prehliadača."
+    },
+    "onboarding_left_side_panel": {
+        "message": "Presuňte myš na ľavý okraj a otvorí sa"
+    },
+    "panel_guide_right": {
+        "message": "Presuňte myš na pravý okraj a kliknite, aby ste otvorili záložky."
+    },
+    "panel_guide_left": {
+        "message": "Presuňte myš na ľavý okraj a kliknite, aby ste otvorili záložky."
+    },
+    "panel_guide_from": {
+        "message": "Od {1}"
+    },
+    "onboarding_noneed_permission": {
+        "message": "Kliknite na <strong>Ponechať zmeny</strong>, aby ste mohli používať novú kartu."
+    },
+    "manage_title": {
+        "message": "Správa"
+    },
+    "manage_beforeunload_desc": {
+        "message": "Máte neuložený obsah. Naozaj chcete odísť?"
+    },
+    "manage_menu_setting": {
+        "message": "Nastavenia"
+    },
+    "manage_need_login": {
+        "message": "Táto funkcia vyžaduje prihlásenie. Kliknite a prihláste sa."
+    },
+    "manage_menu_tool": {
+        "message": "Nástroje"
+    },
+    "manage_menu_ucenter": {
+        "message": "Moje"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "Základné informácie"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "Centrum doplnkov"
+    },
+    "manage_menu_about": {
+        "message": "Informácie"
+    },
+    "manage_menu_about_intro": {
+        "message": "Úvod"
+    },
+    "manage_menu_about_privacy": {
+        "message": "Súkromie"
+    },
+    "manage_menu_setting_ball": {
+        "message": "Otvoriť"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "Malá guľa {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "Vyberte si štýl vyvolávacej gule, ktorý sa vám páči"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "Stredná guľa {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "Veľká guľa {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "Odporúčame nastaviť vyvolávaciu guľu pod 60px a potiahnuť ju do rohu stránky, aby ste sa jej pri prehliadaní náhodou nedotkli."
+    },
+    "manage_menu_setting_function": {
+        "message": "Funkcie"
+    },
+    "manage_menu_tool_backup": {
+        "message": "Synchronizácia údajov"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. Jednoduchá funkcia"
+    },
+    "manage_tool_backup_desc": {
+        "message": "Synchronizácia záložiek prenesie vaše záložky na naše servery. Nebudeme ich meniť ani zverejňovať. Berte to, prosím, na vedomie."
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "Výhody: používatelia bez VIP môžu každých {1} dní synchronizovať {2}-krát a ponechať si najviac {3} najnovších kópií. VIP členovia nemajú limit počtu a môžu si ponechať {4} kópií."
+    },
+    "manage_tool_backup_right": {
+        "message": "Popis výhod"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. Povolenie funkcie"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. Manuálna synchronizácia záložiek"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "Kliknite pre synchronizáciu"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. Automatická synchronizácia záložiek"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. Výsledok synchronizácie"
+    },
+    "manage_tool_backup_fail": {
+        "message": "Neúspech"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "Táto funkcia je len pre VIP členov"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "Nie ste prihlásený. Najprv sa prihláste."
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "Automatická synchronizácia vyžaduje povolenie"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars Asistent: automatická synchronizácia záložiek nie je zapnutá. Kvôli bezpečnosti odporúčame ju zapnúť!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "Automatická synchronizácia podporuje len menej ako {1} záložiek. Synchronizujte ručne."
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "Na túto akciu potrebujete povoliť funkciu."
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "Exportujú sa záložky"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "Nahrávajú sa záložky"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "Synchronizovať možno záložky do {1} MB"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "Záložky boli synchronizované"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "Synchronizácia záložiek zlyhala"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "Kontrola odkazov"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "Import a export"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "Informácie"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "Moje záložky"
+    },
+    "manage_setting_ball_style": {
+        "message": "Štýl vyvolávacej gule"
+    },
+    "manage_setting_ball_size": {
+        "message": "Veľkosť vyvolávacej gule"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "Vyberte spôsob otvorenia"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "Všetky spôsoby"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "Otvoriť vyvolávacou guľou"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "Otvoriť vyvolávacím panelom"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "Predvolene sa otvára bočný panel. V prípade potreby tu môžete zapnúť vyvolávaciu guľu."
+    },
+    "manage_setting_panel_width": {
+        "message": "Šírka vyvolávacieho panela"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "Tu si môžete vybrať vhodnú šírku vyvolávacieho panela, aby sa asistent ľahšie otváral."
+    },
+    "manage_setting_style": {
+        "message": "Štýl"
+    },
+    "manage_setting_style_default": {
+        "message": "Predvolený"
+    },
+    "manage_setting_style_classcial": {
+        "message": "Klasický"
+    },
+    "manage_setting_style_young": {
+        "message": "Svieži"
+    },
+    "manage_setting_style_happy": {
+        "message": "Slávnostný"
+    },
+    "manage_setting_linkaction": {
+        "message": "Otváranie záložky"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "Aktuálna stránka"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "Nová karta"
+    },
+    "manage_setting_font_family": {
+        "message": "Nastavenia písma"
+    },
+    "manage_setting_font_family_default": {
+        "message": "Predvolené"
+    },
+    "manage_save": {
+        "message": "Uložiť zmeny"
+    },
+    "manage_saved_message": {
+        "message": "Zmeny sa uložili"
+    },
+    "manage_recovery": {
+        "message": "Obnoviť predvolené"
+    },
+    "manage_restore_confirm": {
+        "message": "Naozaj chcete obnoviť predvolenú konfiguráciu?"
+    },
+    "manage_restored_message": {
+        "message": "Konfigurácia sa obnovila"
+    },
+    "manage_tool_iexport_all": {
+        "message": "Vybrať všetko"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "Obrátiť výber"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "Máte viac ako {1} záložiek. Zobrazia sa len adresáre a môže to spomaliť prácu."
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "Obnoviť strom záložiek"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "Importovať záložky"
+    },
+    "manage_tool_export": {
+        "message": "Exportovať záložky"
+    },
+    "manage_check_powerful": {
+        "message": "Univerzálna kontrola"
+    },
+    "manage_check_powerful_desc": {
+        "message": "Pri prehliadaní webovej verzie BookmarkMars asistent vopred skontroluje všetky nefunkčné odkazy, aby ste neklikli na neplatný obsah. Systém je optimalizovaný a nespotrebuje veľa výkonu ani šírky pásma."
+    },
+    "manage_check_all_bookmarks": {
+        "message": "Všetky moje priečinky so záložkami"
+    },
+    "manage_check_directions": {
+        "message": "Kliknite na priečinok pre kontrolu"
+    },
+    "manage_check_modal_name": {
+        "message": "Kontrola-{1}/Referenčné výsledky"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "Presmerovanie"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "Nefunkčné"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "Duplicitné"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "Prázdny adresár"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "Skontrolovaných {1} záložiek"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "Aktualizovať vybrané"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "Vymazať vybrané"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "Žiadne výsledky"
+    },
+    "manage_tool_backup_name": {
+        "message": "Synchronizácia BookmarkMars Asistent"
+    },
+    "manage_setting_newtab": {
+        "message": "Skrášlená stránka (odporúča sa povoliť)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "Povoliť"
+    },
+    "manage_setting_newtab_no": {
+        "message": "Nepovoliť"
+    },
+    "manage_switch_close_tag": {
+        "message": "Vypnuté"
+    },
+    "manage_switch_open_tag": {
+        "message": "Zapnuté"
+    },
+    "manage_setting_language": {
+        "message": "Jazyk"
+    },
+    "manage_language_default": {
+        "message": "Podľa prehliadača"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. Cloudová záloha histórie návštev"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "Tejto funkcii musíte dobre rozumieť. Po zapnutí sa história vašich návštev zálohuje do cloudu. Tieto údaje sa nezverejňujú. Sami rozhodnite, či to povolíte."
+    },
+    "about_bookmarkmars_intro": {
+        "message": "O BookmarkMars"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars je platforma na zdieľanie záložiek prehliadača. Záložky v prehliadači zvyčajne zhromažďujú stránky, ktoré každý považuje za užitočné, a triedia ich do kategórií. Podľa tejto myšlienky môžu byť vaše záložky užitočné aj pre iných. Či to ostatní prijmú, je stále odvážny pokus."
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars Asistent"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. Výkonná správa záložiek vrátane pridávania, odstraňovania a úprav"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. Výkonné vyhľadávanie, ktorým môžete hľadať lokálne záložky"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. Výkonná synchronizácia záložiek, aby ste o ne neprišli"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. Výkonný export a zdieľanie záložiek, ktoré možno používať spolu s webom"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. Výkonná kontrola odkazov, ktorá včas rozpozná neplatné odkazy"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "Zverejnenie zakázaných sieťových platforiem"
+    },
+    "search_context_menus_title": {
+        "message": "Vyhľadávanie záložiek"
+    },
+    "user_vip_type1": {
+        "message": "Prémiové VIP"
+    },
+    "user_vip_type2": {
+        "message": "Super doživotné VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "Kliknite a získajte VIP členstvo"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "Kliknite a obnovte VIP členstvo"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "BookmarkMars sa na tejto stránke nedá použiť"
+    },
+    "not_found_fallback_desc": {
+        "message": "Môže to byť spôsobené vlastnými obmedzeniami povolení prehliadača alebo tým, že časť obsahu stránky je na čiernej listine."
+    },
+    "more_link": {
+        "message": "Kliknite a dozviete sa viac"
+    },
+    "friendly_suggestion": {
+        "message": "Dôrazne odporúčame povoliť skrášlenú stránku BookmarkMars."
+    },
+    "ucenter_not_login_desc": {
+        "message": "Nie ste prihlásený, preto nie je možné zobraziť osobné údaje."
+    },
+    "ucenter_click_me_to_login": {
+        "message": "Kliknite a prihláste sa"
+    },
+    "ucenter_motto_today": {
+        "message": "Všetko, čo povieš, je správne — kto by ťa nechal mýliť sa?"
+    },
+    "ucenter_welcome": {
+        "message": "Vitajte v BookmarkMars Asistent"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "Dĺžka registrácie"
+    },
+    "subscribe_title": {
+        "message": "Odomknite BookmarkMars Pro"
+    },
+    "subscribe_locked": {
+        "message": "„{1}“ je funkcia len pre predplatiteľov."
+    },
+    "subscribe_desc": {
+        "message": "Po predplatnom máte všetky funkcie Pro:"
+    },
+    "subscribe_view_plans": {
+        "message": "Zobraziť plány predplatného"
+    },
+    "subscribe_later": {
+        "message": "Teraz nie"
+    },
+    "subscribe_f_sync": {
+        "message": "Cloudová synchronizácia"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "Viac cloudových záloh"
+    },
+    "subscribe_f_autoSync": {
+        "message": "Automatická synchronizácia"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "Vlastná tapeta"
+    },
+    "subscribe_f_convert": {
+        "message": "Konverzia súborov"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "Kontrola odkazov"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "Exportovať ako HTML"
+    },
+    "subscription_days_left": {
+        "message": "Zostáva {1} dní"
+    },
+    "subscription_free_desc": {
+        "message": "Odomknite cloudovú synchronizáciu, automatickú synchronizáciu, kontrolu odkazov a ďalšie."
+    },
+    "subscription_renew": {
+        "message": "Obnoviť"
+    },
+    "subscribe_required": {
+        "message": "Toto je funkcia len pre predplatiteľov. Predplaťte si ju a môžete ju používať."
+    },
+    "subscribe_button": {
+        "message": "Predplatiť teraz"
+    },
+    "subscription_manage": {
+        "message": "Spravovať predplatné"
+    },
+    "ucenter_subscription": {
+        "message": "Stav predplatného"
+    },
+    "subscription_free": {
+        "message": "Bezplatná verzia"
+    },
+    "subscription_until": {
+        "message": "Predplatené, platné do {1}"
+    },
+    "subscription_lifetime": {
+        "message": "Doživotné predplatné"
+    },
+    "subscription_all_free": {
+        "message": "Momentálne sú všetky funkcie zadarmo"
+    },
+    "ucenter_account_type": {
+        "message": "Typ účtu"
+    },
+    "ucenter_open_vip": {
+        "message": "Kliknite a získajte VIP a výhody"
+    },
+    "ucenter_greeting": {
+        "message": "Ahoj, "
+    },
+    "ucenter_logout": {
+        "message": "Odhlásiť sa"
+    },
+    "network_error": {
+        "message": "Sieť nefunguje alebo server má poruchu"
+    },
+    "not_login_notice": {
+        "message": "Neprihlásený"
+    },
+    "backup_success_notice": {
+        "message": "Asistent: záložky sa automaticky synchronizovali"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "Skratky boli obnovené z cloudu"
+    },
+    "new_tab_memo_title": {
+        "message": "Poznámky"
+    },
+    "new_tab_memo_hint": {
+        "message": "Kliknite na riadok a upravte · ukladá sa automaticky"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "Poznač si…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "Dnešná myšlienka…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "Pozrieť neskôr…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "Nezabudni…"
+    },
+    "new_tab_convert_title": {
+        "message": "Konverzia súborov"
+    },
+    "new_tab_convert_one": {
+        "message": "Vždy jeden súbor, najviac 10 MB."
+    },
+    "new_tab_convert_images": {
+        "message": "Môžete vybrať viac obrázkov naraz. Poradie výberu je poradie strán v PDF."
+    },
+    "new_tab_convert_choose": {
+        "message": "Vybrať súbor"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "Vybrať obrázky"
+    },
+    "new_tab_convert_start": {
+        "message": "Spustiť konverziu"
+    },
+    "new_tab_convert_working": {
+        "message": "Konvertuje sa…"
+    },
+    "new_tab_convert_download": {
+        "message": "Stiahnuť"
+    },
+    "new_tab_convert_login": {
+        "message": "Najprv sa prihláste a potom konvertujte súbory."
+    },
+    "new_tab_convert_sign_in": {
+        "message": "Prihlásiť sa"
+    },
+    "new_tab_convert_limit": {
+        "message": "Dnešné konverzie sú vyčerpané. ({1}-krát za deň)"
+    },
+    "new_tab_convert_failed": {
+        "message": "Konverzia zlyhala"
+    },
+    "new_tab_convert_too_big": {
+        "message": "Jeden súbor nesmie presiahnuť 10 MB."
+    },
+    "new_tab_convert_too_many": {
+        "message": "Naraz môžete konvertovať najviac 50 obrázkov."
+    },
+    "new_tab_convert_empty": {
+        "message": "Najprv vyberte súbor."
+    },
+    "new_tab_convert_mismatch": {
+        "message": "Tento súbor nezodpovedá zvolenej konverzii."
+    },
+    "new_tab_convert_cat_image": {
+        "message": "Obrázky"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "Údaje"
+    },
+    "new_tab_convert_pick": {
+        "message": "Vyberte konverziu"
+    },
+    "new_tab_tools_title": {
+        "message": "Nástroje"
+    },
+    "new_tab_tools_organize": {
+        "message": "Usporiadať nástroje"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "Usporiadať nástroje"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "Potiahnutím zoraďte · × odstráni · pridajte nižšie · zatvorením sa uplatní"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "Pridať z katalógu"
+    },
+    "new_tab_tools_remove": {
+        "message": "Odstrániť"
+    },
+    "new_tab_tools_empty": {
+        "message": "Zatiaľ žiadne nástroje"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "Kliknite na Usporiadať a pridajte"
+    },
+    "new_tab_category_pin": {
+        "message": "Pripnúť navrch"
+    },
+    "new_tab_folder_tip": {
+        "message": "Kliknutím otvoríte · kliknite na Usporiadať a upravíte"
+    },
+    "new_tab_folder_edit": {
+        "message": "Upraviť skratky"
+    },
+    "new_tab_folder_organize": {
+        "message": "Usporiadať"
+    },
+    "new_tab_folder_done": {
+        "message": "Hotovo"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "Potiahnutím zoraďte · × späť na domovskú stránku · pridajte nižšie · zatvorením sa uplatní"
+    },
+    "new_tab_folder_name": {
+        "message": "Názov priečinka"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "Názov priečinka"
+    },
+    "new_tab_folder_default_name": {
+        "message": "Nový priečinok"
+    },
+    "new_tab_folder_add": {
+        "message": "Pridať"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "Pridať z tejto stránky"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "Alebo pridajte vlastný odkaz"
+    },
+    "new_tab_folder_pick": {
+        "message": "Vyberte skratku…"
+    },
+    "new_tab_folder_eject": {
+        "message": "Presunúť späť na domovskú stránku"
+    },
+    "new_tab_add_folder": {
+        "message": "Pridať priečinok"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "Potiahnite skratku na riadok priečinka a vložíte ju doň. Môžete tiež otvoriť priečinok na domovskej stránke a kliknúť na Usporiadať."
+    },
+    "new_tab_title": {
+        "message": "Nová karta BookmarkMars"
+    },
+    "new_tab_greeting_morning": {
+        "message": "Dobré ráno — pripravení objavovať"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "Dobré popoludnie — ostaňte zvedaví"
+    },
+    "new_tab_greeting_evening": {
+        "message": "Dobrý večer — nájdite to dôležité"
+    },
+    "new_tab_greeting_night": {
+        "message": "Je neskoro, prehliadajte v pokoji"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "Vlastné vyhľadávanie"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "Predvolené prehliadača"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "Rozpoznávanie reči"
+    },
+    "new_tab_speech_search_error": {
+        "message": "Hlasové vyhľadávanie nie je podporované"
+    },
+    "new_tab_search_placeholder": {
+        "message": "Napíšte niečo..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "Záložky"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "Nastavenia vyhľadávania"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "Vyhľadávanie"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "Záložky"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "História"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "Názov"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "Domovská stránka"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "Odkaz na dopyt"
+    },
+    "new_tab_img_change_sug": {
+        "message": "Tapetu môžu meniť len VIP používatelia"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "Táto funkcia vyžaduje prihlásenie"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "Úprava skratiek"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "Presuňte na riadok, aby ste zaujali jeho miesto. Pôvodný riadok sa posunie o jedno dozadu."
+    },
+    "new_tab_setting": {
+        "message": "Nastavenia"
+    },
+    "new_tab_link_edit": {
+        "message": "Upraviť skratky"
+    },
+    "new_tab_bg_server_change": {
+        "message": "Zmeniť pozadie"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "Nahrať pozadie"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "Vlastné pridanie"
+    },
+    "new_tab_navigation_title": {
+        "message": "Názov"
+    },
+    "new_tab_navigation_url": {
+        "message": "Odkaz"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "Pridať"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "Najprv sa prihláste"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "Názov nesmie byť prázdny a môže mať najviac {1} znakov"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "Popis môže mať najviac {1} znakov"
+    },
+    "collect_create_folder_first": {
+        "message": "Najprv vytvorte aspoň jednu zbierku"
+    },
+    "collect_choose_folder_please": {
+        "message": "Vyberte zbierku"
+    },
+    "collect_successfully": {
+        "message": "Úspešne uložené"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}

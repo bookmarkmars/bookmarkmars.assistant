@@ -1,0 +1,1196 @@
+{
+    "extension_name": {
+        "message": "BookmarkMars সহকারী"
+    },
+    "extension_short_name": {
+        "message": "BM সহকারী"
+    },
+    "extension_version": {
+        "message": "সংস্করণ V"
+    },
+    "extension_new_version": {
+        "message": "নতুন সংস্করণ V"
+    },
+    "extension_need_upgrade": {
+        "message": "নতুন সংস্করণ আছে"
+    },
+    "extension_upgrade_address": {
+        "message": "আপডেটের ঠিকানা"
+    },
+    "extension_upgrade": {
+        "message": "নতুন"
+    },
+    "extension_official_web": {
+        "message": "BookmarkMars"
+    },
+    "extension_privacy": {
+        "message": "গোপনীয়তার শর্ত"
+    },
+    "extension_ball_reset": {
+        "message": "আহ্বান বল রিসেট করুন"
+    },
+    "extension_ball_not_open": {
+        "message": "আহ্বান বল খোলা নেই। সেটিংসে গিয়ে খুলুন।"
+    },
+    "extension_desc": {
+        "message": "ব্রাউজার বুকমার্ক ব্যবস্থাপনার বহুমুখী টুল। এতে স্থানীয় ও দূরবর্তী অনুসন্ধান, ম্যানুয়াল ও স্বয়ংক্রিয় সিঙ্ক, রপ্তানি ও আমদানি, ব্যবস্থাপনা ইন্টারফেসের সেটিংস, বুকমার্ক যোগ, মুছে ফেলা ও সম্পাদনা, নতুন ট্যাব সুন্দর করাসহ আরও ফিচার আছে।"
+    },
+    "extension_last_update": {
+        "message": "সর্বশেষ আপডেট {1}"
+    },
+    "extension_ball_temporary_hide": {
+        "message": "সাময়িকভাবে আহ্বান বল লুকান"
+    },
+    "header_bookmarks": {
+        "message": "বুকমার্ক"
+    },
+    "header_toolbox_official": {
+        "message": "অফিসিয়াল সাইট"
+    },
+    "header_toolbox_ucenter": {
+        "message": "আমার"
+    },
+    "header_toolbox_tool": {
+        "message": "টুল"
+    },
+    "header_toolbox_setting": {
+        "message": "সেটিংস"
+    },
+    "header_search_box_local": {
+        "message": "স্থানীয়"
+    },
+    "header_search_box_server": {
+        "message": "দূরবর্তী"
+    },
+    "header_search_box_remote_search": {
+        "message": "দূরবর্তী অনুসন্ধান"
+    },
+    "sidebar_search_placeholder": {
+        "message": "স্থানীয় {1}টি বুকমার্ক খুঁজুন"
+    },
+    "sidebar_search_no_results": {
+        "message": "কোনো ফলাফল নেই"
+    },
+    "sidebar_copied_to_clipboard": {
+        "message": "লিংক কপি হয়েছে"
+    },
+    "sidebar_folder_is_bare": {
+        "message": "খালি ফোল্ডার"
+    },
+    "sidebar_fre_used_folder": {
+        "message": "প্রায়ই ব্যবহৃত ({1})"
+    },
+    "sidebar_opreate_edit": {
+        "message": "সম্পাদনা"
+    },
+    "sidebar_opreate_drag": {
+        "message": "সরান"
+    },
+    "sidebar_opreate_add": {
+        "message": "যোগ করুন"
+    },
+    "sidebar_opreate_refresh": {
+        "message": "রিফ্রেশ"
+    },
+    "sidebar_no_bookmarks": {
+        "message": "কোনো বুকমার্ক নেই"
+    },
+    "sidebar_filter": {
+        "message": "ফিল্টার"
+    },
+    "sidebar_filter_default": {
+        "message": "ডিফল্ট"
+    },
+    "sidebar_filter_create": {
+        "message": "তৈরির সময়"
+    },
+    "sidebar_filter_used": {
+        "message": "শেষ পরিদর্শন"
+    },
+    "sidebar_filter_frequency": {
+        "message": "পরিদর্শনের ঘনত্ব"
+    },
+    "sidebar_filter_order_desc": {
+        "message": "নিম্নক্রম"
+    },
+    "sidebar_filter_order_asc": {
+        "message": "ঊর্ধ্বক্রম"
+    },
+    "sidebar_filter_order_default": {
+        "message": "ডিফল্ট"
+    },
+    "contextmenu_edit_bookmark": {
+        "message": "বুকমার্ক সম্পাদনা"
+    },
+    "contextmenu_edit_dir": {
+        "message": "ডিরেক্টরি সম্পাদনা"
+    },
+    "contextmenu_edit_separator": {
+        "message": "বিভাজক সম্পাদনা"
+    },
+    "contextmenu_delete_bookmark": {
+        "message": "বুকমার্ক মুছুন"
+    },
+    "contextmenu_delete_dir": {
+        "message": "ডিরেক্টরি মুছুন"
+    },
+    "contextmenu_delete_separator": {
+        "message": "বিভাজক মুছুন"
+    },
+    "contextmenu_copy": {
+        "message": "লিংক কপি করুন"
+    },
+    "contextmenu_add_bookmark": {
+        "message": "বুকমার্ক যোগ করুন"
+    },
+    "contextmenu_add_pin": {
+        "message": "প্রায়ই ব্যবহৃত তালিকায় যোগ করুন"
+    },
+    "contextmenu_add_unpin": {
+        "message": "প্রায়ই ব্যবহৃত থেকে সরান"
+    },
+    "contextmenu_add": {
+        "message": "{1} যোগ করুন"
+    },
+    "contextmenu_open_helper": {
+        "message": "BookmarkMars সহকারী খুলুন"
+    },
+    "contextmenu_close_helper": {
+        "message": "BookmarkMars সহকারী বন্ধ করুন"
+    },
+    "contextmenu_open_close_helper": {
+        "message": "সহকারী খোলা-বন্ধ"
+    },
+    "contextmenu_add_website": {
+        "message": "পৃষ্ঠা সংগ্রহ করুন"
+    },
+    "contextmenu_add_folder": {
+        "message": "সংগ্রহ ফোল্ডার যোগ করুন"
+    },
+    "contextmenu_edit_folder": {
+        "message": "সংগ্রহ ফোল্ডার সম্পাদনা"
+    },
+    "overlay_bookmark_title": {
+        "message": "শিরোনাম"
+    },
+    "overlay_bookmark_url": {
+        "message": "লিংক"
+    },
+    "overlay_bookmark_additional_info": {
+        "message": "অন্যান্য তথ্য"
+    },
+    "overlay_cancel": {
+        "message": "বাতিল"
+    },
+    "overlay_close": {
+        "message": "বন্ধ"
+    },
+    "overlay_save": {
+        "message": "সংরক্ষণ"
+    },
+    "overlay_delete": {
+        "message": "মুছুন"
+    },
+    "overlay_confirm_open_selected": {
+        "message": "আপনি কি সত্যিই নির্বাচিত ফোল্ডারের সাবফোল্ডারসহ সব {1}টি বুকমার্ক খুলতে চান?"
+    },
+    "overlay_open_children": {
+        "message": "সব খুলুন"
+    },
+    "overlay_confirm_open_children": {
+        "message": "আপনি কি সত্যিই সব {1}টি সাবফোল্ডার বুকমার্ক খুলতে চান?"
+    },
+    "overlay_hide_from_sidebar": {
+        "message": "সাইডবার থেকে লুকান"
+    },
+    "overlay_label_bookmark": {
+        "message": "বুকমার্ক"
+    },
+    "overlay_confirm_disclaimer": {
+        "message": "*জেনে রাখুন: কিছু লিংক আমাদের কমিশন এনে দিতে পারে"
+    },
+    "overlay_label_dir": {
+        "message": "ডিরেক্টরি"
+    },
+    "overlay_label_separator": {
+        "message": "বিভাজক"
+    },
+    "overlay_add_position": {
+        "message": "অবস্থান"
+    },
+    "overlay_add_position_prepend": {
+        "message": "একদম সামনে যোগ করুন"
+    },
+    "overlay_add_position_append": {
+        "message": "একদম শেষে যোগ করুন"
+    },
+    "overlay_delete_selected": {
+        "message": "নির্বাচিত আইটেম মুছুন"
+    },
+    "overlay_delete_selected_confirm": {
+        "message": "আপনি কি নিশ্চিত যে নির্বাচিত আইটেম মুছতে চান? নির্বাচিত ফোল্ডারের সব সাবফোল্ডার বুকমার্কও মুছে যাবে।"
+    },
+    "overlay_browser_dont_allow_eperate": {
+        "message": "{1} ব্রাউজার শুধু পঠন-মাত্র মোড সমর্থন করে। সংগ্রহ করতে Ctrl+D চাপুন।"
+    },
+    "overlay_collect": {
+        "message": "সংগ্রহ"
+    },
+    "overlay_collect_title": {
+        "message": "পৃষ্ঠার শিরোনাম"
+    },
+    "overlay_collect_url": {
+        "message": "লিংক"
+    },
+    "overlay_collect_folder": {
+        "message": "সংগ্রহ ফোল্ডার বেছে নিন"
+    },
+    "overlay_add_collect_folder": {
+        "message": "সংগ্রহ ফোল্ডার যোগ করুন"
+    },
+    "overlay_collect_confirm": {
+        "message": "নিশ্চিত"
+    },
+    "overlay_collect_folder_edit": {
+        "message": "সম্পাদনা"
+    },
+    "overlay_collect_folder_title": {
+        "message": "সংগ্রহ ফোল্ডারের নাম"
+    },
+    "overlay_collect_folder_description": {
+        "message": "সংগ্রহ ফোল্ডারের বিবরণ"
+    },
+    "overlay_collect_folder_public": {
+        "message": "সর্বজনীন (সবাই দেখতে পাবে)"
+    },
+    "overlay_collect_folder_private": {
+        "message": "ব্যক্তিগত (শুধু আপনি দেখতে পাবেন)"
+    },
+    "overlay_add_folder_finished": {
+        "message": "সম্পন্ন"
+    },
+    "overlay_add_folder_return": {
+        "message": "ফিরে যান"
+    },
+    "onboarding_title": {
+        "message": "সাইড প্যানেল"
+    },
+    "onboarding_declaration": {
+        "message": "*ঘোষণা: এই এক্সটেনশনে অ্যাফিলিয়েট লিংক আছে। সেগুলোতে ক্লিক করলে আমরা কমিশন পেতে পারি।"
+    },
+    "onboarding_headline": {
+        "message": "BookmarkMars সহকারীতে স্বাগতম"
+    },
+    "onboarding_config_size": {
+        "message": "আহ্বান বলের আকার কনফিগার করুন"
+    },
+    "onboarding_auth_newtab": {
+        "message": "নতুন ট্যাব সেট করুন"
+    },
+    "onboarding_auth_newtab_tip": {
+        "message": "অনুমতি দেওয়ার পরামর্শ, নতুন ট্যাব আরও সুন্দর হবে"
+    },
+    "onboarding_auth_newtab_cancel": {
+        "message": "অনুমতি দেব না"
+    },
+    "onboarding_auth_newtab_confirm": {
+        "message": "অনুমতি দিন"
+    },
+    "onboarding_auth_or": {
+        "message": "অথবা"
+    },
+    "onboarding_size_tip": {
+        "message": "আহ্বান বলের আকার বেছে নিন"
+    },
+    "onboarding_finished": {
+        "message": "ব্যবহার শুরু করুন"
+    },
+    "onboarding_moon": {
+        "message": "জাদুকরী চাঁদের আলো"
+    },
+    "onboarding_water": {
+        "message": "মৃদু জলতরঙ্গ"
+    },
+    "onboarding_sun": {
+        "message": "ভোরের রোদ"
+    },
+    "onboarding_desc": {
+        "message": "ব্রাউজারের বাম প্রান্ত থেকে বুকমার্ক খুলুন।"
+    },
+    "onboarding_left_side_panel": {
+        "message": "খুলতে মাউস বাম প্রান্তে নিয়ে যান"
+    },
+    "panel_guide_right": {
+        "message": "মাউস ডান প্রান্তে নিয়ে গিয়ে ক্লিক করুন, বুকমার্ক খুলুন।"
+    },
+    "panel_guide_left": {
+        "message": "মাউস বাম প্রান্তে নিয়ে গিয়ে ক্লিক করুন, বুকমার্ক খুলুন।"
+    },
+    "panel_guide_from": {
+        "message": "{1} থেকে"
+    },
+    "onboarding_noneed_permission": {
+        "message": "নতুন ট্যাব ব্যবহার করতে <strong>পরিবর্তন রাখুন</strong> ক্লিক করুন।"
+    },
+    "manage_title": {
+        "message": "ব্যবস্থাপনা"
+    },
+    "manage_beforeunload_desc": {
+        "message": "আপনার অসংরক্ষিত বিষয়বস্তু আছে। চলে যেতে চান?"
+    },
+    "manage_menu_setting": {
+        "message": "সেটিংস"
+    },
+    "manage_need_login": {
+        "message": "এই ফিচার ব্যবহার করতে লগইন লাগবে। লগইন করতে আমাকে ক্লিক করুন"
+    },
+    "manage_menu_tool": {
+        "message": "টুল"
+    },
+    "manage_menu_ucenter": {
+        "message": "আমার"
+    },
+    "manage_menu_ucenter_basic": {
+        "message": "মৌলিক তথ্য"
+    },
+    "manage_menu_ucenter_data": {
+        "message": "প্লাগইন কেন্দ্র"
+    },
+    "manage_menu_about": {
+        "message": "সম্পর্কে"
+    },
+    "manage_menu_about_intro": {
+        "message": "পরিচিতি"
+    },
+    "manage_menu_about_privacy": {
+        "message": "গোপনীয়তা"
+    },
+    "manage_menu_setting_ball": {
+        "message": "খুলুন"
+    },
+    "manage_menu_setting_ball_small": {
+        "message": "ছোট বল {1}"
+    },
+    "manage_menu_setting_ball_desc": {
+        "message": "আপনার পছন্দের একটি আহ্বান বলের স্টাইল বেছে নিন"
+    },
+    "manage_menu_setting_ball_medium": {
+        "message": "মাঝারি বল {1}"
+    },
+    "manage_menu_setting_ball_big": {
+        "message": "বড় বল {1}"
+    },
+    "manage_menu_setting_ball_size_desc": {
+        "message": "আমরা আহ্বান বল 60px-এর নিচে সেট করে পাতার কোনায় টেনে রাখার পরামর্শ দিই, যাতে ব্রাউজ করার সময় দুর্ঘটনাবশত ছুঁয়ে না যায়।"
+    },
+    "manage_menu_setting_function": {
+        "message": "ফিচার"
+    },
+    "manage_menu_tool_backup": {
+        "message": "ডেটা সিঙ্ক"
+    },
+    "manage_tool_backup_intro": {
+        "message": "{1}. সহজ ফিচার"
+    },
+    "manage_tool_backup_desc": {
+        "message": "বুকমার্ক সিঙ্ক আপনার বুকমার্ক আমাদের সার্ভারে পাঠায়। আমরা সেগুলো বদলাব না বা প্রকাশ করব না। অনুগ্রহ করে জেনে রাখুন।"
+    },
+    "manage_tool_backup_vip_desc": {
+        "message": "সুবিধা: নন-VIP সদস্যরা প্রতি {1} দিনে {2} বার সিঙ্ক করতে পারেন এবং সর্বোচ্চ {3}টি সাম্প্রতিক কপি রাখতে পারেন। VIP সদস্যদের সংখ্যার সীমা নেই এবং {4}টি কপি রাখা যায়।"
+    },
+    "manage_tool_backup_right": {
+        "message": "সুবিধার বিবরণ"
+    },
+    "manage_tool_backup_authorize": {
+        "message": "{1}. ফিচারের অনুমতি"
+    },
+    "manage_tool_backup_manual": {
+        "message": "{1}. ম্যানুয়ালি বুকমার্ক সিঙ্ক"
+    },
+    "manage_tool_backup_manual_button": {
+        "message": "সিঙ্ক করতে আমাকে ক্লিক করুন"
+    },
+    "manage_tool_backup_auto": {
+        "message": "{1}. স্বয়ংক্রিয়ভাবে বুকমার্ক সিঙ্ক"
+    },
+    "manage_tool_backup_result": {
+        "message": "{1}. সিঙ্কের ফলাফল"
+    },
+    "manage_tool_backup_fail": {
+        "message": "ব্যর্থ"
+    },
+    "manage_tool_backup_only_vip": {
+        "message": "এই ফিচার শুধু VIP সদস্যরা ব্যবহার করতে পারেন"
+    },
+    "manage_tool_backup_login_first": {
+        "message": "আপনি লগইন করেননি। আগে লগইন করুন।"
+    },
+    "manage_tool_backup_auto_auth": {
+        "message": "স্বয়ংক্রিয় সিঙ্কের জন্য ফিচারের অনুমতি লাগে"
+    },
+    "manage_tool_backup_auto_tip": {
+        "message": "BookmarkMars সহকারী: আপনি বুকমার্কের স্বয়ংক্রিয় সিঙ্ক চালু করেননি। নিরাপত্তার জন্য চালু করার পরামর্শ দিই!"
+    },
+    "manage_tool_backup_auto_max": {
+        "message": "স্বয়ংক্রিয় সিঙ্ক শুধু {1}টির কম বুকমার্ক সমর্থন করে। ম্যানুয়ালি সিঙ্ক করুন।"
+    },
+    "manage_tool_backup_authorize_first": {
+        "message": "এই কাজের জন্য আপনাকে ফিচারের অনুমতি দিতে হবে"
+    },
+    "manage_tool_backup_import_bookmark": {
+        "message": "বুকমার্ক রপ্তানি হচ্ছে"
+    },
+    "manage_tool_backup_upload_bookmark": {
+        "message": "বুকমার্ক আপলোড হচ্ছে"
+    },
+    "manage_tool_backup_upload_too_large": {
+        "message": "সর্বোচ্চ {1}M বুকমার্ক সিঙ্ক করা যায়"
+    },
+    "manage_tool_backup_upload_success": {
+        "message": "বুকমার্ক সিঙ্ক সফল হয়েছে"
+    },
+    "manage_tool_backup_upload_fail": {
+        "message": "বুকমার্ক সিঙ্ক ব্যর্থ হয়েছে"
+    },
+    "manage_menu_tool_linkcheck": {
+        "message": "লিংক পরীক্ষা"
+    },
+    "manage_menu_tool_iexport": {
+        "message": "আমদানি ও রপ্তানি"
+    },
+    "manage_menu_ucenter_info": {
+        "message": "তথ্য"
+    },
+    "manage_menu_ucenter_bookmark": {
+        "message": "আমার বুকমার্ক"
+    },
+    "manage_setting_ball_style": {
+        "message": "আহ্বান বলের স্টাইল"
+    },
+    "manage_setting_ball_size": {
+        "message": "আহ্বান বলের আকার"
+    },
+    "manage_setting_ball_panel_choose": {
+        "message": "খোলার উপায় বেছে নিন"
+    },
+    "manage_menu_setting_ball_panel_default": {
+        "message": "সব উপায়"
+    },
+    "manage_menu_setting_ball_choose": {
+        "message": "আহ্বান বল দিয়ে খুলুন"
+    },
+    "manage_menu_setting_panel_choose": {
+        "message": "আহ্বান প্যানেল দিয়ে খুলুন"
+    },
+    "manage_menu_setting_ball_panel_desc": {
+        "message": "ডিফল্টভাবে সাইড প্যানেল দিয়ে খোলে। প্রয়োজনে এখান থেকে আহ্বান বল খুলতে পারেন।"
+    },
+    "manage_setting_panel_width": {
+        "message": "আহ্বান প্যানেলের প্রস্থের সেটিং"
+    },
+    "manage_setting_panel_width_desc": {
+        "message": "এখানে আপনার উপযোগী আহ্বান প্যানেলের প্রস্থ বেছে নিতে পারেন, যাতে সহকারী খুলতে সুবিধা হয়।"
+    },
+    "manage_setting_style": {
+        "message": "স্টাইল"
+    },
+    "manage_setting_style_default": {
+        "message": "ডিফল্ট"
+    },
+    "manage_setting_style_classcial": {
+        "message": "ক্লাসিক্যাল"
+    },
+    "manage_setting_style_young": {
+        "message": "সতেজ"
+    },
+    "manage_setting_style_happy": {
+        "message": "উৎসবমুখর"
+    },
+    "manage_setting_linkaction": {
+        "message": "বুকমার্ক খোলা"
+    },
+    "manage_setting_linkaction_current_tab": {
+        "message": "বর্তমান পৃষ্ঠা"
+    },
+    "manage_setting_linkaction_new_tab": {
+        "message": "নতুন ট্যাব"
+    },
+    "manage_setting_font_family": {
+        "message": "ফন্ট সেটিং"
+    },
+    "manage_setting_font_family_default": {
+        "message": "ডিফল্ট"
+    },
+    "manage_save": {
+        "message": "পরিবর্তন সংরক্ষণ করুন"
+    },
+    "manage_saved_message": {
+        "message": "পরিবর্তন সংরক্ষিত হয়েছে"
+    },
+    "manage_recovery": {
+        "message": "ডিফল্টে ফিরুন"
+    },
+    "manage_restore_confirm": {
+        "message": "ডিফল্ট কনফিগ ফিরিয়ে আনবেন?"
+    },
+    "manage_restored_message": {
+        "message": "কনফিগ পুনরুদ্ধার হয়েছে"
+    },
+    "manage_tool_iexport_all": {
+        "message": "সব নির্বাচন"
+    },
+    "manage_tool_iexport_clear": {
+        "message": "উল্টো নির্বাচন"
+    },
+    "manage_tool_bookmark_too_large_tip": {
+        "message": "আপনার বুকমার্ক {1}টির বেশি। শুধু ডিরেক্টরি দেখানো হবে, এবং কাজের গতি কমে যেতে পারে।"
+    },
+    "manage_tool_iexport_refresh": {
+        "message": "বুকমার্ক ট্রি রিফ্রেশ করুন"
+    },
+    "manage_tool_iexport_downloadname": {
+        "message": "BookmarkMars_Mars_"
+    },
+    "manage_tool_import": {
+        "message": "বুকমার্ক আমদানি"
+    },
+    "manage_tool_export": {
+        "message": "বুকমার্ক রপ্তানি"
+    },
+    "manage_check_powerful": {
+        "message": "সর্বজনীন পরীক্ষা"
+    },
+    "manage_check_powerful_desc": {
+        "message": "BookmarkMars ওয়েব সংস্করণ ব্রাউজ করার সময় সহকারী আগেই সব অকার্যকর লিংক পরীক্ষা করে, যাতে অকার্যকর বিষয়ে ক্লিক না হয়। সিস্টেম অপটিমাইজ করা হয়েছে, তাই পারফরম্যান্স ও ব্যান্ডউইথ খুব বেশি খরচ হয় না।"
+    },
+    "manage_check_all_bookmarks": {
+        "message": "আমার সব বুকমার্ক ফোল্ডার"
+    },
+    "manage_check_directions": {
+        "message": "পরীক্ষা করতে ফোল্ডারে ক্লিক করুন"
+    },
+    "manage_check_modal_name": {
+        "message": "পরীক্ষা-{1}/রেফারেন্স ফলাফল"
+    },
+    "manage_check_bookmarks_menu_changed": {
+        "message": "রিডাইরেক্ট"
+    },
+    "manage_check_bookmarks_menu_broken": {
+        "message": "অকার্যকর"
+    },
+    "manage_check_bookmarks_menu_duplicate": {
+        "message": "অনুলিপি"
+    },
+    "manage_check_bookmarks_menu_empty": {
+        "message": "খালি ডিরেক্টরি"
+    },
+    "manage_check_bookmarks_loading": {
+        "message": "মোট {1}টি বুকমার্ক পরীক্ষা হয়েছে"
+    },
+    "manage_check_bookmarks_update_selected": {
+        "message": "নির্বাচিত আপডেট করুন"
+    },
+    "manage_check_bookmarks_remove_selected": {
+        "message": "নির্বাচিত মুছুন"
+    },
+    "manage_check_bookmarks_no_results": {
+        "message": "কোনো ফলাফল নেই"
+    },
+    "manage_tool_backup_name": {
+        "message": "BookmarkMars সহকারী সিঙ্ক"
+    },
+    "manage_setting_newtab": {
+        "message": "সুন্দর করা পাতা (অনুমতির পরামর্শ)"
+    },
+    "manage_setting_newtab_yes": {
+        "message": "অনুমতি দিন"
+    },
+    "manage_setting_newtab_no": {
+        "message": "অনুমতি দেব না"
+    },
+    "manage_switch_close_tag": {
+        "message": "বন্ধ"
+    },
+    "manage_switch_open_tag": {
+        "message": "চালু"
+    },
+    "manage_setting_language": {
+        "message": "ভাষা"
+    },
+    "manage_language_default": {
+        "message": "ব্রাউজার অনুসরণ করুন"
+    },
+    "manage_tool_record_visit": {
+        "message": "{1}. ভিজিট ট্রেইলের ক্লাউড ব্যাকআপ"
+    },
+    "manage_tool_record_visit_desc": {
+        "message": "এই ফিচারটি আপনাকে ভালোভাবে বুঝতে হবে। চালু করলে আপনার ভিজিট ট্রেইল ক্লাউডে ব্যাকআপ হবে। এই ডেটা প্রকাশ করা হবে না। অনুমতি দেবেন কি না, সেটা আপনার সিদ্ধান্ত।"
+    },
+    "about_bookmarkmars_intro": {
+        "message": "BookmarkMars সম্পর্কে"
+    },
+    "about_bookmarkmars_intro_desc": {
+        "message": "BookmarkMars একটি ব্রাউজার বুকমার্ক শেয়ার করার প্ল্যাটফর্ম। ব্রাউজার বুকমার্ক সাধারণত প্রত্যেকের কাজে লাগে এমন সাইট গুছিয়ে বিভাগ অনুসারে রাখে। এই ভাবনা অনুসারে, নিজের বুকমার্কও অন্যের কাজে লাগতে পারে। সবাই মেনে নেবে কি না, সেটা এখনো একটি সাহসী চেষ্টা।"
+    },
+    "about_bookmarkmars_helper_function": {
+        "message": "BookmarkMars সহকারী"
+    },
+    "about_bookmarkmars_helper_funtion_1": {
+        "message": "{1}. শক্তিশালী বুকমার্ক ব্যবস্থাপনা, যোগ, মুছে ফেলা ও সম্পাদনাসহ"
+    },
+    "about_bookmarkmars_helper_funtion_2": {
+        "message": "{1}. শক্তিশালী অনুসন্ধান, স্থানীয় বুকমার্ক খোঁজা যায়"
+    },
+    "about_bookmarkmars_helper_funtion_3": {
+        "message": "{1}. শক্তিশালী বুকমার্ক সিঙ্ক, যাতে আপনার বুকমার্ক হারিয়ে না যায়"
+    },
+    "about_bookmarkmars_helper_funtion_4": {
+        "message": "{1}. শক্তিশালী বুকমার্ক রপ্তানি ও শেয়ার, ওয়েবসাইটের সঙ্গে ব্যবহার করা যায়"
+    },
+    "about_bookmarkmars_helper_funtion_5": {
+        "message": "{1}. শক্তিশালী লিংক পরীক্ষা, অকার্যকর লিংক আগেই চিনে দেয়"
+    },
+    "about_bookmarkmars_blacklist_pub": {
+        "message": "নিষিদ্ধ ওয়েব প্ল্যাটফর্মের প্রকাশ"
+    },
+    "search_context_menus_title": {
+        "message": "বুকমার্ক অনুসন্ধান"
+    },
+    "user_vip_type1": {
+        "message": "উন্নত VIP"
+    },
+    "user_vip_type2": {
+        "message": "সুপার আজীবন VIP"
+    },
+    "user_vip_suggestion": {
+        "message": "VIP চালু করতে আমাকে ক্লিক করুন"
+    },
+    "user_vip_recharge_suggestion": {
+        "message": "VIP নবায়ন করতে আমাকে ক্লিক করুন"
+    },
+    "not_found_title": {
+        "message": "404 Not Found"
+    },
+    "not_found_headline": {
+        "message": "এই পাতায় BookmarkMars ব্যবহার করা যায় না"
+    },
+    "not_found_fallback_desc": {
+        "message": "এটা ব্রাউজারের নিজস্ব অনুমতির সীমা, অথবা পাতার কিছু বিষয়বস্তু ব্ল্যাকলিস্টে থাকার কারণে হতে পারে।"
+    },
+    "more_link": {
+        "message": "আরও জানতে আমাকে ক্লিক করুন"
+    },
+    "friendly_suggestion": {
+        "message": "BookmarkMars-এর সুন্দর করা পাতায় অনুমতি দিতে ক্লিক করার জোরালো পরামর্শ দিই"
+    },
+    "ucenter_not_login_desc": {
+        "message": "আপনি এখনো লগইন করেননি, তাই ব্যক্তিগত তথ্য দেখানো যাচ্ছে না।"
+    },
+    "ucenter_click_me_to_login": {
+        "message": "লগইন করতে আমাকে ক্লিক করুন"
+    },
+    "ucenter_motto_today": {
+        "message": "তুমি যা বল সব ঠিক। তোমাকে ভুল বলবেই বা কে?"
+    },
+    "ucenter_welcome": {
+        "message": "BookmarkMars সহকারীতে স্বাগতম"
+    },
+    "ucenter_ip": {
+        "message": "IP"
+    },
+    "ucenter_register_days": {
+        "message": "নিবন্ধনের সময়কাল"
+    },
+    "subscribe_title": {
+        "message": "BookmarkMars Pro আনলক করুন"
+    },
+    "subscribe_locked": {
+        "message": "“{1}” একটি সাবস্ক্রিপশন-এক্সক্লুসিভ ফিচার।"
+    },
+    "subscribe_desc": {
+        "message": "সাবস্ক্রাইব করলে সব Pro ফিচার ব্যবহার করতে পারবেন:"
+    },
+    "subscribe_view_plans": {
+        "message": "সাবস্ক্রিপশন প্ল্যান দেখুন"
+    },
+    "subscribe_later": {
+        "message": "এখন দরকার নেই"
+    },
+    "subscribe_f_sync": {
+        "message": "ক্লাউড সিঙ্ক"
+    },
+    "subscribe_f_backupExtra": {
+        "message": "আরও ক্লাউড ব্যাকআপ"
+    },
+    "subscribe_f_autoSync": {
+        "message": "স্বয়ংক্রিয় সিঙ্ক"
+    },
+    "subscribe_f_wallpaper": {
+        "message": "কাস্টম ওয়ালপেপার"
+    },
+    "subscribe_f_convert": {
+        "message": "ফাইল রূপান্তর"
+    },
+    "subscribe_f_linkCheck": {
+        "message": "লিংক শনাক্তকরণ"
+    },
+    "subscribe_f_exportHtml": {
+        "message": "HTML হিসেবে রপ্তানি"
+    },
+    "subscription_days_left": {
+        "message": "{1} দিন বাকি"
+    },
+    "subscription_free_desc": {
+        "message": "ক্লাউড সিঙ্ক, স্বয়ংক্রিয় সিঙ্ক, লিংক শনাক্তকরণসহ আরও ফিচার আনলক করুন।"
+    },
+    "subscription_renew": {
+        "message": "নবায়ন"
+    },
+    "subscribe_required": {
+        "message": "এটি সাবস্ক্রিপশন-এক্সক্লুসিভ ফিচার। সাবস্ক্রাইব করলে ব্যবহার করতে পারবেন।"
+    },
+    "subscribe_button": {
+        "message": "এখনই সাবস্ক্রাইব করুন"
+    },
+    "subscription_manage": {
+        "message": "সাবস্ক্রিপশন পরিচালনা"
+    },
+    "ucenter_subscription": {
+        "message": "সাবস্ক্রিপশনের অবস্থা"
+    },
+    "subscription_free": {
+        "message": "ফ্রি সংস্করণ"
+    },
+    "subscription_until": {
+        "message": "সাবস্ক্রাইব করা, মেয়াদ {1} পর্যন্ত"
+    },
+    "subscription_lifetime": {
+        "message": "আজীবন সাবস্ক্রিপশন"
+    },
+    "subscription_all_free": {
+        "message": "এখন সব ফিচার বিনামূল্যে খোলা"
+    },
+    "ucenter_account_type": {
+        "message": "অ্যাকাউন্টের ধরন"
+    },
+    "ucenter_open_vip": {
+        "message": "VIP চালু করে সুবিধা পেতে আমাকে ক্লিক করুন"
+    },
+    "ucenter_greeting": {
+        "message": "Hi,"
+    },
+    "ucenter_logout": {
+        "message": "লগ আউট"
+    },
+    "network_error": {
+        "message": "নেটওয়ার্ক নেই অথবা সার্ভারে ত্রুটি"
+    },
+    "not_login_notice": {
+        "message": "লগইন করা হয়নি"
+    },
+    "backup_success_notice": {
+        "message": "সহকারী: বুকমার্ক স্বয়ংক্রিয়ভাবে সিঙ্ক হয়েছে"
+    },
+    "new_tab_shortcuts_restored": {
+        "message": "ক্লাউড থেকে শর্টকাট পুনরুদ্ধার হয়েছে"
+    },
+    "new_tab_memo_title": {
+        "message": "মেমো"
+    },
+    "new_tab_memo_hint": {
+        "message": "সম্পাদনা করতে একটি লাইনে ক্লিক করুন · স্বয়ংক্রিয় সংরক্ষণ"
+    },
+    "new_tab_memo_placeholder": {
+        "message": "যা খুশি লিখুন…"
+    },
+    "new_tab_memo_placeholder_1": {
+        "message": "আজকের ভাবনা…"
+    },
+    "new_tab_memo_placeholder_2": {
+        "message": "পরে দেখব…"
+    },
+    "new_tab_memo_placeholder_3": {
+        "message": "ভুলে যেও না…"
+    },
+    "new_tab_convert_title": {
+        "message": "ফাইল রূপান্তর"
+    },
+    "new_tab_convert_one": {
+        "message": "একবারে একটি ফাইল, 10 MB-এর বেশি নয়।"
+    },
+    "new_tab_convert_images": {
+        "message": "একসঙ্গে একাধিক ছবি বেছে নিতে পারেন। বেছে নেওয়ার ক্রমই PDF-এর পৃষ্ঠার ক্রম।"
+    },
+    "new_tab_convert_choose": {
+        "message": "ফাইল বেছে নিন"
+    },
+    "new_tab_convert_choose_images": {
+        "message": "ছবি বেছে নিন"
+    },
+    "new_tab_convert_start": {
+        "message": "রূপান্তর শুরু করুন"
+    },
+    "new_tab_convert_working": {
+        "message": "রূপান্তর হচ্ছে…"
+    },
+    "new_tab_convert_download": {
+        "message": "ডাউনলোড"
+    },
+    "new_tab_convert_login": {
+        "message": "আগে লগইন করুন, তারপর ফাইল রূপান্তর করুন।"
+    },
+    "new_tab_convert_sign_in": {
+        "message": "লগইন"
+    },
+    "new_tab_convert_limit": {
+        "message": "আজকের রূপান্তরের সংখ্যা শেষ। (প্রতিদিন {1} বার)"
+    },
+    "new_tab_convert_failed": {
+        "message": "রূপান্তর ব্যর্থ হয়েছে"
+    },
+    "new_tab_convert_too_big": {
+        "message": "একটি ফাইল 10 MB-এর বেশি হতে পারবে না।"
+    },
+    "new_tab_convert_too_many": {
+        "message": "একবারে সর্বোচ্চ 50টি ছবি রূপান্তর করা যায়।"
+    },
+    "new_tab_convert_empty": {
+        "message": "আগে একটি ফাইল বেছে নিন।"
+    },
+    "new_tab_convert_mismatch": {
+        "message": "এই ফাইল নির্বাচিত রূপান্তরের সঙ্গে মেলে না।"
+    },
+    "new_tab_convert_cat_image": {
+        "message": "ছবি"
+    },
+    "new_tab_convert_cat_data": {
+        "message": "ডেটা"
+    },
+    "new_tab_convert_pick": {
+        "message": "একটি রূপান্তর বেছে নিন"
+    },
+    "new_tab_tools_title": {
+        "message": "টুল"
+    },
+    "new_tab_tools_organize": {
+        "message": "টুল সাজান"
+    },
+    "new_tab_tools_edit_headline": {
+        "message": "টুল সাজান"
+    },
+    "new_tab_tools_edit_tip": {
+        "message": "টেনে সাজান · × সরান · নিচে যোগ করা যায় · বন্ধ ক্লিক করলে কার্যকর হয়"
+    },
+    "new_tab_tools_add_catalog": {
+        "message": "ডিরেক্টরি থেকে যোগ করুন"
+    },
+    "new_tab_tools_remove": {
+        "message": "সরান"
+    },
+    "new_tab_tools_empty": {
+        "message": "এখন কোনো টুল নেই"
+    },
+    "new_tab_tools_empty_hint": {
+        "message": "যোগ করতে সাজান ক্লিক করুন"
+    },
+    "new_tab_category_pin": {
+        "message": "উপরে রাখুন"
+    },
+    "new_tab_folder_tip": {
+        "message": "খুলতে ক্লিক করুন · সম্পাদনা করতে সাজান ক্লিক করুন"
+    },
+    "new_tab_folder_edit": {
+        "message": "শর্টকাট সম্পাদনা"
+    },
+    "new_tab_folder_organize": {
+        "message": "সাজান"
+    },
+    "new_tab_folder_done": {
+        "message": "সম্পন্ন"
+    },
+    "new_tab_folder_edit_tip": {
+        "message": "টেনে সাজান · × হোমপেজে ফেরান · নিচে যোগ করা যায় · বন্ধ ক্লিক করলে কার্যকর হয়"
+    },
+    "new_tab_folder_name": {
+        "message": "ফোল্ডারের নাম"
+    },
+    "new_tab_folder_name_prompt": {
+        "message": "ফোল্ডারের নাম"
+    },
+    "new_tab_folder_default_name": {
+        "message": "নতুন ফোল্ডার"
+    },
+    "new_tab_folder_add": {
+        "message": "যোগ করুন"
+    },
+    "new_tab_folder_add_existing": {
+        "message": "এই পাতা থেকে যোগ করুন"
+    },
+    "new_tab_folder_add_custom": {
+        "message": "অথবা একটি কাস্টম লিংক যোগ করুন"
+    },
+    "new_tab_folder_pick": {
+        "message": "একটি শর্টকাট বেছে নিন…"
+    },
+    "new_tab_folder_eject": {
+        "message": "হোমপেজে ফেরান"
+    },
+    "new_tab_add_folder": {
+        "message": "ফোল্ডার যোগ করুন"
+    },
+    "new_tab_folder_edit_list_tip": {
+        "message": "শর্টকাট ফোল্ডারের সারিতে টেনে রাখলেই ঢুকে যাবে। হোমপেজে ফোল্ডার খুলে সাজান-ও ক্লিক করতে পারেন।"
+    },
+    "new_tab_title": {
+        "message": "BookmarkMars নতুন ট্যাব"
+    },
+    "new_tab_greeting_morning": {
+        "message": "সুপ্রভাত — ঘুরে দেখার জন্য তৈরি"
+    },
+    "new_tab_greeting_afternoon": {
+        "message": "শুভ অপরাহ্ন — কৌতূহল ধরে রাখুন"
+    },
+    "new_tab_greeting_evening": {
+        "message": "শুভ সন্ধ্যা — গুরুত্বপূর্ণটা খুঁজে নিন"
+    },
+    "new_tab_greeting_night": {
+        "message": "রাত গভীর, শান্ত মনে ব্রাউজ করুন"
+    },
+    "new_tab_search_engine_custom": {
+        "message": "কাস্টম অনুসন্ধান"
+    },
+    "new_tab_search_engine_chrome": {
+        "message": "ব্রাউজারের ডিফল্ট"
+    },
+    "new_tab_speech_search_listening": {
+        "message": "কণ্ঠ শনাক্ত হচ্ছে"
+    },
+    "new_tab_speech_search_error": {
+        "message": "ভয়েস সার্চ সমর্থিত নয়"
+    },
+    "new_tab_search_placeholder": {
+        "message": "কিছু লিখুন..."
+    },
+    "new_tab_bookmark_manage": {
+        "message": "বুকমার্ক"
+    },
+    "new_tab_search_engine_headline": {
+        "message": "অনুসন্ধান কনফিগ"
+    },
+    "new_tab_search_suggest_queries": {
+        "message": "অনুসন্ধান"
+    },
+    "new_tab_search_suggest_bookmarks": {
+        "message": "বুকমার্ক"
+    },
+    "new_tab_search_suggest_history": {
+        "message": "ইতিহাস"
+    },
+    "new_tab_search_engine_custom_title": {
+        "message": "নাম"
+    },
+    "new_tab_search_engine_custom_url_homepage": {
+        "message": "হোমপেজ"
+    },
+    "new_tab_search_engine_custom_url_results": {
+        "message": "কুয়েরি লিংক"
+    },
+    "new_tab_img_change_sug": {
+        "message": "শুধু VIP ব্যবহারকারীরা ওয়ালপেপার বদলাতে পারেন"
+    },
+    "new_tab_img_change_login_sug": {
+        "message": "এই ফিচার ব্যবহার করতে লগইন করতে হবে"
+    },
+    "new_tab_link_edit_headline": {
+        "message": "শর্টকাট সম্পাদনা"
+    },
+    "new_tab_drag_suggestions": {
+        "message": "কোনো সারিতে টেনে আনলে সেই জায়গা দখল হয়, আগের সারি এক ধাপ পিছিয়ে যায়।"
+    },
+    "new_tab_setting": {
+        "message": "সেটিংস"
+    },
+    "new_tab_link_edit": {
+        "message": "শর্টকাট সম্পাদনা"
+    },
+    "new_tab_bg_server_change": {
+        "message": "ব্যাকগ্রাউন্ড বদলান"
+    },
+    "new_tab_bg_upload_change": {
+        "message": "ব্যাকগ্রাউন্ড আপলোড করুন"
+    },
+    "new_tab_add_new_navigation": {
+        "message": "কাস্টম যোগ"
+    },
+    "new_tab_navigation_title": {
+        "message": "নাম"
+    },
+    "new_tab_navigation_url": {
+        "message": "লিংক"
+    },
+    "new_tab_add_navigation_url": {
+        "message": "যোগ করুন"
+    },
+    "language_zh_cn": {
+        "message": "中文(简体)"
+    },
+    "language_en": {
+        "message": "English"
+    },
+    "language_zh_tw": {
+        "message": "中文(繁體)"
+    },
+    "collect_need_login": {
+        "message": "ব্যবহারের আগে লগইন করুন"
+    },
+    "collect_folder_name_len_limit": {
+        "message": "নাম ফাঁকা রাখা যাবে না এবং সর্বোচ্চ {1}টি অক্ষর"
+    },
+    "collect_folder_desc_len_limit": {
+        "message": "বিবরণ সর্বোচ্চ {1}টি অক্ষর"
+    },
+    "collect_create_folder_first": {
+        "message": "আগে অন্তত একটি সংগ্রহ ফোল্ডার তৈরি করুন"
+    },
+    "collect_choose_folder_please": {
+        "message": "একটি সংগ্রহ ফোল্ডার বেছে নিন"
+    },
+    "collect_successfully": {
+        "message": "সংগ্রহ সফল হয়েছে"
+    },
+    "language_es": {
+        "message": "Español"
+    },
+    "language_fr": {
+        "message": "Français"
+    },
+    "language_pt": {
+        "message": "Português"
+    },
+    "language_ru": {
+        "message": "Русский"
+    },
+    "language_ja": {
+        "message": "日本語"
+    },
+    "language_de": {
+        "message": "Deutsch"
+    },
+    "language_ko": {
+        "message": "한국어"
+    },
+    "language_it": {
+        "message": "Italiano"
+    },
+    "language_id": {
+        "message": "Bahasa Indonesia"
+    },
+    "language_tr": {
+        "message": "Türkçe"
+    },
+    "language_pl": {
+        "message": "Polski"
+    },
+    "language_uk": {
+        "message": "Українська"
+    },
+    "language_nl": {
+        "message": "Nederlands"
+    },
+    "language_vi": {
+        "message": "Tiếng Việt"
+    },
+    "language_th": {
+        "message": "ไทย"
+    },
+    "language_ar": {
+        "message": "العربية"
+    },
+    "language_cl": {
+        "message": "Español (Chile)"
+    },
+    "language_he": {
+        "message": "עברית"
+    },
+    "language_hi": {
+        "message": "हिन्दी"
+    },
+    "language_mx": {
+        "message": "Español (México)"
+    },
+    "language_pt_br": {
+        "message": "Português (Brasil)"
+    },
+    "language_pt_pt": {
+        "message": "Português (Portugal)"
+    },
+    "language_ms": {
+        "message": "Bahasa Melayu"
+    },
+    "language_fil": {
+        "message": "Filipino"
+    },
+    "language_bn": {
+        "message": "বাংলা"
+    },
+    "language_fa": {
+        "message": "فارسی"
+    },
+    "language_ro": {
+        "message": "Română"
+    },
+    "language_cs": {
+        "message": "Čeština"
+    },
+    "language_sv": {
+        "message": "Svenska"
+    },
+    "language_el": {
+        "message": "Ελληνικά"
+    },
+    "language_hu": {
+        "message": "Magyar"
+    },
+    "language_ur": {
+        "message": "اردو"
+    },
+    "language_ta": {
+        "message": "தமிழ்"
+    },
+    "language_te": {
+        "message": "తెలుగు"
+    },
+    "language_da": {
+        "message": "Dansk"
+    },
+    "language_fi": {
+        "message": "Suomi"
+    },
+    "language_no": {
+        "message": "Norsk"
+    },
+    "language_bg": {
+        "message": "Български"
+    },
+    "language_sk": {
+        "message": "Slovenčina"
+    },
+    "language_hr": {
+        "message": "Hrvatski"
+    },
+    "language_sr": {
+        "message": "Српски"
+    },
+    "language_lt": {
+        "message": "Lietuvių"
+    },
+    "language_lv": {
+        "message": "Latviešu"
+    },
+    "language_et": {
+        "message": "Eesti"
+    },
+    "language_ca": {
+        "message": "Català"
+    }
+}
