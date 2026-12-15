@@ -33,7 +33,7 @@
         "message": "Påkallingsballen er ikke slått på. Gå til innstillingene for å slå den på."
     },
     "extension_desc": {
-        "message": "Et allsidig verktøy for bokmerker i nettleseren, med lokalt og eksternt søk, manuell og automatisk synkronisering, eksport og import av bokmerker, innstillinger for administrasjon, legge til, slette og redigere bokmerker, forskjønning av ny fane og andre funksjoner."
+        "message": "Bokmerkesynkronisering, eksport og import, administrasjonsinnstillinger, legge til, slette og redigere, lokalt og eksternt søk, ny fane."
     },
     "extension_last_update": {
         "message": "Sist oppdatert {1}"

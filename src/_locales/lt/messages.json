@@ -3,7 +3,7 @@
         "message": "BookmarkMars asistentas"
     },
     "extension_short_name": {
-        "message": "BM asistentas"
+        "message": "BM asistent"
     },
     "extension_version": {
         "message": "Versija V"
@@ -33,7 +33,7 @@
         "message": "Iškvietimo rutulys neįjungtas. Eikite į nustatymus ir jį įjunkite"
     },
     "extension_desc": {
-        "message": "Daugiafunkcė naršyklės žymių tvarkymo priemonė: vietinė ir nuotolinė žymių paieška, rankinis ir automatinis sinchronizavimas, žymių eksportas ir importas, valdymo sąsajos nustatymai, žymių pridėjimas, šalinimas ir keitimas, naujo skirtuko pagražinimas ir kitos funkcijos"
+        "message": "Žymių sinchronizavimas, eksportas ir importas, valdymo nustatymai, pridėjimas, šalinimas ir keitimas, vietinė ir nuotolinė paieška, naujas skirtukas."
     },
     "extension_last_update": {
         "message": "Paskutinį kartą atnaujinta {1}"

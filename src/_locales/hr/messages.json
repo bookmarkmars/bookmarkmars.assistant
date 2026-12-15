@@ -33,7 +33,7 @@
         "message": "Prizivna kugla nije uključena. Uključite je u postavkama."
     },
     "extension_desc": {
-        "message": "Višenamjenski alat za upravljanje knjižnim oznakama u pregledniku: lokalno i udaljeno pretraživanje, ručna i automatska sinkronizacija, izvoz i uvoz knjižnih oznaka, postavke sučelja za upravljanje, dodavanje, brisanje i uređivanje knjižnih oznaka, uljepšavanje nove kartice i druge značajke."
+        "message": "Sinkronizacija knjižnih oznaka, izvoz i uvoz, postavke upravljanja, dodavanje, brisanje i uređivanje, lokalno i udaljeno pretraživanje, nova kartica."
     },
     "extension_last_update": {
         "message": "Zadnji put ažurirano {1}"

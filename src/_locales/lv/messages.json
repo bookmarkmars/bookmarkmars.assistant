@@ -33,7 +33,7 @@
         "message": "Izsaukuma bumba nav ieslēgta. Dodieties uz iestatījumiem un ieslēdziet to"
     },
     "extension_desc": {
-        "message": "Daudzfunkcionāls pārlūka grāmatzīmju pārvaldības rīks: vietējā un attālā grāmatzīmju meklēšana, manuāla un automātiska sinhronizācija, grāmatzīmju eksportēšana un importēšana, pārvaldības saskarnes iestatījumi, grāmatzīmju pievienošana, dzēšana un rediģēšana, jaunas cilnes izdaiļošana un citas funkcijas"
+        "message": "Grāmatzīmju sinhronizācija, eksportēšana un importēšana, pārvaldības iestatījumi, pievienošana, dzēšana un rediģēšana, vietējā un attālā meklēšana, jauna cilne."
     },
     "extension_last_update": {
         "message": "Pēdējo reizi atjaunināts {1}"

@@ -3,7 +3,7 @@
         "message": "BookmarkMars Assistente"
     },
     "extension_short_name": {
-        "message": "BM Assistente"
+        "message": "BM Assist"
     },
     "extension_version": {
         "message": "Versão V"
@@ -33,7 +33,7 @@
         "message": "A bola de invocação não está ligada. Vá às Definições para a ligar."
     },
     "extension_desc": {
-        "message": "Ferramenta multifuncional para gerir marcadores do navegador, com pesquisa local e remota, sincronização manual e automática, exportação e importação, definições da interface de gestão, adição, eliminação e edição de marcadores, embelezamento do novo separador e outras funcionalidades."
+        "message": "Sincronização de marcadores, exportação e importação, definições de gestão, adição, eliminação e edição, pesquisa local e remota, novo separador."
     },
     "extension_last_update": {
         "message": "Última atualização a {1}"

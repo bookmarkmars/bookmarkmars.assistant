@@ -3,7 +3,7 @@
         "message": "BookmarkMars Assistente"
     },
     "extension_short_name": {
-        "message": "BM Assistente"
+        "message": "BM Assist"
     },
     "extension_version": {
         "message": "Versão V"
@@ -33,7 +33,7 @@
         "message": "A bola de invocação não está ligada. Vá em Configurações para ligá-la."
     },
     "extension_desc": {
-        "message": "Ferramenta multifuncional para gerenciar favoritos do navegador, com busca local e remota, sincronização manual e automática, exportação e importação, configurações da interface de gerenciamento, adição, exclusão e edição de favoritos, embelezamento da nova guia e outros recursos."
+        "message": "Sincronização de favoritos, exportação e importação, configurações de gerenciamento, adição, exclusão e edição, busca local e remota, nova guia."
     },
     "extension_last_update": {
         "message": "Última atualização em {1}"

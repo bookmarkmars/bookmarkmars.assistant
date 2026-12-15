@@ -33,7 +33,7 @@
         "message": "Bila de invocare nu este deschisă. Deschideți-o din setări"
     },
     "extension_desc": {
-        "message": "Instrument multifuncțional de gestionare a marcajelor din browser, cu căutare locală și la distanță, sincronizare manuală și automată, export și import, setări ale interfeței de administrare, adăugare, ștergere și modificare a marcajelor, înfrumusețarea filei noi și alte funcții"
+        "message": "Sincronizare marcaje, export și import, setări de administrare, adăugare, ștergere și modificare, căutare locală și la distanță, filă nouă."
     },
     "extension_last_update": {
         "message": "Ultima actualizare la {1}"

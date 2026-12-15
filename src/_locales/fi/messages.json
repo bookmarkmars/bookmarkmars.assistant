@@ -33,7 +33,7 @@
         "message": "Kutsupallo ei ole käytössä. Ota se käyttöön asetuksista."
     },
     "extension_desc": {
-        "message": "Monipuolinen kirjanmerkkien hallintatyökalu selaimeen: paikallinen ja etähaku, manuaalinen ja automaattinen synkronointi, kirjanmerkkien vienti ja tuonti, hallintanäkymän asetukset, kirjanmerkkien lisääminen, poistaminen ja muokkaaminen, uuden välilehden kaunistaminen ja muita toimintoja."
+        "message": "Kirjanmerkkien synkronointi, vienti ja tuonti, hallinta-asetukset, lisääminen, poistaminen ja muokkaaminen, paikallinen ja etähaku, uusi välilehti."
     },
     "extension_last_update": {
         "message": "Viimeksi päivitetty {1}"

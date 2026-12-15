@@ -33,7 +33,7 @@
         "message": "Åkallningskulan är inte öppen. Öppna den i inställningarna"
     },
     "extension_desc": {
-        "message": "Multifunktionellt verktyg för hantering av webbläsarbokmärken, med lokal och fjärrsökning, manuell och automatisk synkronisering, export och import, inställningar för administrationsgränssnittet, lägga till, ta bort och ändra bokmärken, utsmyckning av ny flik och andra funktioner"
+        "message": "Bokmärkessynkronisering, export och import, administrationsinställningar, lägga till, ta bort och ändra, lokal och fjärrsökning, ny flik."
     },
     "extension_last_update": {
         "message": "Senast uppdaterad {1}"

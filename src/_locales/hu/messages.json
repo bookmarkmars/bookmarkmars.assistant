@@ -3,7 +3,7 @@
         "message": "BookmarkMars Asszisztens"
     },
     "extension_short_name": {
-        "message": "BM Asszisztens"
+        "message": "BM Asziszt"
     },
     "extension_version": {
         "message": "Verzió V"
@@ -33,7 +33,7 @@
         "message": "Az idézőgömb nincs megnyitva. A megnyitáshoz lépjen a beállításokhoz."
     },
     "extension_desc": {
-        "message": "Többfunkciós böngésző-könyvjelzőkezelő: helyi és távoli keresés, kézi és automatikus szinkronizálás, export és import, a kezelőfelület beállításai, könyvjelzők hozzáadása, törlése és módosítása, valamint az új lap szépítése."
+        "message": "Könyvjelző-szinkronizálás, export és import, kezelőfelület-beállítások, hozzáadás, törlés és módosítás, helyi és távoli keresés, új lap."
     },
     "extension_last_update": {
         "message": "Utolsó frissítés: {1}"

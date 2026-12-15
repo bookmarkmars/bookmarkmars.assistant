@@ -33,7 +33,7 @@
         "message": "Hindi bukas ang bola ng pagtawag. Pumunta sa Mga Setting para buksan ito."
     },
     "extension_desc": {
-        "message": "Tool na may maraming gamit para pamahalaan ang mga bookmark ng browser: lokal at remote na paghahanap, manu-mano at awtomatikong pag-sync, pag-export at pag-import, mga setting ng interface ng pamamahala, pagdagdag, pagbura at pag-edit ng bookmark, pagpapaganda ng bagong tab, at iba pang function."
+        "message": "Pag-sync ng bookmark, pag-export at pag-import, setting ng pamamahala, pagdagdag, pagbura at pag-edit, lokal at remote na paghahanap, bagong tab."
     },
     "extension_last_update": {
         "message": "Huling na-update noong {1}"

@@ -33,7 +33,7 @@
         "message": "La bola d'invocació no està activada. Aneu a la configuració per activar-la"
     },
     "extension_desc": {
-        "message": "Eina multifunció per gestionar les adreces d'interès del navegador: cerca local i remota, sincronització manual i automàtica, exportació i importació, configuració de la interfície de gestió, afegir, suprimir i modificar adreces d'interès, embelliment de la pestanya nova i altres funcions"
+        "message": "Sincronització, exportació i importació d'adreces d'interès, configuració de gestió, afegir, suprimir i modificar, cerca local i remota, pestanya nova."
     },
     "extension_last_update": {
         "message": "Darrera actualització: {1}"

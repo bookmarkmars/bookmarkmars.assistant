@@ -33,7 +33,7 @@
         "message": "Bola seruan belum dibuka. Sila pergi ke Tetapan untuk membukanya."
     },
     "extension_desc": {
-        "message": "Alat pelbagai fungsi untuk mengurus penanda buku pelayar, termasuk carian tempatan dan jauh, penyegerakan manual dan automatik, eksport dan import, tetapan antara muka pengurusan, tambah, padam dan sunting penanda buku, pengindahan tab baharu serta fungsi lain."
+        "message": "Segerak penanda buku, eksport dan import, tetapan pengurusan, tambah, padam dan sunting, carian tempatan dan jauh, tab baharu."
     },
     "extension_last_update": {
         "message": "Kemas kini terakhir pada {1}"

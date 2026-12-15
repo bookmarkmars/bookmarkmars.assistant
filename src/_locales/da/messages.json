@@ -33,7 +33,7 @@
         "message": "Tilkaldekuglen er ikke åbnet. Gå til indstillinger for at åbne den."
     },
     "extension_desc": {
-        "message": "Multifunktionelt værktøj til browserbogmærker med lokal og fjernsøgning, manuel og automatisk synkronisering, eksport og import, indstillinger for administrationsfladen, tilføjelse, sletning og redigering af bogmærker samt forskønnelse af den nye fane."
+        "message": "Bogmærkesynkronisering, eksport og import, administrationsindstillinger, tilføjelse, sletning og redigering, lokal og fjernsøgning, ny fane."
     },
     "extension_last_update": {
         "message": "Senest opdateret {1}"

@@ -33,7 +33,7 @@
         "message": "Vyvolávacia guľa nie je zapnutá. Zapnite ju v nastaveniach."
     },
     "extension_desc": {
-        "message": "Viacúčelový nástroj na správu záložiek v prehliadači: lokálne a vzdialené vyhľadávanie, ručná a automatická synchronizácia, export a import záložiek, nastavenia správy, pridávanie, odstraňovanie a úprava záložiek, skrášlenie novej karty a ďalšie funkcie."
+        "message": "Synchronizácia záložiek, export a import, nastavenia správy, pridávanie, odstraňovanie a úprava, lokálne a vzdialené vyhľadávanie, nová karta."
     },
     "extension_last_update": {
         "message": "Naposledy aktualizované {1}"

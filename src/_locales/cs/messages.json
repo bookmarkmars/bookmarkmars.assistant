@@ -33,7 +33,7 @@
         "message": "Vyvolávací koule není zapnutá. Zapněte ji v nastavení"
     },
     "extension_desc": {
-        "message": "Multifunkční nástroj pro správu záložek v prohlížeči: místní i vzdálené hledání, ruční a automatická synchronizace, export a import, nastavení rozhraní správy, přidávání, mazání a úpravy záložek, úprava nové karty a další funkce"
+        "message": "Synchronizace záložek, export a import, nastavení správy, přidávání, mazání a úpravy, místní i vzdálené hledání, úprava nové karty."
     },
     "extension_last_update": {
         "message": "Naposledy aktualizováno {1}"

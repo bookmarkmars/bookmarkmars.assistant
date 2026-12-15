@@ -33,7 +33,7 @@
         "message": "Kutsumispall ei ole sisse lülitatud. Minge sätetesse ja lülitage see sisse"
     },
     "extension_desc": {
-        "message": "Mitmeotstarbeline brauseri järjehoidjate haldamise tööriist: kohalik ja kaugotsing, käsitsi ja automaatne sünkroonimine, järjehoidjate eksport ja import, haldusliidese sätted, järjehoidjate lisamine, kustutamine ja muutmine, uue vahelehe kujundamine ning muud funktsioonid"
+        "message": "Järjehoidjate sünkroonimine, eksport ja import, haldusseaded, lisamine, kustutamine ja muutmine, kohalik ja kaugotsing, uue vahelehe kujundamine."
     },
     "extension_last_update": {
         "message": "Viimati uuendatud {1}"
