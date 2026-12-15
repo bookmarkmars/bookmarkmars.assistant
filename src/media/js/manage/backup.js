@@ -78,11 +78,7 @@
 	        		return;
 	        	}
 
-        		s.requireFeature("sync", "#tool_backup").then((allowed) => {
-        			if(allowed){
-        				upload(e);
-        			}
-        		});
+        		upload(e);
         	});
         }
 

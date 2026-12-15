@@ -33,6 +33,22 @@
          * @type {boolean}
          */
         let updated = false;
+
+        /**
+         * Identifies the check that owns the open popup. Closing the popup or starting
+         * another check advances this so the old run stops and cannot update the next one.
+         *
+         * @type {number}
+         */
+        let checkRun = 0;
+
+        const startCheckRun = () => {
+            return ++checkRun;
+        };
+
+        const stopCheckRun = () => {
+            checkRun++;
+        };
 		
         /**
          * Initialises the behaviour settings
@@ -48,7 +64,7 @@
          *
          * @param {object }entries
          */
-        const initOverlay = (entries) => {
+        const initOverlay = (entries, runId) => {
             
             
             const entryObj = getFlatEntryList(entries);//获得目录+和url
@@ -59,7 +75,12 @@
             elements.progressBar = $("<div></div>").addClass($.cl.confirm.progressBar).html("<div></div>").appendTo(elements.modal);
             elements.progressLabel = $("<span></span>").addClass($.cl.confirm.checkUrlProgressLabel).html("<span>0</span>").appendTo(elements.modal);
 
+            const stillRunning = () => runId === checkRun;
+
             $.delay(200).then(() => {
+                if (!stillRunning()) {
+                    return;
+                }
                 elements.modal.addClass($.cl.confirm.urlCheckLoading);
             });
 
@@ -74,9 +95,12 @@
             };
 
             checkDirectories(entryObj.directories, results).then(() => {//检测文件夹
-              return checkListOfBookmarks(entryObj.bookmarks, results);
-            }).then(() => {
-                displayResultPage(results);
+              return checkListOfBookmarks(entryObj.bookmarks, results, stillRunning);
+            }).then((finished) => {
+                if (finished === false || !stillRunning()) {
+                    return;
+                }
+                displayResultPage(results, stillRunning);
             });
 
         };
@@ -86,7 +110,7 @@
          *
          * @param {object} results
          */
-        const displayResultPage = (results) => {
+        const displayResultPage = (results, stillRunning) => {
             const hasResults = results.count > 0;
             delete results.count;
 
@@ -99,7 +123,10 @@
             }
 
             $.delay(hasResults ? 500 : 0).then(() => {
-                
+                if (stillRunning && !stillRunning()) {
+                    return;
+                }
+
                 elements.modal.removeClass($.cl.confirm.urlCheckLoading);
                 elements.buttonWrapper.children("a." + $.cl.close).text(s.helper.i18n.get("overlay_close"));
 
@@ -509,7 +536,8 @@
          * Initialises the general eventhandlers
          */
         const initGeneralEvents = () => {
-            $(document).on($.opts.events.overlayClosed, () => { // reload sidebar if the overlay is getting closed and URLs got changed
+            const overlayEvent = $.opts.events.overlayClosed + ".linkcheck";
+            $(document).off(overlayEvent).on(overlayEvent, () => { // reload sidebar if the overlay is getting closed and URLs got changed
                 if (updated) {
                     updated = false;
                     s.helper.dao.call("reload", {type: "Update"}).then(()=>{
@@ -526,7 +554,8 @@
         };
         
        this.closeOverlay = () => {
-            
+            stopCheckRun();
+
             s.helper.util.triggerEvent("overlayClosed");//触发事件
             elements.overlay.removeClass($.cl.visible);
             $.delay(400).then(() => {
@@ -611,7 +640,7 @@
          * @param {object} results
          * @returns {Promise}
          */
-        const checkListOfBookmarks = (allBookmarks, results) => {
+        const checkListOfBookmarks = (allBookmarks, results, stillRunning) => {
             return new Promise((resolve) => {
                 let finished = 0;
                 let cursor = 0;
@@ -625,7 +654,12 @@
                     checkedIds[bookmark.id] = true;
                 });
 
+                const alive = () => !stillRunning || stillRunning();
+
                 const bump = () => {
+                    if (!alive()) {
+                        return;
+                    }
                     finished++;
                     if (totalBookmarks > 0) {
                         elements.progressBar.children("div").css("width", (finished / totalBookmarks * 100) + "%");
@@ -633,8 +667,17 @@
                     elements.progressLabel.children("span").eq(0).text(finished.toLocaleString());
                 };
 
+                const hostControllers = [];
+
+                const abortHosts = () => {
+                    hostControllers.forEach((controller) => {
+                        controller.abort();
+                    });
+                };
+
                 const hostUp = (url) => {
                     const controller = new AbortController();
+                    hostControllers.push(controller);
                     const timer = setTimeout(() => controller.abort(), 4000);
                     return fetch(url, {method: "HEAD", cache: "no-store", signal: controller.signal}).then((res) => {
                         clearTimeout(timer);
@@ -695,6 +738,9 @@
                 };
 
                 const checkOne = (bookmark) => {
+                    if (!alive()) {
+                        return Promise.resolve();
+                    }
                     let job = httpCache.get(bookmark.url);
                     if (!job) {
                         job = s.helper.dao.call("checkUrl", {url: bookmark.url, all: false, timeout: CHECK_TIMEOUT}).catch(() => {
@@ -716,6 +762,9 @@
                         const timer = setTimeout(release, 16000);
                         openJobs++;
                         job.then((response) => {
+                            if (!alive()) {
+                                return;
+                            }
                             classify(bookmark, response);
                         }).finally(() => {
                             clearTimeout(timer);
@@ -772,7 +821,7 @@
                 });
 
                 const worker = async () => {
-                    while (cursor < allBookmarks.length) {
+                    while (alive() && cursor < allBookmarks.length) {
                         const bookmark = allBookmarks[cursor++];
                         await checkOne(bookmark);
                     }
@@ -785,31 +834,57 @@
                 }
 
                 Promise.all(workers).then(() => {
+                    if (!alive()) {
+                        abortHosts();
+                        return "stopped";
+                    }
                     if (openJobs === 0) {
                         return null;
                     }
                     return new Promise((done) => {
                         const watch = setInterval(() => {
-                            if (openJobs === 0) {
+                            if (!alive() || openJobs === 0) {
                                 clearInterval(watch);
-                                done();
+                                done(alive() ? null : "stopped");
                             }
                         }, 200);
                         setTimeout(() => {
                             clearInterval(watch);
-                            done();
+                            done(alive() ? null : "stopped");
                         }, 20000);
                     });
-                }).then(() => networkUp).then((up) => {
+                }).then((flag) => {
+                    if (flag === "stopped" || !alive()) {
+                        abortHosts();
+                        return "stopped";
+                    }
+                    return networkUp;
+                }).then((up) => {
+                    if (up === "stopped" || !alive()) {
+                        return "stopped";
+                    }
                     if (up) {
                         networkBroken.forEach((entry) => {
                             results.broken.push(entry);
                             results.count++;
                         });
                     }
-                }).then(() => duplicatePromise).then(() => {
+                }).then((flag) => {
+                    if (flag === "stopped" || !alive()) {
+                        return "stopped";
+                    }
+                    return duplicatePromise;
+                }).then((flag) => {
+                    if (flag === "stopped" || !alive()) {
+                        resolve(false);
+                        return;
+                    }
                     $.delay(500).then(() => {
-                        resolve(results);
+                        if (!alive()) {
+                            resolve(false);
+                            return;
+                        }
+                        resolve(true);
                     });
                 });
             });
@@ -889,7 +964,8 @@
         }
   	    
   	    const createOverlay = (type,title, data)=>{
-  	    	
+  	    	const runId = startCheckRun();
+
   	    	$("#"+$.opts.ids.confirm.linkCheckModal).remove();
   	    	elements = s.helper.template.overlay(type, title,$.opts.ids.confirm.linkCheckModal);
             elements.overlay.data("info", data || {});
@@ -897,7 +973,7 @@
 			//modal
             elements.body = elements.modal.parents("body");
             
-            initOverlay(data);
+            initOverlay(data, runId);
   	    }
   	    
   	    

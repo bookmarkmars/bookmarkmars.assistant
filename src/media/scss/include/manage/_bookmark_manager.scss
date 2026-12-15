@@ -167,5 +167,47 @@ body > section#wrapper > main div.tab[data-name='tool'] > div[data-name='iexport
                 }
             }
         }
+
+        html[dir="rtl"] & div.show {
+            margin-left: 0;
+            margin-right: 18px;
+
+            > ul {
+                ul {
+                    padding: 0 40px 0 0;
+                }
+
+                li > input {
+                    margin-right: 0;
+                    margin-left: 5px;
+                }
+
+                li[data-type='dir'] > svg {
+                    margin-right: 0;
+                    margin-left: 7px;
+                }
+
+                li[data-type='dir'] > span.dir-bare {
+                    left: auto;
+                    right: 16px;
+                }
+
+                li:before {
+                    left: auto;
+                    right: -0.7em;
+                    border-style: none solid solid none;
+                }
+
+                > li:first-child:before {
+                    border-style: none none solid none;
+                }
+
+                li:not(:last-child):after {
+                    left: auto;
+                    right: -0.7em;
+                    border-style: none solid none none;
+                }
+            }
+        }
 	}
 }
