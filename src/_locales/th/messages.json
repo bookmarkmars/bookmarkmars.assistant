@@ -690,7 +690,7 @@
         "message": "เข้าสู่ระบบ"
     },
     "ucenter_motto_today": {
-        "message": "คุณพูดถูก ใครทำให้คุณผิด"
+        "message": "คุณพูดถูกเสมอ ใครจะยอมให้คุณผิดได้"
     },
     "ucenter_welcome": {
         "message": "ยินดีต้อนรับสู่ผู้ช่วย BookmarkMars"
@@ -1117,5 +1117,14 @@
     },
     "new_tab_greeting_night": {
         "message": "ราตรีสวัสดิ์ — โหมดโฟกัส"
+    },
+    "new_tab_nav_home": {
+        "message": "หน้าแรก"
+    },
+    "new_tab_nav_favorites": {
+        "message": "รายการโปรด"
+    },
+    "new_tab_nav_news": {
+        "message": "ข่าว"
     }
 }

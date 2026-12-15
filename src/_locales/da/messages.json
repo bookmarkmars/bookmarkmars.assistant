@@ -690,7 +690,7 @@
         "message": "Klik for at logge ind"
     },
     "ucenter_motto_today": {
-        "message": "Du har ret i alt. Det er bare dig, der tager fejl."
+        "message": "Du har altid ret — hvem skulle lade dig tage fejl?"
     },
     "ucenter_welcome": {
         "message": "Velkommen til BookmarkMars Assistent"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Hjem"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favoritter"
+    },
+    "new_tab_nav_news": {
+        "message": "Nyheder"
     }
 }

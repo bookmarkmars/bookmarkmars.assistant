@@ -690,7 +690,7 @@
         "message": "Clique para iniciar sessão"
     },
     "ucenter_motto_today": {
-        "message": "Tens razão em tudo. Afinal, quem te deixaria estar errado?"
+        "message": "Tens sempre razão — quem te deixaria estar errado?"
     },
     "ucenter_welcome": {
         "message": "Bem-vindo ao BookmarkMars Assistente"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Início"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favoritos"
+    },
+    "new_tab_nav_news": {
+        "message": "Notícias"
     }
 }

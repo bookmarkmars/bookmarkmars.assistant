@@ -368,6 +368,13 @@
 	                return this.helper.list.updateBookmarkBox();
 	            }).then(() => {
 	            	this.helper.bookmark.restorePins();
+	            	this.helper.i18n.applyTo(this.elm.root);
+	            	this.helper.i18n.applyTo(this.elm.header && this.elm.header[0]);
+	            	this.helper.i18n.applyTo(this.elm.sortBox && this.elm.sortBox[0]);
+	            	const frameDoc = this.elm.iframe && this.elm.iframe[0] && this.elm.iframe[0].contentDocument;
+	            	if (frameDoc && frameDoc.documentElement) {
+	            		frameDoc.documentElement.setAttribute("dir", "ltr");
+	            	}
 	            }).then(()=>{
 	            	return this.helper.styleHelper.addStylesheets(["basic"]);//基本刷新
 	            }).then(()=>{
@@ -482,6 +489,8 @@
 			this.elm.sortBox=$("<div id=\"" + $.opts.ids.sidebar.bookmarkBox.sort + "\" ></div>")
 							.append(filter)
 							.appendTo(this.elm.sidebar);
+			this.helper.i18n.applyTo(this.elm.header && this.elm.header[0]);
+			this.helper.i18n.applyTo(this.elm.sortBox && this.elm.sortBox[0]);
 		}
         
 
@@ -520,6 +529,7 @@
                 host.style.setProperty(pair[0], pair[1], "important");
             });
             document.body.appendChild(host);
+            this.helper.i18n.applyTo(host);
             const shadow = host.attachShadow({mode: "closed"});
             this.elm.root = host;
             this.elm.shadow = shadow;
@@ -531,9 +541,6 @@
                 this.elm.iframe = $("<iframe id=\"" + $.opts.ids.page.iframe + "\"></iframe>")
                     .addClass(["notranslate"])// 'notranslate' prevents Google translator from translating the content of the sidebar
                     .appendTo($(shadow));
-
-                $("body").attr($.attr.uid, uid);
-
 
                 //添加toast
                 this.elm.toast=$("<div id=\"" + $.opts.ids.confirm.toast + "\" ></div>")
@@ -547,6 +554,10 @@
 
                 //处理body
                 this.elm.iframeBody = this.elm.iframe.find("body");
+                const frameDoc = this.elm.iframe[0] && this.elm.iframe[0].contentDocument;
+                if (frameDoc && frameDoc.documentElement) {
+                    frameDoc.documentElement.setAttribute("dir", "ltr");
+                }
 
                 //section
                 const pageType = this.helper.util.getPageType();

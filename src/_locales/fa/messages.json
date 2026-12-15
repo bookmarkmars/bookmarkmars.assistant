@@ -690,7 +690,7 @@
         "message": "برای ورود کلیک کنید"
     },
     "ucenter_motto_today": {
-        "message": "هرچه می‌گویی درست است؛ مگر کسی گفته تو اشتباه می‌کنی؟"
+        "message": "هرچه می‌گویی درست است — چه کسی بگذارد اشتباه کنی؟"
     },
     "ucenter_welcome": {
         "message": "به BookmarkMars دستیار خوش آمدید"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "خانه"
+    },
+    "new_tab_nav_favorites": {
+        "message": "علاقه‌مندی‌ها"
+    },
+    "new_tab_nav_news": {
+        "message": "اخبار"
     }
 }

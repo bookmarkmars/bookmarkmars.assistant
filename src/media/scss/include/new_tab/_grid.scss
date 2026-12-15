@@ -1,7 +1,7 @@
-// Inside the shortcut block so top/bottom follow that section. Left stays on the column.
+// Inside the shortcut block so top/bottom follow that section. Start edge follows direction.
 div#grid > nav.nt-cats {
     position: absolute;
-    left: 1px;
+    inset-inline-start: 1px;
     top: 0;
     bottom: 5px;
     height: auto;
@@ -124,6 +124,7 @@ div#grid {
     width: max-content;
     margin: 0 auto;
     // Same horizontal place as the old padded box + translateX(-15px)
+    // Positive shift clears the rail on the left. RTL clears the rail on the right.
     transform: translateX(53px);
   }
 
@@ -174,7 +175,7 @@ div#grid {
   }
 
   > .nt-stage > div.scroll-left {
-    left: -44px;
+    inset-inline-start: -44px;
 
     > p {
       background-image: img('icon/newtab/icon-scroll-left.png');
@@ -182,7 +183,7 @@ div#grid {
   }
 
   > .nt-stage > div.scroll-right {
-    right: -44px;
+    inset-inline-end: -44px;
 
     > p {
       background-image: img('icon/newtab/icon-scroll-right.png');
@@ -193,7 +194,7 @@ div#grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     align-content: start;
-    text-align: left;
+    text-align: start;
     width: min-content;
     margin: 0;
     // Two tile rows (112px) plus the 4px row gap, so one row keeps the same block
@@ -285,6 +286,20 @@ form#search.hidden ~ div#grid {
 }
 
 // Narrow viewports: keep categories above the tiles so the left pager stays usable
+html[dir="rtl"] div#grid > .nt-stage {
+  transform: translateX(-53px);
+}
+
+html[dir="rtl"] div#grid > .nt-stage > div.scroll-left > p,
+html[dir="rtl"] div#grid > .nt-stage > div.scroll-right > p {
+  transform: translateX(-50%) translateY(-50%) scaleX(-1);
+}
+
+html[dir="rtl"] div#grid > .nt-stage > div.scroll-left:hover > p,
+html[dir="rtl"] div#grid > .nt-stage > div.scroll-right:hover > p {
+  transform: translateX(-50%) translateY(-50%) scale(1.06) scaleX(-1);
+}
+
 @media (max-width: 760px) {
   div#grid > nav.nt-cats {
     position: static;
@@ -292,6 +307,7 @@ form#search.hidden ~ div#grid {
     bottom: auto;
     height: auto;
     left: auto;
+    inset-inline-start: auto;
     width: auto;
     min-height: 0;
     flex-direction: row;
@@ -309,17 +325,19 @@ form#search.hidden ~ div#grid {
     }
   }
 
+  div#grid > .nt-stage,
+  html[dir="rtl"] div#grid > .nt-stage {
+    transform: none;
+  }
+
   div#grid {
-    > .nt-stage {
-      transform: none;
-    }
 
     > .nt-stage > ul {
       min-height: 0;
     }
 
     > .nt-stage > div.scroll-left {
-      left: -40px;
+      inset-inline-start: -40px;
     }
   }
 }

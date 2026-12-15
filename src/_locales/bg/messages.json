@@ -690,7 +690,7 @@
         "message": "Щракнете, за да влезете"
     },
     "ucenter_motto_today": {
-        "message": "Всичко, което казваш, е вярно — кой би те оставил да грешиш?"
+        "message": "Винаги си прав — кой би те оставил да грешиш?"
     },
     "ucenter_welcome": {
         "message": "Добре дошли в BookmarkMars Асистент"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Начало"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Любими"
+    },
+    "new_tab_nav_news": {
+        "message": "Новини"
     }
 }

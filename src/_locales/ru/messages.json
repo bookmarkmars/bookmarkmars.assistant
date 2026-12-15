@@ -690,7 +690,7 @@
         "message": "Войти"
     },
     "ucenter_motto_today": {
-        "message": "Ты прав, кто заставил тебя ошибиться"
+        "message": "Ты всегда прав — кто позволит тебе ошибаться?"
     },
     "ucenter_welcome": {
         "message": "Добро пожаловать в BookmarkMars Ассистент"
@@ -1117,5 +1117,14 @@
     },
     "new_tab_greeting_night": {
         "message": "Доброй ночи — тихий режим"
+    },
+    "new_tab_nav_home": {
+        "message": "Главная"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Избранное"
+    },
+    "new_tab_nav_news": {
+        "message": "Новости"
     }
 }

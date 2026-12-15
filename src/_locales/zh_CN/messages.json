@@ -1117,5 +1117,14 @@
     },
     "language_mx": {
         "message": "Español (México)"
+    },
+    "new_tab_nav_home": {
+        "message": "首页"
+    },
+    "new_tab_nav_favorites": {
+        "message": "常用"
+    },
+    "new_tab_nav_news": {
+        "message": "新闻"
     }
 }

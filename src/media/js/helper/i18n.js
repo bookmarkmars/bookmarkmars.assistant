@@ -32,6 +32,27 @@
         let langVars = {};
         let dir = null;
 
+        const ownDocument = () => {
+            const protocol = (typeof location !== "undefined" && location.protocol) || "";
+            return protocol === "chrome-extension:"
+                || protocol === "moz-extension:"
+                || protocol === "safari-web-extension:";
+        };
+
+        /**
+         * Sets direction on one of our own elements. A data attribute does not
+         * change layout; dir and lang do, so they stay on documents we own.
+         *
+         * @param {Element} node
+         */
+        this.applyTo = (node) => {
+            if (!node || !node.setAttribute) {
+                return;
+            }
+            node.setAttribute("dir", dir || "ltr");
+            node.setAttribute("lang", (language || "").replace(/_/g, "-"));
+        };
+
         /**
          * Initialises the language file
          *
@@ -43,9 +64,10 @@
                     language = obj.language;
                     langVars = obj.vars;
                     dir = obj.dir;
-                    if (typeof document !== "undefined" && document.documentElement) {
-                        document.documentElement.setAttribute("dir", dir || "ltr");
-                        document.documentElement.setAttribute("lang", (language || "").replace(/_/g, "-"));
+                    // New tab, settings, and the side panel are our documents.
+                    // A content script must not write dir onto the site's <html>.
+                    if (ownDocument() && typeof document !== "undefined" && document.documentElement) {
+                        this.applyTo(document.documentElement);
                     }
                     resolve();
                 });

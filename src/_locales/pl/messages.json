@@ -690,7 +690,7 @@
         "message": "Zaloguj się"
     },
     "ucenter_motto_today": {
-        "message": "Masz rację, kto cię skłonił do błędu"
+        "message": "Zawsze masz rację — kto pozwoliłby ci się mylić?"
     },
     "ucenter_welcome": {
         "message": "Witamy w Asystent BookmarkMars"
@@ -1117,5 +1117,14 @@
     },
     "new_tab_greeting_night": {
         "message": "Dobranoc — tryb skupienia"
+    },
+    "new_tab_nav_home": {
+        "message": "Start"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Ulubione"
+    },
+    "new_tab_nav_news": {
+        "message": "Wiadomości"
     }
 }

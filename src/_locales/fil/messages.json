@@ -690,7 +690,7 @@
         "message": "I-click ako para mag-log in"
     },
     "ucenter_motto_today": {
-        "message": "Tama ang lahat ng sinasabi mo. Sino bang papayag na ikaw ang mali?"
+        "message": "Tama ka palagi — sino ang papayag na magkamali ka?"
     },
     "ucenter_welcome": {
         "message": "Maligayang pagdating sa BookmarkMars Katulong"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Home"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Mga Paborito"
+    },
+    "new_tab_nav_news": {
+        "message": "Balita"
     }
 }

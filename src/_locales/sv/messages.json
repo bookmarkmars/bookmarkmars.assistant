@@ -690,7 +690,7 @@
         "message": "Klicka för att logga in"
     },
     "ucenter_motto_today": {
-        "message": "Allt du säger är rätt; vem skulle få dig att vara den som har fel?"
+        "message": "Du har alltid rätt — vem skulle låta dig ha fel?"
     },
     "ucenter_welcome": {
         "message": "Välkommen till BookmarkMars Assistent"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Hem"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favoriter"
+    },
+    "new_tab_nav_news": {
+        "message": "Nyheter"
     }
 }

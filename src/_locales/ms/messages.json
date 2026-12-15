@@ -690,7 +690,7 @@
         "message": "Klik saya untuk log masuk"
     },
     "ucenter_motto_today": {
-        "message": "Apa sahaja yang anda kata memang betul. Siapa pula yang benarkan anda salah?"
+        "message": "Apa yang kamu kata sentiasa betul — siapa pula yang benarkan kamu salah?"
     },
     "ucenter_welcome": {
         "message": "Selamat datang ke BookmarkMars Pembantu"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Laman utama"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Kegemaran"
+    },
+    "new_tab_nav_news": {
+        "message": "Berita"
     }
 }

@@ -690,7 +690,7 @@
         "message": "লগইন করতে আমাকে ক্লিক করুন"
     },
     "ucenter_motto_today": {
-        "message": "তুমি যা বল সব ঠিক। তোমাকে ভুল বলবেই বা কে?"
+        "message": "তুমি যা বলো সব ঠিক — তোমাকে ভুল হতে কে দেবে?"
     },
     "ucenter_welcome": {
         "message": "BookmarkMars সহকারীতে স্বাগতম"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "হোম"
+    },
+    "new_tab_nav_favorites": {
+        "message": "পছন্দের"
+    },
+    "new_tab_nav_news": {
+        "message": "সংবাদ"
     }
 }

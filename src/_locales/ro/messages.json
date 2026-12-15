@@ -690,7 +690,7 @@
         "message": "Clic pentru conectare"
     },
     "ucenter_motto_today": {
-        "message": "Tot ce spui tu e corect; cine te-ar face pe tine cel care greșește?"
+        "message": "Tot ce spui e adevărat — cine te-ar lăsa să greșești?"
     },
     "ucenter_welcome": {
         "message": "Bun venit la BookmarkMars Asistent"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Acasă"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favorite"
+    },
+    "new_tab_nav_news": {
+        "message": "Știri"
     }
 }

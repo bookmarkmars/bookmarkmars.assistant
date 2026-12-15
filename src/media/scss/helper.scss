@@ -157,7 +157,9 @@ section#helper {
       top: 5px;
       bottom: 0;
       margin: 10 10px;
-      left: 0px;
+      inset-inline-start: 0;
+      left: auto;
+      right: auto;
       width: calc(100% - 20px);
       height: $__searchInputHeight;
       background-color: $__searchFieldBackground;
@@ -176,7 +178,8 @@ section#helper {
         border: 0;
         background: transparent;
         color: $__foregroundColor;
-        padding: 0 5px 0 12px;
+        padding-block: 0;
+        padding-inline: 12px 5px;
 
         &::-webkit-input-placeholder {
           color: $__foregroundColor;
@@ -192,8 +195,8 @@ section#helper {
         display: inline-block;
         height: $__searchInputHeight;
         width: $__searchInputHeight;
-        border-top-right-radius: 10px;
-        border-bottom-right-radius: 10px;
+        border-start-end-radius: 10px;
+        border-end-end-radius: 10px;
         cursor: pointer;
         transition: background-color 0.3s;
         float: right;
@@ -212,9 +215,14 @@ section#helper {
       }
       
     }
+
+    &[dir="rtl"] > div.search-box > a.search-button,
+    &[dir="rtl"] > div.search-box > a.search-clear {
+      float: left;
+    }
     
     > div.tool-box {
-        
+        direction: ltr;
         height: calc(#{$__sidebarHeaderHeight} - #{$__searchInputHeight} - 20px);
         width: 100%;
         margin-top: calc(#{$__searchInputHeight} + 0px );
@@ -309,7 +317,7 @@ section#helper {
           >span,
           >label,
           >select{
-              margin-right: 15px;
+              margin-inline-end: 15px;
               cursor:pointer;
           }
           
@@ -351,7 +359,8 @@ section#helper {
               display: inline-block;
               width: 16px;
               height: 16px;
-              margin: 0 15px 0 16px;
+              margin-block: 0;
+              margin-inline: 16px 15px;
               pointer-events: none;
               flex-shrink: 0;
               

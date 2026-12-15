@@ -690,7 +690,7 @@
         "message": "Anmelden"
     },
     "ucenter_motto_today": {
-        "message": "Du hast recht, wer hat dich irregeführt"
+        "message": "Du hast immer recht — wer ließe dich schon irren?"
     },
     "ucenter_welcome": {
         "message": "Willkommen beim BookmarkMars Assistent"
@@ -1117,5 +1117,14 @@
     },
     "new_tab_greeting_night": {
         "message": "Gute Nacht — ruhiger Fokus"
+    },
+    "new_tab_nav_home": {
+        "message": "Start"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favoriten"
+    },
+    "new_tab_nav_news": {
+        "message": "Nachrichten"
     }
 }

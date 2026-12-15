@@ -187,14 +187,30 @@
             };
         };
 
+        // Catalog titles exist only for Chinese. These three tabs otherwise stay the English default.
+        const NAV_TITLE_KEYS = {
+            pinned: "new_tab_nav_home",
+            favorites: "new_tab_nav_favorites",
+            news: "new_tab_nav_news"
+        };
+
         const localizeTitle = (item, lang) => {
-            if (!item || !item.lang) {
-                return item && item.title;
+            if (item && item.lang) {
+                const loc = item.lang[lang]
+                    || ((lang === "mx" || lang === "cl") && item.lang.es)
+                    || (lang !== "en" && item.lang.en);
+                if (loc && loc.title) {
+                    return loc.title;
+                }
             }
-            const loc = item.lang[lang]
-                || ((lang === "mx" || lang === "cl") && item.lang.es)
-                || (lang !== "en" && item.lang.en);
-            return (loc && loc.title) || item.title;
+            const key = item && NAV_TITLE_KEYS[item.id];
+            if (key && lang && lang !== "en") {
+                const text = n.helper.i18n.get(key);
+                if (text) {
+                    return text;
+                }
+            }
+            return item && item.title;
         };
 
         const normalizeItem = (item, lang, categoryId) => {

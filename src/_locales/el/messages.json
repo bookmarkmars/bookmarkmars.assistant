@@ -690,7 +690,7 @@
         "message": "Κλικ για είσοδο"
     },
     "ucenter_motto_today": {
-        "message": "Όσα λες είναι σωστά· ποιος θα σε έκανε αυτόν που κάνει λάθος;"
+        "message": "Ό,τι λες είναι σωστό — ποιος θα σε άφηνε να κάνεις λάθος;"
     },
     "ucenter_welcome": {
         "message": "Καλώς ήρθατε στο BookmarkMars Βοηθός"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Αρχική"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Αγαπημένα"
+    },
+    "new_tab_nav_news": {
+        "message": "Ειδήσεις"
     }
 }

@@ -690,7 +690,7 @@
         "message": "Login"
     },
     "ucenter_motto_today": {
-        "message": "You are right, who made you wrong"
+        "message": "You're always right — who would let you be wrong?"
     },
     "ucenter_welcome": {
         "message": "Welcome to BookmarkMars Assistant"
@@ -1117,5 +1117,14 @@
     },
     "language_mx": {
         "message": "Español (México)"
+    },
+    "new_tab_nav_home": {
+        "message": "Home"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favorites"
+    },
+    "new_tab_nav_news": {
+        "message": "News"
     }
 }

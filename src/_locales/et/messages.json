@@ -690,7 +690,7 @@
         "message": "Klõpsake, et sisse logida"
     },
     "ucenter_motto_today": {
-        "message": "Kõik, mida ütled, on õige — kes ütleks, et eksid"
+        "message": "Sul on alati õigus — kes laseks sul eksida?"
     },
     "ucenter_welcome": {
         "message": "Tere tulemast BookmarkMars assistenti"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Avaleht"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Lemmikud"
+    },
+    "new_tab_nav_news": {
+        "message": "Uudised"
     }
 }

@@ -690,7 +690,7 @@
         "message": "உள்நுழைய என்னைக் கிளிக் செய்யவும்"
     },
     "ucenter_motto_today": {
-        "message": "நீங்கள் சொல்வதெல்லாம் சரி; தவறு செய்பவர் நீங்கள்தான்"
+        "message": "நீ சொல்வதெல்லாம் சரி — உன்னைத் தவறாக இருக்க யார் விடுவார்கள்?"
     },
     "ucenter_welcome": {
         "message": "BookmarkMars உதவியாளருக்கு வரவேற்கிறோம்"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "முகப்பு"
+    },
+    "new_tab_nav_favorites": {
+        "message": "பிடித்தவை"
+    },
+    "new_tab_nav_news": {
+        "message": "செய்திகள்"
     }
 }

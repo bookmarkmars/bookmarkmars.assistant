@@ -690,7 +690,7 @@
         "message": "لاگ ان کے لیے مجھے کلک کریں"
     },
     "ucenter_motto_today": {
-        "message": "آپ کی ہر بات درست ہے، یہ اور بات ہے کہ غلط آپ ہی ہیں"
+        "message": "تم جو کہو سب درست ہے — تمہیں غلط کون ہونے دے گا؟"
     },
     "ucenter_welcome": {
         "message": "BookmarkMars معاون میں خوش آمدید"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "ہوم"
+    },
+    "new_tab_nav_favorites": {
+        "message": "پسندیدہ"
+    },
+    "new_tab_nav_news": {
+        "message": "خبریں"
     }
 }

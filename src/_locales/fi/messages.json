@@ -690,7 +690,7 @@
         "message": "Napsauta kirjautuaksesi"
     },
     "ucenter_motto_today": {
-        "message": "Kaikki mitä sanot, on oikein — kukapa antaisi sinun olla väärässä?"
+        "message": "Olet aina oikeassa — kuka antaisi sinun olla väärässä?"
     },
     "ucenter_welcome": {
         "message": "Tervetuloa BookmarkMars Avustajaan"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Koti"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Suosikit"
+    },
+    "new_tab_nav_news": {
+        "message": "Uutiset"
     }
 }

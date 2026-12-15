@@ -690,7 +690,7 @@
         "message": "Kliknite za prijavu"
     },
     "ucenter_motto_today": {
-        "message": "Sve što kažeš je točno — tko bi te pustio da griješiš?"
+        "message": "Uvijek si u pravu — tko bi te pustio da pogriješiš?"
     },
     "ucenter_welcome": {
         "message": "Dobrodošli u BookmarkMars Asistent"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Početna"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Favoriti"
+    },
+    "new_tab_nav_news": {
+        "message": "Vijesti"
     }
 }

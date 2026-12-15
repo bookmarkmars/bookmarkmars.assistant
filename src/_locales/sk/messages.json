@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Domov"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Obľúbené"
+    },
+    "new_tab_nav_news": {
+        "message": "Správy"
     }
 }

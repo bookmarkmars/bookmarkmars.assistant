@@ -690,7 +690,7 @@
         "message": "Accedi"
     },
     "ucenter_motto_today": {
-        "message": "Hai ragione, chi ti ha fatto sbagliare"
+        "message": "Hai sempre ragione — chi ti lascerebbe avere torto?"
     },
     "ucenter_welcome": {
         "message": "Benvenuto in Assistente BookmarkMars"
@@ -1117,5 +1117,14 @@
     },
     "new_tab_greeting_night": {
         "message": "Buonanotte — modalità focus"
+    },
+    "new_tab_nav_home": {
+        "message": "Home"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Preferiti"
+    },
+    "new_tab_nav_news": {
+        "message": "Notizie"
     }
 }

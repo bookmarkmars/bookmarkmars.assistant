@@ -690,7 +690,7 @@
         "message": "Klikněte pro přihlášení"
     },
     "ucenter_motto_today": {
-        "message": "Vše, co říkáš, je správně; kdo by z tebe dělal toho, kdo se mýlí?"
+        "message": "Všechno, co říkáš, je správně — kdo by tě nechal mýlit se?"
     },
     "ucenter_welcome": {
         "message": "Vítejte v BookmarkMars Asistent"
@@ -1192,5 +1192,14 @@
     },
     "language_ca": {
         "message": "Català"
+    },
+    "new_tab_nav_home": {
+        "message": "Domů"
+    },
+    "new_tab_nav_favorites": {
+        "message": "Oblíbené"
+    },
+    "new_tab_nav_news": {
+        "message": "Zprávy"
     }
 }
