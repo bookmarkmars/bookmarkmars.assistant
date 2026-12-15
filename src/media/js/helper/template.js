@@ -39,6 +39,12 @@
 
             ext.helper.styleHelper.addStylesheets(["popup"], ret.overlay,id!=null?true:false);
 
+            const frame = ret.overlay[0];
+            const frameDoc = frame && (frame.contentDocument || (frame.contentWindow && frame.contentWindow.document));
+            if (frameDoc && frameDoc.documentElement && ext.helper.i18n) {
+                ext.helper.i18n.applyTo(frameDoc.documentElement);
+            }
+
             const iframeBody = ret.overlay.find("body");
 
             ret.modal = $("<div></div>")

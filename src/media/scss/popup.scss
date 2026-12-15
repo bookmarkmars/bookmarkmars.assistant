@@ -671,3 +671,163 @@ div.modal {
 
 @import "include/linkchecker";
 @import "include/new_tab/popup";
+
+// Popup documents get dir from the UI language. English and Chinese stay on the
+// physical rules above. Hebrew, Arabic, Persian, and Urdu start on the right.
+html[dir="rtl"] div.modal {
+
+  > header {
+    padding: 0 52px 0 75px;
+
+    &::before {
+      left: auto;
+      right: 15px;
+    }
+
+    > a.close {
+      right: auto;
+      left: 15px;
+    }
+  }
+
+  > div.disclaimer {
+    margin-left: 0;
+    margin-right: 25px;
+  }
+
+  > a.preview, > span.preview {
+
+    > img, > span.icon {
+      margin: 0 0 0 20px;
+    }
+  }
+
+  > menu.buttons {
+    right: auto;
+    left: 20px;
+  }
+
+  input[name="url"] {
+    direction: ltr;
+    text-align: left;
+  }
+
+  &[data-type='infos'] > ul.breadcrumb {
+    float: left;
+
+    &::before {
+      left: auto;
+      right: 0;
+      background: linear-gradient(to left, $contentBackground 0%, transparent 100%);
+    }
+
+    > li {
+      padding: 0 8px 0 5px;
+
+      + li {
+        padding-left: 5px;
+        padding-right: 25px;
+      }
+
+      &:last-child {
+        margin-right: 0;
+        margin-left: 12px;
+      }
+
+      &::before {
+        right: auto;
+        left: -36px;
+        border-left-color: transparent;
+        border-right-color: $contentBackground;
+      }
+
+      &::after {
+        right: auto;
+        left: -24px;
+        border-left-color: transparent;
+        border-right-color: rgba(0, 0, 0, 0.05);
+      }
+    }
+  }
+
+  &[data-type='collect'] {
+
+    > ul.collect > li {
+
+      > button.edit {
+        float: left;
+        margin-right: 0;
+        margin-left: 20px;
+      }
+
+      > a.name {
+        margin-left: 0;
+        margin-right: 50px;
+
+        &.lock::before,
+        &.unlock::before {
+          left: auto;
+          right: 45px;
+        }
+      }
+    }
+
+    > ul.folder > li > a.name {
+      margin-left: 0;
+      margin-right: 30px;
+    }
+
+    > menu.buttons {
+      float: left;
+      right: auto;
+      left: 20px;
+    }
+  }
+}
+
+html[dir="rtl"] div.modal[data-type='searchEngine'] > div.scroll-box > ul:not([data-type='custom']) > li,
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > ul:not([data-type='custom']) > li {
+  padding: 0 32px 0 5px;
+
+  > div.checkbox {
+    left: auto;
+    right: 0;
+  }
+
+  > a > img,
+  > span > img {
+    margin-right: 0;
+    margin-left: 8px;
+  }
+
+  > span {
+    margin-left: 0;
+    margin-right: 10px;
+  }
+}
+
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > ul:not([data-type='custom']) > li.lock > div {
+  left: auto;
+  right: 0;
+
+  > img {
+    margin-right: 0;
+    margin-left: 8px;
+  }
+}
+
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.suggestions {
+  margin-left: 0;
+  margin-right: 25px;
+}
+
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.add,
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.nt-add-folder {
+  margin-left: 0;
+  margin-right: 20px;
+
+  > img {
+    margin-right: 0;
+    margin-left: 5px;
+  }
+}

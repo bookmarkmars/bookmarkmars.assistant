@@ -51,6 +51,7 @@
 				
 				ext.elm.sortBox.find("select[data-type='field'] option[data-value='"+sort.name+"']").attr("selected","selected");
 	            ext.elm.sortBox.find("select[data-type='order'] option[data-value='"+sort.dir+"']").attr("selected","selected");
+	            this.fitSortSelects();
                 
                 //剔除所有add类
                 ext.elm.bookmarkBox.all.children("a[" + $.attr.name + "='add']").remove();
@@ -356,7 +357,7 @@
                 }else{
                 	
                 	$("<span></span>")
-                	.css("right","45px")
+                	.css(ext.helper.i18n.isRtl() ? {left: "45px", right: "auto"} : {right: "45px"})
                 	.addClass($.cl.add)
                 	.attr($.attr.title,ext.helper.i18n.get("sidebar_opreate_add"))
                 	.appendTo(entryContent);//添加书签
@@ -408,13 +409,40 @@
             
             if(searchBox){
 				entryContent.find("span."+$.cl.drag.trigger).remove();//取消拖拽
-				entryContent.find("span."+$.cl.edit).css("right","20px")
-				entryContent.find("span."+$.cl.add).css("right","50px")
+				entryContent.find("span."+$.cl.edit).css(ext.helper.i18n.isRtl() ? {left: "20px", right: "auto"} : {right: "20px"})
+				entryContent.find("span."+$.cl.add).css(ext.helper.i18n.isRtl() ? {left: "50px", right: "auto"} : {right: "50px"})
 			}
             
             return entry;
         };
         
+        /**
+         * Sizes each sort dropdown to the selected word, not the longest option.
+         */
+        this.fitSortSelects = () => {
+            if (!ext.elm.sortBox) {
+                return;
+            }
+            ext.elm.sortBox.find("select").forEach((node) => {
+                if (!node.options || !node.options.length || !node.ownerDocument || !node.ownerDocument.body) {
+                    return;
+                }
+                const option = node.selectedIndex >= 0 ? node.options[node.selectedIndex] : node.querySelector("option[selected]");
+                if (!option) {
+                    return;
+                }
+                const doc = node.ownerDocument;
+                const probe = doc.createElement("span");
+                const font = doc.defaultView.getComputedStyle(node).font;
+                probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;";
+                probe.style.font = font;
+                probe.textContent = option.text;
+                doc.body.appendChild(probe);
+                node.style.width = (probe.offsetWidth + 22) + "px";
+                probe.remove();
+            });
+        };
+
         /**
          * Changes the sort direction and updates the bookmark list
          *

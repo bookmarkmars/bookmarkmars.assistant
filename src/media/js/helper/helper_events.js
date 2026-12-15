@@ -278,6 +278,7 @@
         	});
         	
         	ext.elm.sortBox.find("select[data-type='field']").on("change", (e) => { //sort
+                ext.helper.list.fitSortSelects();
                 
                 const options=$(e.target).find("option");
                	
@@ -292,6 +293,7 @@
             });
             
             ext.elm.sortBox.find("select[data-type='order']").on("change", (e) => { //sort
+                ext.helper.list.fitSortSelects();
                 
                 const options=$(e.target).find("option");
                	

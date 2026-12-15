@@ -518,6 +518,64 @@ section#helper {
       }
     }
 
+    // dir is on this scroll box, not on an ancestor of #helper.
+    // English and Chinese stay on the physical left/right rules above.
+    &[dir="rtl"] {
+
+      > ul, > div.pinned > ul {
+
+        a > img,
+        a > span.icon {
+          margin-right: 0;
+          margin-left: $__bookmarksHorizontalPadding;
+        }
+
+        a.dir.has-arrow {
+          padding-right: 15px;
+
+          &::before {
+            left: auto;
+            right: 5px;
+            border-left-color: transparent;
+            border-right-color: $__textColor;
+            transform-origin: 75% 50%;
+          }
+
+          &.opened:not(.animated), &.animated:not(.opened) {
+
+            &::before {
+              transform: rotateZ(-90deg);
+            }
+          }
+        }
+
+        a > span.drag,
+        a > span.refresh {
+          right: auto;
+          left: 15px;
+        }
+
+        a > span.edit {
+          right: auto;
+          left: 40px;
+        }
+
+        a > span.add {
+          right: auto;
+          left: 70px;
+        }
+
+        a + ul {
+          padding-left: 0;
+          padding-right: $__bookmarksDirIndentation;
+        }
+
+        &.hide-root > li > ul {
+          padding-right: 0;
+        }
+      }
+    }
+
     > a[data-name='add'] {
       @include mask('icon-add', $__textColor, 20px);
       position: relative;

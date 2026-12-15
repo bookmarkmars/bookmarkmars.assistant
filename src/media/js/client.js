@@ -371,6 +371,9 @@
 	            	this.helper.i18n.applyTo(this.elm.root);
 	            	this.helper.i18n.applyTo(this.elm.header && this.elm.header[0]);
 	            	this.helper.i18n.applyTo(this.elm.sortBox && this.elm.sortBox[0]);
+	            	Object.values(this.elm.bookmarkBox || {}).forEach((box) => {
+	            		this.helper.i18n.applyTo(box && box[0]);
+	            	});
 	            	const frameDoc = this.elm.iframe && this.elm.iframe[0] && this.elm.iframe[0].contentDocument;
 	            	if (frameDoc && frameDoc.documentElement) {
 	            		frameDoc.documentElement.setAttribute("dir", "ltr");
@@ -578,6 +581,7 @@
                 this.elm.bookmarkBox = {};
                 ["all", "search"].forEach((val) => {
                     this.elm.bookmarkBox[val] = this.helper.scroll.add($.opts.ids.sidebar.bookmarkBox[val], $("<ul></ul>").appendTo(this.elm.sidebar));
+                    this.helper.i18n.applyTo(this.elm.bookmarkBox[val][0]);
                 });
 
                 //触发自定义事件，在new Tab中使用
