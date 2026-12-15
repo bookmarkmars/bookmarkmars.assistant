@@ -85,49 +85,6 @@
             });
         }
         
-        //获取相关数据
-        this.getIntro = () => {
-            return new Promise((resolve,reject) => {
-                $.fetch(
-	                extHost+$.opts.website.servletExt.introduction,
-	                {
-	                	method:"POST", 
-	                	headers:headers,
-	                	body: JSON.stringify({lang:b.helper.language.getLanguage()})
-	                },
-	                timeout
-                )
-				.then((res)=>{
-	            	resolve(res.json());
-	           	}).catch((err)=>{
-	            	resolve($.opts.netWorkError);
-	            })
-            });
-        };
-        
-        this.getRemoteConf =(opts)=>{
-        	
-        	return new Promise((resolve,reject) => {
-        	
-	        	$.fetch(
-	                extHost+$.opts.website.servletExt.api.remoteConf,
-	                {
-	                	method:"POST",
-	                	headers:headers,
-	                	body:JSON.stringify({
-	                        name: opts.name
-	                    })
-	                },
-	                timeout
-	            )
-				.then((res)=>{
-					resolve(res.json());
-	           	}).catch((err)=>{
-	            	resolve($.opts.netWorkError);
-	            })
-	        });
-        }
-        
         this.getUser = () => userInfo.code==="ok"?userInfo.data:null;
 
         this.isVip = () => userInfo && userInfo.code==="ok" && userInfo.data.vipType > 0;

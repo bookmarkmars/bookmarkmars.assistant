@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}. Mahusay na pagsusuri ng link, na maagang kinikilala ang mga invalid na link para sa iyo"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、Pagandahin ang pahina ng bagong tab ng browser"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "Pampublikong listahan ng mga naka-ban na platform"
     },

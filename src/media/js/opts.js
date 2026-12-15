@@ -360,7 +360,6 @@
             },
             servletExt: {
                 api:{
-                	remoteConf:"api/remote/conf",
                 	remoteDataCache:"api/remote/cache",
                 	version:"api/version",
                 	bg:"api/bg",
@@ -368,7 +367,6 @@
                 	keyword:"api/keyword"
                 },
                 statistics:"statistics",
-                introduction:"intro",
             },
             servletMain:{
             	user:{

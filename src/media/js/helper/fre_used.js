@@ -158,30 +158,14 @@
 							               						
 					//立马认为成功
 					ext.helper.dao.setData({"u/recommend":true}).then(()=>{
-						
-						ext.helper.dao.call("getRemoteConf",{name:'recommend'}).then((res)=>{
-
-							if(res.codeMsg !== "undefined" && res.codeMsg==="networkFail"){
-						
-								$.fetch($.api.runtime.getURL("media/conf/recommend.json")).then((r) => {
-					            	r.json().then((obj)=>{
-					            		addBookmark(obj,entries)
-					            		.then((nodes)=>{
-					            			nodes && nodes[0]?pin(nodes[0]).then(resolve):resolve();
-					            		})
-					            	});
-					            }).catch(err => {});
-							}else{
-								
-								//必须删除这个属性，不然pin会出错
-								delete res['updateNo'];
-			            		addBookmark(res,entries)
-			            		.then((nodes)=>{
-			            			nodes && nodes[0]?pin(nodes[0]).then(resolve):resolve();
-			            		})
-							}
-						});
-					})
+						$.fetch($.api.runtime.getURL("media/conf/recommend.json")).then((r) => {
+			            	return r.json();
+			            }).then((obj)=>{
+		            		return addBookmark(obj, entries);
+		            	}).then((nodes)=>{
+		            		return nodes && nodes[0] ? pin(nodes[0]) : null;
+		            	}).then(resolve).catch(() => resolve());
+					});
 				}
 		    });
     	}

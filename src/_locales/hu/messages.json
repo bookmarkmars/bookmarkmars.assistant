@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}. Hatékony hivatkozásellenőrzés, amely időben felismeri az érvénytelen hivatkozásokat"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、A böngésző új lap oldalának szépítése"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "Tiltott webes platformok közzététele"
     },

@@ -44,8 +44,6 @@
                 setBallState:b.helper.action.setBallState,
 
               	//服务器交互
-              	bookmarkmarsIntro:b.helper.serverExchange.getIntro,
-              	getRemoteConf:b.helper.serverExchange.getRemoteConf,
               	isLogin:b.helper.serverExchange.isLogin,
               	userInfo:b.helper.serverExchange.getUserInfo,
               	serverState:b.helper.serverExchange.isServerAvaliable,

@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}. Мощна проверка на връзки, която рано разпознава невалидните връзки"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、Разкрасяване на страницата за нов раздел в браузъра"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "Обявяване на забранени мрежови платформи"
     },

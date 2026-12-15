@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}. Galingas nuorodų tikrinimas, kuris iš anksto atpažįsta negaliojančias nuorodas"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、Naršyklės naujo skirtuko puslapio pagražinimas"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "Uždraustų tinklo platformų paskelbimas"
     },

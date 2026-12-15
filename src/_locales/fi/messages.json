@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}. Tehokas linkkien tarkistus, joka tunnistaa toimimattomat linkit ajoissa"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、Selaimen uuden välilehden sivun kaunistaminen"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "Ilmoitus kielletyistä verkkoalustoista"
     },

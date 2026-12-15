@@ -650,6 +650,9 @@
     "about_bookmarkmars_helper_funtion_5": {
         "message": "{1}、無効なリンクを事前に検出する強力なリンクチェック"
     },
+    "about_bookmarkmars_helper_funtion_6": {
+        "message": "{1}、ブラウザの新しいタブページを整える"
+    },
     "about_bookmarkmars_blacklist_pub": {
         "message": "禁止プラットフォームの広告"
     },
