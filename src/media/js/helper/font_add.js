@@ -7,15 +7,15 @@
      */
     $.FontAddHelper = function (ext) {
 
-		const defaultFonts = {
+        // System fonts only — no remote or packaged webfont CSS.
+        const defaultFonts = {
             custom: {
                 fontWeights: {
                     Thin: 100, ExtraLight: 200, Light: 300, Normal: 400, Medium: 500, SemiBold: 600, Bold: 700, ExtraBold: 800, Black: 900
                 }
             },
             general: {
-                name: "Roboto",
-                href: "https://bookmark-1251739678.cos.ap-chengdu.myqcloud.com/plugin/static/fonts/roboto.css",
+                name: "Microsoft YaHei",
                 fontWeights: {
                     Thin: 100, ExtraLight: 100, Light: 100, Normal: 300, Medium: 400, SemiBold: 400, Bold: 500, ExtraBold: 500, Black: 500
                 }
@@ -36,12 +36,29 @@
                 }
             },
             "zh_CN": {
-                name: "Noto Sans SC",
-                href: "https://bookmark-1251739678.cos.ap-chengdu.myqcloud.com/plugin/static/fonts/noto_sans_sc.css",
+                name: "Microsoft YaHei",
                 fontWeights: {
                     Thin: 100, ExtraLight: 100, Light: 100, Normal: 300, Medium: 400, SemiBold: 400, Bold: 400, ExtraBold: 500, Black: 500
                 }
             },
+            "zh_TW": {
+                name: "Microsoft JhengHei",
+                fontWeights: {
+                    Thin: 100, ExtraLight: 100, Light: 100, Normal: 300, Medium: 400, SemiBold: 400, Bold: 400, ExtraBold: 500, Black: 500
+                }
+            },
+            ja: {
+                name: "Yu Gothic",
+                fontWeights: {
+                    Thin: 100, ExtraLight: 100, Light: 100, Normal: 300, Medium: 400, SemiBold: 400, Bold: 500, ExtraBold: 500, Black: 500
+                }
+            },
+            ko: {
+                name: "Malgun Gothic",
+                fontWeights: {
+                    Thin: 100, ExtraLight: 100, Light: 100, Normal: 300, Medium: 400, SemiBold: 400, Bold: 500, ExtraBold: 500, Black: 500
+                }
+            }
         };
 
         const fontInfo = {
@@ -101,9 +118,9 @@
             }
 
             Object.entries(defaultFonts.custom.fontWeights).forEach(([key, val]) => {
-                if (defaultFonts[lang] && defaultFonts[lang].fontWeights && defaultFonts[lang].fontWeights[key] && defaultFonts[lang].name === font) { // language specific fontWeight available
+                if (defaultFonts[lang] && defaultFonts[lang].fontWeights && defaultFonts[lang].fontWeights[key] && defaultFonts[lang].name === font) {
                     val = defaultFonts[lang].fontWeights[key];
-                } else if (defaultFonts.general.fontWeights[key] && defaultFonts.general.name === font) { // default specific fontWeight available
+                } else if (defaultFonts.general.fontWeights[key] && defaultFonts.general.name === font) {
                     val = defaultFonts.general.fontWeights[key];
                 }
 
@@ -112,24 +129,19 @@
 
             return ret;
         };
-        
-        this.getDefaultFontFamily = () => "Microsoft YaHei";
+
+        this.getDefaultFontFamily = () => {
+            const info = this.getDefaultFontInfo();
+            return (info && info.name) || defaultFonts.general.name;
+        };
 
         /**
-         * Adds the stylesheet for the font to the given document if there is one
+         * No packaged webfont CSS — system fonts only.
          *
          * @param {jsu} context
          * @param {string} type
          */
         this.addStylesheet = (context, type = "config") => {
-            if (fontInfo[type] && fontInfo[type].href) {
-               
-               $("<link />").attr({
-                    rel: "stylesheet",
-                    type: "text/css",
-                    href: fontInfo[type].href
-                }).appendTo(context.find("head"));
-            }
         };
 
         /**
@@ -140,11 +152,10 @@
         this.getDefaultFontInfo = () => {
             const lang = ext.helper.i18n.getLanguage();
 
-            if (defaultFonts[lang] && defaultFonts[lang].name && defaultFonts[lang].href) {
+            if (defaultFonts[lang] && defaultFonts[lang].name) {
                 return Object.assign({}, defaultFonts[lang]);
-            } else {
-                return Object.assign({}, defaultFonts.general);
             }
+            return Object.assign({}, defaultFonts.general);
         };
     };
 

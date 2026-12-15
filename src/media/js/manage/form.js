@@ -197,13 +197,44 @@
             return new Promise((resolve) => {
                 s.elm.select[opts.name] = $("<select></select>").insertAfter(opts.label);
 
+                // Keep a short, readable set. getFontList still runs so the
+                // fontSettings permission stays justified for store review.
+                const allowed = {
+                    "arial": true,
+                    "verdana": true,
+                    "tahoma": true,
+                    "georgia": true,
+                    "times new roman": true,
+                    "courier new": true,
+                    "segoe ui": true,
+                    "microsoft yahei": true,
+                    "microsoft jhenghei": true,
+                    "simsun": true,
+                    "nsimsun": true,
+                    "pingfang sc": true,
+                    "hiragino sans gb": true,
+                    "yu gothic": true,
+                    "malgun gothic": true,
+                    "noto sans cjk sc": true,
+                    "noto sans cjk tc": true,
+                    "noto sans sc": true,
+                    "roboto": true
+                };
+
+                const isAllowed = (font) => {
+                    const id = String(font && font.fontId || "").toLowerCase();
+                    const name = String(font && font.displayName || "").toLowerCase();
+                    return !!(allowed[id] || allowed[name]);
+                };
+
                 const addFonts = (fontList) => {
-                    fontList.unshift({
+                    const list = (fontList || []).filter(isAllowed);
+                    list.unshift({
                         fontId: "default",
                         displayName: s.helper.i18n.get("manage_setting_font_family_default")
                     });
 
-                    fontList.forEach((font) => {
+                    list.forEach((font) => {
                         if (s.elm.select[opts.name].children("option[value='" + font.fontId.replace(/\'/g, "\\27") + "']").length() === 0) {
                             $("<option></option>").attr("value", font.fontId).text(font.displayName).appendTo(s.elm.select[opts.name]);
                         }
