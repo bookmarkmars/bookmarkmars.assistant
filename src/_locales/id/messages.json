@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bookmark"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Perhatian: beberapa tautan mungkin memberi kami komisi"
-    },
     "overlay_label_dir": {
         "message": "Folder"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Panel samping"
-    },
-    "onboarding_declaration": {
-        "message": "*Peringatan: ekstensi ini berisi tautan afiliasi; mengklik tautan tersebut dapat memberi kami komisi"
     },
     "onboarding_headline": {
         "message": "Selamat datang di Asisten BookmarkMars"

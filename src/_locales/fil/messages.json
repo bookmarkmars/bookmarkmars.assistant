@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bookmark"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Pakitandaan: maaaring magbigay sa amin ng komisyon ang ilang link"
-    },
     "overlay_label_dir": {
         "message": "Direktoryo"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Side panel"
-    },
-    "onboarding_declaration": {
-        "message": "*Pahayag: may mga affiliate na link ang extension na ito. Maaaring magbigay sa amin ng komisyon ang pag-click sa mga iyon."
     },
     "onboarding_headline": {
         "message": "Maligayang paggamit ng BookmarkMars Katulong"

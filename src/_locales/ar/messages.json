@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "إشارة مرجعية"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*يرجى العلم: بعض الروابط قد تكسبنا عمولة"
-    },
     "overlay_label_dir": {
         "message": "مجلد"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "اللوحة الجانبية"
-    },
-    "onboarding_declaration": {
-        "message": "*تنويه: هذا الامتداد يحتوي على روابط تابعة؛ النقر عليها قد يكسبنا عمولة"
     },
     "onboarding_headline": {
         "message": "مرحبًا بك في مساعد BookmarkMars"

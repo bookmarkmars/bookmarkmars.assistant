@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bookmark"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Please be aware: Some links may earn us a commission"
-    },
     "overlay_label_dir": {
         "message": "Folder"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Side panel"
-    },
-    "onboarding_declaration": {
-        "message": "*Disclaimer: This extension contains affiliate links, and clicking on these links may earn us a commission"
     },
     "onboarding_headline": {
         "message": "Welcome to use BookmarkMars Assistant"

@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "書籤"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*請知曉：部分鏈接可能為我們帶來佣金"
-    },
     "overlay_label_dir": {
         "message": "目錄"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "側邊面板"
-    },
-    "onboarding_declaration": {
-        "message": "*聲明：本擴展程序包含聯屬營銷鏈接，點擊這些鏈接可能為我們帶來佣金"
     },
     "onboarding_headline": {
         "message": "歡迎使用書籤火星助手"

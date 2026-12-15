@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "बुकमार्क"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*कृपया ध्यान दें: कुछ लिंक हमें कमीशन दे सकते हैं"
-    },
     "overlay_label_dir": {
         "message": "फ़ोल्डर"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "साइड पैनल"
-    },
-    "onboarding_declaration": {
-        "message": "*अस्वीकरण: इस एक्सटेंशन में सहबद्ध लिंक हैं; उन पर क्लिक करने से हमें कमीशन मिल सकता है"
     },
     "onboarding_headline": {
         "message": "BookmarkMars सहायक में आपका स्वागत है"

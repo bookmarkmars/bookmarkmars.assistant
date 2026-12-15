@@ -101,13 +101,6 @@ div.modal {
   > div.scroll-box {
     height: calc(100% - #{$__overlayHeaderHeight} - 57px);
   }
-  
-  > div.disclaimer {
-      margin-left:25px;
-      font-size: 10px;
-      position: fixed;
-      bottom: 17px;
-  }
 
   > a.preview, > span.preview {
     display: block;
@@ -688,11 +681,6 @@ html[dir="rtl"] div.modal {
       right: auto;
       left: 15px;
     }
-  }
-
-  > div.disclaimer {
-    margin-left: 0;
-    margin-right: 25px;
   }
 
   > a.preview, > span.preview {

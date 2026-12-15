@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Penanda buku"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Sila maklum: sesetengah pautan mungkin memberi kami komisen"
-    },
     "overlay_label_dir": {
         "message": "Direktori"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Panel sisi"
-    },
-    "onboarding_declaration": {
-        "message": "*Perisytiharan: sambungan ini mengandungi pautan pemasaran ahli gabungan. Mengklik pautan ini mungkin memberi kami komisen."
     },
     "onboarding_headline": {
         "message": "Selamat menggunakan BookmarkMars Pembantu"

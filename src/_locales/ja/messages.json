@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "ブックマーク"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*ご注意：一部のリンクから当社が手数料を得る場合があります"
-    },
     "overlay_label_dir": {
         "message": "フォルダ"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "サイドパネル"
-    },
-    "onboarding_declaration": {
-        "message": "*免責事項：この拡張機能にはアフィリエイトリンクが含まれており、クリックすると当社が手数料を得る場合があります"
     },
     "onboarding_headline": {
         "message": "BookmarkMars アシスタントへようこそ"

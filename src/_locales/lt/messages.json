@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Žymė"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Atminkite: kai kurios nuorodos gali mums atnešti komisinių"
-    },
     "overlay_label_dir": {
         "message": "Katalogas"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Šoninis skydelis"
-    },
-    "onboarding_declaration": {
-        "message": "*Pastaba: šiame plėtinyje yra partnerių nuorodų. Spustelėjus jas galime gauti komisinių"
     },
     "onboarding_headline": {
         "message": "Sveiki atvykę į BookmarkMars asistentą"

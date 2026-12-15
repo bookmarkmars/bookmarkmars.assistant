@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Knjižna oznaka"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Imajte na umu: neke nam poveznice mogu donijeti proviziju."
-    },
     "overlay_label_dir": {
         "message": "Direktorij"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Bočna ploča"
-    },
-    "onboarding_declaration": {
-        "message": "*Izjava: ovo proširenje sadrži partnerske poveznice. Klik na njih može nam donijeti proviziju."
     },
     "onboarding_headline": {
         "message": "Dobrodošli u BookmarkMars Asistent"

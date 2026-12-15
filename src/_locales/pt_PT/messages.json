@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Marcador"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Nota: algumas ligações podem gerar-nos comissão"
-    },
     "overlay_label_dir": {
         "message": "Diretório"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Painel lateral"
-    },
-    "onboarding_declaration": {
-        "message": "*Aviso: esta extensão contém ligações de afiliados. Clicar nestas ligações pode gerar-nos comissão."
     },
     "onboarding_headline": {
         "message": "Bem-vindo ao BookmarkMars Assistente"

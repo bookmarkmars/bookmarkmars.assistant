@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Kirjanmerkki"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Huomio: osa linkeistä voi tuottaa meille provisio."
-    },
     "overlay_label_dir": {
         "message": "Hakemisto"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Sivupaneeli"
-    },
-    "onboarding_declaration": {
-        "message": "*Vastuuvapaus: tämä laajennus sisältää kumppanilinkkejä. Niiden napsauttaminen voi tuottaa meille provisio."
     },
     "onboarding_headline": {
         "message": "Tervetuloa käyttämään BookmarkMars Avustajaa"

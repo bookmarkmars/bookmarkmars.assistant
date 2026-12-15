@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Отметка"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Имайте предвид: някои връзки могат да ни донесат комисионна."
-    },
     "overlay_label_dir": {
         "message": "Директория"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Страничен панел"
-    },
-    "onboarding_declaration": {
-        "message": "*Декларация: това разширение съдържа партньорски връзки. Кликването върху тях може да ни донесе комисионна."
     },
     "onboarding_headline": {
         "message": "Добре дошли в BookmarkMars Асистент"

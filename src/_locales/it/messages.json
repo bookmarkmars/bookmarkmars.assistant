@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Segnalibro"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Nota: alcuni link potrebbero generarci una commissione"
-    },
     "overlay_label_dir": {
         "message": "Cartella"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Pannello laterale"
-    },
-    "onboarding_declaration": {
-        "message": "*Avviso: questa estensione contiene link di affiliazione; cliccandoli potremmo ricevere una commissione"
     },
     "onboarding_headline": {
         "message": "Benvenuto in Assistente BookmarkMars"

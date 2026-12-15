@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Marcaj"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Rețineți: unele linkuri ne pot aduce comision"
-    },
     "overlay_label_dir": {
         "message": "Director"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Panou lateral"
-    },
-    "onboarding_declaration": {
-        "message": "*Declarație: această extensie conține linkuri de marketing afiliat, iar accesarea lor ne poate aduce comision"
     },
     "onboarding_headline": {
         "message": "Bun venit la BookmarkMars Asistent"

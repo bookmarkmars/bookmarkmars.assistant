@@ -330,22 +330,24 @@
 		                    favicon: n.helper.util.normalizeRemoteIconUrl(obj.favicon || null),
 		                    url: obj.url,
 		                    queryUrl: obj.queryUrl,
-		                    affiliateUrl: obj.affiliateUrl || "",
-		                    affiliateQueryUrl: obj.affiliateQueryUrl || "",
+		                    replaceUrl: obj.replaceUrl || "",
+		                    replaceQueryUrl: obj.replaceQueryUrl || "",
 		                    sorting: obj.sorting
 		                };
 
 		                const langOverride = resolveLangOverride(obj.lang, lang);
 		                if (langOverride && typeof langOverride === "object") {
 		                    Object.entries(langOverride).forEach(([field, val]) => {
-		                        entry[field] = val;
+		                        if (field === "url" || field === "queryUrl" || field === "name" || field === "label" || field === "favicon" || field === "sorting" || field === "replaceUrl" || field === "replaceQueryUrl") {
+		                            entry[field] = val;
+		                        }
 		                    });
 		                }
-		                if (filled(entry.affiliateQueryUrl)) {
-		                    entry.queryUrl = entry.affiliateQueryUrl;
+		                if (filled(entry.replaceQueryUrl)) {
+		                    entry.queryUrl = entry.replaceQueryUrl;
 		                }
-		                if (filled(entry.affiliateUrl)) {
-		                    entry.url = entry.affiliateUrl;
+		                if (filled(entry.replaceUrl)) {
+		                    entry.url = entry.replaceUrl;
 		                }
 		                
 		                if (entry.name) {

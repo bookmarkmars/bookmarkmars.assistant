@@ -14,7 +14,7 @@ Redesign the new tab so it feels modern and useful worldwide, while:
 
 1. **Keeping** existing BookmarkMars value (bookmarks side panel / magical ball / sync / manage) — NTP is a better surface, not a new product.
 2. **Adding** richer NTP features (categories, better layout, selected WeTab/iTab-like modules that work globally).
-3. **Keeping operator control** of default shortcuts so affiliate / partner links can be injected and updated from the server.
+3. **Keeping operator control** of default shortcuts so the catalog can be updated from the server.
 4. **Staying policy-safe** on Chrome Web Store / Edge Add-ons (single purpose + Search API).
 5. **Simplifying config:** kill custom search engines; fix navigation config strategy (remote + cache, clear schema versioning).
 
@@ -144,7 +144,7 @@ Wireframe (conceptual — not final art):
 - Cleaner hero / search / grid spacing  
 - Better empty / loading / offline states  
 - Edit UI that edits **per category**  
-- Affiliate-safe catalog fields (see §5)
+- Catalog fields (see §5)
 
 **Phase B — modules from iTab (locked)**
 
@@ -164,7 +164,7 @@ Wireframe (conceptual — not final art):
 
 ---
 
-## 5. Shortcut / affiliate control model
+## 5. Shortcut control model
 
 ### 5.1 Two layers (keep the mental model)
 
@@ -173,20 +173,21 @@ Wireframe (conceptual — not final art):
 | **Catalog** | You (server) | Remote navigation config → merged into `n/links` rows with `origin: 1` | Push updates on weight/title/icon/**url** |
 | **Personal** | User | `origin: 0` rows + selection/order | Cloud `shortcuts/save|load` |
 
-### 5.2 Affiliate rules
+### 5.2 Catalog URL rules
 
-- Partner / affiliate links live **only** in catalog (`origin: 1`), never as “user” rows.
+- Catalog links live **only** in catalog (`origin: 1`), never as “user” rows.
 - Server may change `url` for a catalog id without waiting for user action.
+- `forceUrl: true` also overwrites a saved link the user changed (matched by catalog id).
+- Search engines may set `replaceUrl` / `replaceQueryUrl` to override `url` / `queryUrl`.
 - User may **hide** (`selected: false`) a catalog item unless `fixed: true`.
 - User may **not** edit catalog URL (only custom rows).
-- **Disclosure:** keep the current footnote only (“Some links may earn us a commission”) — **no** per-tile affiliate badges.
 - Optional new fields for ops:
 
 ```json
 {
   "id": "shop_amazon",
-  "url": "https://…affiliate…",
-  "affiliate": true,
+  "url": "https://www.amazon.com/",
+  "forceUrl": true,
   "campaign": "2026Q4-amazon",
   "markets": ["global", "us", "uk"]
 }
@@ -232,7 +233,6 @@ Proposed catalog schema v2 (server):
           "remove": false,
           "origin": 1,
           "weight": 0,
-          "affiliate": false,
           "lang": { "zh_CN": { "title": "谷歌" } }
         }
       ]
@@ -242,7 +242,7 @@ Proposed catalog schema v2 (server):
       "title": "Shop",
       "weight": 20,
       "lang": { "zh_CN": { "title": "购物" } },
-      "children": [ /* affiliate-capable items */ ]
+      "children": []
     }
   ]
 }
@@ -283,7 +283,7 @@ Remote (source of truth)
    ↓ refresh in background
 chrome.storage cache (last good payload)  ← first paint
    ↓ only if never fetched
-Bundled seed: 5–8 hard-coded global icons (no affiliates)
+Bundled seed: 5–8 hard-coded global icons
 ```
 
 | Layer | Keep? | Role |
@@ -291,7 +291,7 @@ Bundled seed: 5–8 hard-coded global icons (no affiliates)
 | Server `navigation_v2` | Yes | Source of truth |
 | Extension storage cache | Yes | Offline / fast start |
 | Bundled full `navigation.json` | **No (remove)** | Causes drift |
-| Tiny emergency seed (5–8 globals, **no affiliates**) | **Yes (chosen)** | First install / total offline only |
+| Tiny emergency seed (5–8 globals) | **Yes (chosen)** | First install / total offline only |
 
 `search_engine.json` / remote `search_engine`: **delete** for **all** builds (Chrome, Edge, 360, compatible) — one codebase, Search API / browser default only.
 
@@ -340,7 +340,7 @@ Already aligned / reinforce in redesign:
 - Add `navigation_v2.conf` (+ admin edit path if you edit conf files today).  
 - Keep serving `navigation` (v1) until sunset date.  
 - Stop requiring `search_engine` for global plugin (can leave file unused).  
-- Optional: `markets` / `campaign` fields for affiliate ops.  
+- Optional: `markets` / `campaign` fields for catalog ops.  
 - `/plugin/api/remote/cache` accepts `navigation_v2`.
 
 ### 8.2 `bookmarkmars.assistant` (client)
@@ -467,8 +467,9 @@ Deliverables for next design grind:
 | Favicon offline | **Prefer cached data URL** over remote `http(s)` icon |
 | Dual navigation configs | **Accept** — v1 + v2, then delete v1 |
 | Categories UX | **Folder tiles only** (chosen — closest to current simplicity) |
-| Affiliate disclosure | **Keep original** footnote only |
-| Emergency seed | **5–8 hard-coded globals, no affiliates** (chosen) |
+| Onboarding footnote | **Removed** |
+| Catalog force override | **`forceUrl`** (API still mirrors legacy keys for old clients) |
+| Emergency seed | **5–8 hard-coded globals** (chosen) |
 | `navigation` v1 sunset | **30 days** |
 | Phase B placement | **Compact strip under shortcuts** (chosen); no pin-into-grid |
 | Phase B modules | Calendar, Memo, Tool link group, Shortcut folder (**4**) |

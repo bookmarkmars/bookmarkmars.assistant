@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "புத்தகக்குறி"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*தெரிந்து கொள்ளுங்கள்: சில இணைப்புகள் எங்களுக்கு கமிஷன் தரக்கூடும்"
-    },
     "overlay_label_dir": {
         "message": "கோப்பகம்"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "பக்கப் பலகை"
-    },
-    "onboarding_declaration": {
-        "message": "*அறிவிப்பு: இந்த நீட்சியில் இணை சந்தைப்படுத்தல் இணைப்புகள் உள்ளன. அவற்றைக் கிளிக் செய்வது எங்களுக்கு கமிஷன் தரக்கூடும்."
     },
     "onboarding_headline": {
         "message": "BookmarkMars உதவியாளருக்கு வரவேற்கிறோம்"

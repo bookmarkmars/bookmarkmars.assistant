@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Adreça d'interès"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Tingueu en compte: alguns enllaços ens poden aportar una comissió"
-    },
     "overlay_label_dir": {
         "message": "Directori"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Panell lateral"
-    },
-    "onboarding_declaration": {
-        "message": "*Avís: aquesta extensió conté enllaços d'afiliació. En fer-hi clic podem rebre una comissió"
     },
     "onboarding_headline": {
         "message": "Us donem la benvinguda a BookmarkMars assistent"

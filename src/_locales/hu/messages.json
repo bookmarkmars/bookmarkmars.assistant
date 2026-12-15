@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Könyvjelző"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Tudjon róla: egyes hivatkozások jutalékot hozhatnak nekünk"
-    },
     "overlay_label_dir": {
         "message": "Könyvtár"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Oldalpanel"
-    },
-    "onboarding_declaration": {
-        "message": "*Nyilatkozat: Ez a bővítmény partneri hivatkozásokat tartalmaz. A rájuk kattintás jutalékot hozhat nekünk."
     },
     "onboarding_headline": {
         "message": "Üdvözli a BookmarkMars Asszisztens"

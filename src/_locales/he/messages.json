@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "סימנייה"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*שים לב: חלק מהקישורים עשויים להניב לנו עמלה"
-    },
     "overlay_label_dir": {
         "message": "תיקייה"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "חלונית צד"
-    },
-    "onboarding_declaration": {
-        "message": "*הודעה: תוסף זה מכיל קישורי שותפים; לחיצה עליהם עשויה להניב לנו עמלה"
     },
     "onboarding_headline": {
         "message": "ברוכים הבאים לעוזר BookmarkMars"

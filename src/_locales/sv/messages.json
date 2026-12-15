@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bokmärke"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Observera: vissa länkar kan ge oss provision"
-    },
     "overlay_label_dir": {
         "message": "Mapp"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Sidopanel"
-    },
-    "onboarding_declaration": {
-        "message": "*Meddelande: det här tillägget innehåller affiliatelänkar och klick på dem kan ge oss provision"
     },
     "onboarding_headline": {
         "message": "Välkommen till BookmarkMars Assistent"

@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Järjehoidja"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Pange tähele: mõned lingid võivad meile tuua komisjonitasu"
-    },
     "overlay_label_dir": {
         "message": "Kataloog"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Külgpaneel"
-    },
-    "onboarding_declaration": {
-        "message": "*Märkus: see laiendus sisaldab partnerluslinke. Nende klõpsamine võib meile tuua komisjonitasu"
     },
     "onboarding_headline": {
         "message": "Tere tulemast BookmarkMars assistenti"

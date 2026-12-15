@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Lesezeichen"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Bitte beachten: Bei einigen Links erhalten wir möglicherweise eine Provision"
-    },
     "overlay_label_dir": {
         "message": "Ordner"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Seitenleiste"
-    },
-    "onboarding_declaration": {
-        "message": "*Hinweis: Diese Erweiterung enthält Affiliate-Links; beim Klicken können wir eine Provision erhalten"
     },
     "onboarding_headline": {
         "message": "Willkommen beim BookmarkMars Assistent"

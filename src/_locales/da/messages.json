@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bogmærke"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Bemærk: Nogle links kan give os provision"
-    },
     "overlay_label_dir": {
         "message": "Katalog"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Sidepanel"
-    },
-    "onboarding_declaration": {
-        "message": "*Erklæring: Denne udvidelse indeholder affilierede links. Klik på dem kan give os provision."
     },
     "onboarding_headline": {
         "message": "Velkommen til BookmarkMars Assistent"

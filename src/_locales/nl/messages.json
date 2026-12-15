@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Bladwijzer"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Let op: sommige links kunnen ons een commissie opleveren"
-    },
     "overlay_label_dir": {
         "message": "Map"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Zijpaneel"
-    },
-    "onboarding_declaration": {
-        "message": "*Disclaimer: deze extensie bevat affiliate-links; door erop te klikken kunnen wij een commissie ontvangen"
     },
     "onboarding_headline": {
         "message": "Welkom bij BookmarkMars Assistent"

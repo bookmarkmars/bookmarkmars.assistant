@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "note": "Emergency offline seed only — no affiliate URLs",
+  "note": "Emergency offline seed only",
   "categories": [
     {
       "id": "pinned",

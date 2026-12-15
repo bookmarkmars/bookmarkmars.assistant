@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "বুকমার্ক"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*জেনে রাখুন: কিছু লিংক আমাদের কমিশন এনে দিতে পারে"
-    },
     "overlay_label_dir": {
         "message": "ডিরেক্টরি"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "সাইড প্যানেল"
-    },
-    "onboarding_declaration": {
-        "message": "*ঘোষণা: এই এক্সটেনশনে অ্যাফিলিয়েট লিংক আছে। সেগুলোতে ক্লিক করলে আমরা কমিশন পেতে পারি।"
     },
     "onboarding_headline": {
         "message": "BookmarkMars সহকারীতে স্বাগতম"

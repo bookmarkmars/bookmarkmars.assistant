@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Dấu trang"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Lưu ý: một số liên kết có thể mang lại hoa hồng cho chúng tôi"
-    },
     "overlay_label_dir": {
         "message": "Thư mục"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Bảng bên"
-    },
-    "onboarding_declaration": {
-        "message": "*Lưu ý: tiện ích này chứa liên kết liên kết; nhấp vào chúng có thể mang lại hoa hồng cho chúng tôi"
     },
     "onboarding_headline": {
         "message": "Chào mừng đến với Trợ lý BookmarkMars"

@@ -1173,7 +1173,7 @@
                     };
 
                     if (!catalog) {
-                        // Emergency seed (no affiliates), global
+                        // Emergency seed (no forced URL overrides), global
                         $.fetch($.api.runtime.getURL("media/conf/navigation_seed.json"), { method: "GET" }).then((obj) => {
                             obj.text().then((data) => {
                                 apply(parseCatalogPayload(data), "global").then(resolve);
@@ -1265,8 +1265,8 @@
 	        		const q = key.indexOf("?");
 	        		return q >= 0 ? key.slice(0, q) : key;
 	        	};
-	        	// Market URL and affiliate are separate.
-	        	// lang.<locale>.url is always preferred for this language. affiliate true
+	        	// Market URL and forceUrl are separate.
+	        	// lang.<locale>.url is always preferred for this language. forceUrl true
 	        	// also overwrites a saved link the user changed, including inside a folder.
 	        	const localeKeys = () => {
 	        		let raw = "";
@@ -1328,7 +1328,7 @@
 	        			}
 	        			const idMatch = !!(item.id && node.id === item.id);
 	        			const baseMatch = bases.has(urlWithoutSearch(node.url));
-	        			if (!baseMatch && !(item.affiliate && idMatch)) {
+	        			if (!baseMatch && !(item.forceUrl && idMatch)) {
 	        				return;
 	        			}
 	        			node.url = target;

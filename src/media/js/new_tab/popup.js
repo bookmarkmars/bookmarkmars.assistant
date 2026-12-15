@@ -1912,7 +1912,6 @@
         const handleGridHtml = () => {
             
             const scrollBox = $("<div></div>").addClass($.cl.scrollBox.wrapper).appendTo(elements.modal);
-            const disclaimer = $("<div></div>").addClass($.cl.newtab.disclaimer).text(n.helper.i18n.get("overlay_confirm_disclaimer")).appendTo(elements.modal);
             
             const categories = (n.helper.grid && typeof n.helper.grid.getNavCategories === "function")
                 ? n.helper.grid.getNavCategories()

@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Yer imi"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Lütfen dikkat: bazı bağlantılar bize komisyon kazandırabilir"
-    },
     "overlay_label_dir": {
         "message": "Klasör"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Yan panel"
-    },
-    "onboarding_declaration": {
-        "message": "*Uyarı: bu uzantı ortaklık bağlantıları içerir; bu bağlantılara tıklamak bize komisyon kazandırabilir"
     },
     "onboarding_headline": {
         "message": "BookmarkMars Asistanına hoş geldiniz"

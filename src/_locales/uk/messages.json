@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Закладка"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Зверніть увагу: деякі посилання можуть приносити нам комісію"
-    },
     "overlay_label_dir": {
         "message": "Папка"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Бічна панель"
-    },
-    "onboarding_declaration": {
-        "message": "*Застереження: це розширення містить партнерські посилання; натискаючи на них, ми можемо отримати комісію"
     },
     "onboarding_headline": {
         "message": "Ласкаво просимо до Асистент BookmarkMars"

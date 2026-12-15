@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Záložka"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Upozornění: některé odkazy nám mohou přinést provizi"
-    },
     "overlay_label_dir": {
         "message": "Složka"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Boční panel"
-    },
-    "onboarding_declaration": {
-        "message": "*Prohlášení: toto rozšíření obsahuje partnerské odkazy a kliknutí na ně nám může přinést provizi"
     },
     "onboarding_headline": {
         "message": "Vítejte v BookmarkMars Asistent"

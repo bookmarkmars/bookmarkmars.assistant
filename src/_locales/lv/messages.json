@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Grāmatzīme"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Ņemiet vērā: dažas saites var mums nest komisiju"
-    },
     "overlay_label_dir": {
         "message": "Katalogs"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Sānu panelis"
-    },
-    "onboarding_declaration": {
-        "message": "*Paziņojums: šajā paplašinājumā ir partneru saites. Noklikšķinot uz tām, mēs varam saņemt komisiju"
     },
     "onboarding_headline": {
         "message": "Laipni lūgti BookmarkMars asistentā"

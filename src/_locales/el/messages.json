@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Σελιδοδείκτης"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Σημείωση: ορισμένοι σύνδεσμοι ενδέχεται να μας αποφέρουν προμήθεια"
-    },
     "overlay_label_dir": {
         "message": "Κατάλογος"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Πλαϊνό πλαίσιο"
-    },
-    "onboarding_declaration": {
-        "message": "*Δήλωση: αυτή η επέκταση περιέχει συνδέσμους συνεργατών και το κλικ μπορεί να μας αποφέρει προμήθεια"
     },
     "onboarding_headline": {
         "message": "Καλώς ήρθατε στο BookmarkMars Βοηθός"

@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "بک مارک"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*براہ کرم جان لیں: کچھ لنکس ہمیں کمیشن دے سکتے ہیں"
-    },
     "overlay_label_dir": {
         "message": "ڈائریکٹری"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "سائیڈ پینل"
-    },
-    "onboarding_declaration": {
-        "message": "*اعلان: اس ایکسٹینشن میں الحاق شدہ مارکیٹنگ لنکس شامل ہیں، ان پر کلک کرنے سے ہمیں کمیشن مل سکتا ہے۔"
     },
     "onboarding_headline": {
         "message": "BookmarkMars معاون میں خوش آمدید"

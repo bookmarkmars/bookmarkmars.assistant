@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Обележивач"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Имајте у виду: неки линкови могу нам донети провизију"
-    },
     "overlay_label_dir": {
         "message": "Директоријум"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Бочни панел"
-    },
-    "onboarding_declaration": {
-        "message": "*Напомена: ово проширење садржи партнерске линкове. Клик на њих може нам донети провизију"
     },
     "onboarding_headline": {
         "message": "Добро дошли у BookmarkMars асистент"

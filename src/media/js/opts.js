@@ -240,7 +240,6 @@
                 scrollRight:"scroll-right",
                 setting:"setting",
                 uploadImg:"upload-img",
-                disclaimer:"disclaimer",
             },
             manage: {
                 tabs: {

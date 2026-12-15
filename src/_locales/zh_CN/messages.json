@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "书签"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*请知晓：部分链接可能为我们带来佣"
-    },
     "overlay_label_dir": {
         "message": "目录"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "侧边面板"
-    },
-    "onboarding_declaration": {
-        "message": "*申明：本扩展程序包含联属营销链接，点击这些链接可能为我们带来佣金"
     },
     "onboarding_headline": {
         "message": "欢迎使用书签火星助手"

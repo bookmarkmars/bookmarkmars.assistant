@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "బుక్‌మార్క్"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*దయచేసి తెలుసుకోండి: కొన్ని లింక్‌లు మాకు కమీషన్ తీసుకురావచ్చు"
-    },
     "overlay_label_dir": {
         "message": "డైరెక్టరీ"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "సైడ్ ప్యానెల్"
-    },
-    "onboarding_declaration": {
-        "message": "*ప్రకటన: ఈ పొడిగింపులో అనుబంధ మార్కెటింగ్ లింక్‌లు ఉన్నాయి. వాటిపై క్లిక్ చేయడం మాకు కమీషన్ తీసుకురావచ్చు."
     },
     "onboarding_headline": {
         "message": "BookmarkMars సహాయకుడికి స్వాగతం"

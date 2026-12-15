@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "บุ๊กมาร์ก"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*โปรดทราบ: ลิงก์บางรายการอาจทำให้เราได้รับค่าคอมมิชชัน"
-    },
     "overlay_label_dir": {
         "message": "โฟลเดอร์"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "แผงด้านข้าง"
-    },
-    "onboarding_declaration": {
-        "message": "*ข้อจำกัดความรับผิดชอบ: ส่วนขยายนี้มีลิงก์พันธมิตร การคลิกอาจทำให้เราได้รับค่าคอมมิชชัน"
     },
     "onboarding_headline": {
         "message": "ยินดีต้อนรับสู่ผู้ช่วย BookmarkMars"

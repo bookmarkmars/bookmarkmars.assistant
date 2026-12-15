@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Zakładka"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Uwaga: niektóre linki mogą przynieść nam prowizję"
-    },
     "overlay_label_dir": {
         "message": "Folder"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Panel boczny"
-    },
-    "onboarding_declaration": {
-        "message": "*Uwaga: to rozszerzenie zawiera linki partnerskie; kliknięcie w nie może przynieść nam prowizję"
     },
     "onboarding_headline": {
         "message": "Witamy w Asystent BookmarkMars"

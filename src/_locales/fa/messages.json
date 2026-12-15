@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "نشانک"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*توجه: برخی پیوندها ممکن است برای ما کمیسیون بیاورد"
-    },
     "overlay_label_dir": {
         "message": "پوشه"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "پنل کناری"
-    },
-    "onboarding_declaration": {
-        "message": "*توضیح: این افزونه پیوندهای بازاریابی وابسته دارد و کلیک روی آن‌ها ممکن است برای ما کمیسیون بیاورد"
     },
     "onboarding_headline": {
         "message": "به BookmarkMars دستیار خوش آمدید"

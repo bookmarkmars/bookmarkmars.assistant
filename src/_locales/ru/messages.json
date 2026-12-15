@@ -206,9 +206,6 @@
     "overlay_label_bookmark": {
         "message": "Закладка"
     },
-    "overlay_confirm_disclaimer": {
-        "message": "*Обратите внимание: по некоторым ссылкам мы можем получать комиссию"
-    },
     "overlay_label_dir": {
         "message": "Папка"
     },
@@ -274,9 +271,6 @@
     },
     "onboarding_title": {
         "message": "Боковая панель"
-    },
-    "onboarding_declaration": {
-        "message": "*Уведомление: это расширение содержит партнёрские ссылки; при переходе по ним мы можем получать комиссию"
     },
     "onboarding_headline": {
         "message": "Добро пожаловать в BookmarkMars Ассистент"

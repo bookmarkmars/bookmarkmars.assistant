@@ -32,8 +32,8 @@
         },
         "url": "https://www.baidu.com/",
         "queryUrl": "https://www.baidu.com/s?wd={1}",
-        "affiliateUrl": "",
-        "affiliateQueryUrl": "",
+        "replaceUrl": "",
+        "replaceQueryUrl": "",
         "favicon": "https://www.baidu.com/favicon.ico",
         "sorting": 40,
         "sort": {
@@ -45,8 +45,8 @@
         "name": "Yandex",
         "url": "https://yandex.com/",
         "queryUrl": "https://yandex.com/search/?text={1}",
-        "affiliateUrl": "",
-        "affiliateQueryUrl": "",
+        "replaceUrl": "",
+        "replaceQueryUrl": "",
         "favicon": "https://yandex.com/favicon.ico",
         "sorting": 40,
         "sort": {
@@ -62,8 +62,8 @@
         },
         "url": "https://www.amazon.com/",
         "queryUrl": "https://www.amazon.com/s?k={1}",
-        "affiliateUrl": "",
-        "affiliateQueryUrl": "",
+        "replaceUrl": "",
+        "replaceQueryUrl": "",
         "favicon": "https://www.amazon.com/favicon.ico",
         "sorting": 50,
         "enabled": false
@@ -72,8 +72,8 @@
         "name": "eBay",
         "url": "https://www.ebay.com/",
         "queryUrl": "https://www.ebay.com/sch/i.html?_nkw={1}",
-        "affiliateUrl": "",
-        "affiliateQueryUrl": "",
+        "replaceUrl": "",
+        "replaceQueryUrl": "",
         "favicon": "https://www.ebay.com/favicon.ico",
         "sorting": 60,
         "enabled": false
