@@ -597,13 +597,15 @@
                 }
 
                 const size = Math.max((opts.icon && opts.icon.size) || ICON_SIZE, GOOGLE_FAVICON_SIZE);
+                // Catalog favicons should answer quickly; do not block other sources for 4s.
+                const CATALOG_ICON_TIMEOUT = 2000;
 
                 const preferCatalogIcon = () => {
                 	const iconUrl = opts.iconUrl;
                 	if (!iconUrl || typeof iconUrl !== "string" || iconUrl.indexOf("http") !== 0) {
                 		return Promise.resolve(null);
                 	}
-                	return fetchBlobWithTimeout(iconUrl, FAVICON_FETCH_TIMEOUT)
+                	return fetchBlobWithTimeout(iconUrl, CATALOG_ICON_TIMEOUT)
                 		.then((blob) => blobToPngDataUrl(blob, size))
                 		.then((dataUrl) => {
                 			if (!dataUrl) {
@@ -615,36 +617,53 @@
                 		.catch(() => null);
                 };
 
-                const withRemoteFallback = () => {
-                    fetchRemoteFaviconAsBase64(opts.url, size).then((remote) => {
-                        finish(remote);
-                    }).catch(() => {
-                        finish(null);
-                    });
+                const loadProviderIcon = () => {
+                	if ($.browserCoreVersion < $.faviconLowestVersion) {
+                		return fetchRemoteFaviconAsBase64(opts.url, size);
+                	}
+                	if (opts.query) {
+                		// Custom shortcuts are often not bookmarks — race remote providers first.
+                		return b.helper.bookmarks.api.search({url: opts.url}).then((bookmarks) => {
+                			if (bookmarks && bookmarks.length > 0) {
+                				return this.fetchBase64Img(opts);
+                			}
+                			return fetchRemoteFaviconAsBase64(opts.url, size);
+                		}).catch(() => fetchRemoteFaviconAsBase64(opts.url, size));
+                	}
+                	return this.fetchBase64Img(opts);
                 };
-            	
-            	preferCatalogIcon().then((catalogHit) => {
-            		if (catalogHit && catalogHit.img) {
-            			finish(catalogHit);
-            			return;
-            		}
-            	if($.browserCoreVersion < $.faviconLowestVersion){
-                    withRemoteFallback();
-            	}else if(opts.query){
-                    // Custom shortcuts are often not bookmarks — race remote providers first.
-                    b.helper.bookmarks.api.search({url: opts.url}).then((bookmarks) => {
-                        if (bookmarks && bookmarks.length > 0) {
-                            this.fetchBase64Img(opts).then(finish).catch(() => finish(null));
-                        } else {
-                            withRemoteFallback();
-                        }
-                    }).catch(() => {
-                        withRemoteFallback();
-                    });
-            		}else{
-            			this.fetchBase64Img(opts).then(finish).catch(() => finish(null));
-            		}
-            	});
+
+                // Race catalog URL with chrome/remote providers so a slow catalog host
+                // cannot delay every tile on first paint.
+                let settled = false;
+                let pending = 2;
+                const win = (res) => {
+                	if (settled) {
+                		return;
+                	}
+                	// Ignore letter placeholders from provider helpers — wait for a real icon.
+                	if (res && res.img && !res.fallback) {
+                		settled = true;
+                		finish(res);
+                	}
+                };
+                const oneDone = () => {
+                	pending--;
+                	if (!settled && pending <= 0) {
+                		settled = true;
+                		finish(null);
+                	}
+                };
+
+                preferCatalogIcon().then((res) => {
+                	win(res);
+                	oneDone();
+                }).catch(oneDone);
+
+                loadProviderIcon().then((res) => {
+                	win(res);
+                	oneDone();
+                }).catch(oneDone);
             });
         };
     };

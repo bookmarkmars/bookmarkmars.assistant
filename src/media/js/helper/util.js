@@ -126,7 +126,8 @@
                 if (!el || !response || !response.img) {
                     return;
                 }
-                if (response.fallback && el.getAttribute("data-icon-ready") === "1") {
+                if (response.fallback && (el.getAttribute("data-icon-ready") === "1"
+                	|| el.getAttribute("data-icon-optimistic") === "1")) {
                     return;
                 }
                 if (typeof opts.apply === "function") {
@@ -136,9 +137,13 @@
                 }
                 if (!response.fallback) {
                     el.setAttribute("data-icon-ready", "1");
+                    el.removeAttribute("data-icon-optimistic");
                 }
             };
-            request("getFavicon", {url: payload.url, icon: payload.icon, letterOnly: true}).then(paint);
+            // Catalog URL can already be on the img. Keep it until a real cached icon arrives.
+            if (!payload.iconUrl) {
+                request("getFavicon", {url: payload.url, icon: payload.icon, letterOnly: true}).then(paint);
+            }
             return request("getFavicon", payload).then(paint).catch(() => {});
         };
 

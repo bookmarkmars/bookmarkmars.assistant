@@ -898,12 +898,14 @@
 
         const paintShortcutIcon = (entryLink, page) => {
             const iconUrl = n.helper.util.remoteIconUrl(page.icon);
-            $("<div></div>")
-                .append($("<img />").attr({
-                	alt: page.title || "",
-                	src: n.helper.util.emptyIcon
-                }))
-                .prependTo(entryLink);
+            const img = $("<img />").attr({
+            	alt: page.title || "",
+            	src: iconUrl || n.helper.util.emptyIcon
+            });
+            if (iconUrl) {
+            	img.attr("data-icon-optimistic", "1");
+            }
+            $("<div></div>").append(img).prependTo(entryLink);
 
             if (!page.url) {
                 return;
@@ -924,8 +926,11 @@
                 const imgAttrs = {
                     alt: child.title || "",
                     "data-folder-icon": String(idx),
-                    src: n.helper.util.emptyIcon
+                    src: childIcon || n.helper.util.emptyIcon
                 };
+                if (childIcon) {
+                	imgAttrs["data-icon-optimistic"] = "1";
+                }
                 const cell = $("<div></div>");
                 if (child.url) {
                     cell.attr("data-href", child.url)
@@ -1114,8 +1119,27 @@
                 ? (holdsChinese ? "cn" : "global")
                 : undefined;
             const fits = (remote) => !!remote && (!lockCatalog || remote.id === lockCatalog);
+            const hasTabs = (remote) => {
+            	const cats = remote && remote.catalog && remote.catalog.categories;
+            	return Array.isArray(cats) && cats.some((cat) => cat && !cat.remove && cat.display !== "module");
+            };
 
             return new Promise((resolve) => {
+                const loadSeedCatalog = () => {
+                	return $.fetch($.api.runtime.getURL("media/conf/navigation_seed.json"), { method: "GET" })
+                		.then((obj) => obj.text())
+                		.then((data) => parseCatalogPayload(data))
+                		.catch(() => null);
+                };
+
+                const pullV2Once = async (timeoutMs) => {
+                	await n.helper.dao.call("cacheRemote", {
+                		name: "navigation_v2",
+                		timeout: timeoutMs
+                	}).catch(() => null);
+                	return readV2().catch(() => null);
+                };
+
                 const readCatalog = async () => {
                     // The background refresh sends this lock with every request.
                     if (lockCatalog && n.helper.dao.getData("u/navCatalogSent") !== lockCatalog) {
@@ -1123,23 +1147,29 @@
                         await n.helper.dao.setData({ "u/navCatalogSent": lockCatalog });
                     }
                     const cached = await readV2().catch(() => null);
-                    if (fits(cached)) {
-                        return cached;
+                    if (fits(cached) && hasTabs(cached)) {
+                        return {remote: cached, retry: null};
                     }
-                    // No cache yet, or the cache is the other catalog. A first run waits a little
-                    // longer, so a new user is seeded from the server instead of the bundled list.
-                    await n.helper.dao.call("cacheRemote", {
-                        name: "navigation_v2",
-                        timeout: hasGrid ? undefined : 3000
-                    }).catch(() => null);
-                    const fresh = await readV2().catch(() => null);
-                    if (fresh) {
-                        return fresh;
+                    // One longer pull for a usable rail/catalog. A second try runs in
+                    // the background so first paint is not stuck behind both waits.
+                    const fresh = await pullV2Once(3500);
+                    if (fits(fresh) && hasTabs(fresh)) {
+                        return {remote: fresh, retry: null};
                     }
-                    return cached || readLegacy().catch(() => null);
+                    const fallback = (fits(cached) && hasTabs(cached) && cached)
+                    	|| (fresh && hasTabs(fresh) && fresh)
+                    	|| cached
+                    	|| fresh
+                    	|| await readLegacy().catch(() => null);
+                    return {
+                    	remote: fallback,
+                    	retry: pullV2Once(5000)
+                    };
                 };
 
-                readCatalog().then((remote) => {
+                readCatalog().then((pack) => {
+                    const remote = pack && pack.remote;
+                    const retry = pack && pack.retry;
                     const catalogId = (remote && remote.id) || "global";
                     let catalog = remote && remote.catalog;
                     if (!catalog) {
@@ -1172,19 +1202,55 @@
                     	return appendNewLinks(tiles, id);
                     };
 
+                    const finish = (source, id) => {
+                    	return apply(source, id).then(() => {
+                    		if (navCategories.length) {
+                    			return null;
+                    		}
+                    		// Last resort: bundled seed so the rail is never blank.
+                    		return loadSeedCatalog().then((seed) => {
+                    			if (!seed) {
+                    				return null;
+                    			}
+                    			return apply(seed, "global");
+                    		});
+                    	});
+                    };
+
+                    const afterApply = () => {
+                    	if (!retry) {
+                    		return null;
+                    	}
+                    	return retry.then((second) => {
+                    		if (!(fits(second) && hasTabs(second))) {
+                    			return null;
+                    		}
+                    		return dropTopLinks()
+                    			.then(() => finish(second.catalog, second.id || "global"))
+                    			.then(() => {
+                    				getLinkList();
+                    				return updateEntries();
+                    			});
+                    	}).catch(() => null);
+                    };
+
                     if (!catalog) {
-                        // Emergency seed (no forced URL overrides), global
-                        $.fetch($.api.runtime.getURL("media/conf/navigation_seed.json"), { method: "GET" }).then((obj) => {
-                            obj.text().then((data) => {
-                                apply(parseCatalogPayload(data), "global").then(resolve);
-                            });
-                        }).catch(() => resolve());
-                        return;
+                        return loadSeedCatalog().then((seed) => {
+                        	if (!seed) {
+                        		resolve();
+                        		afterApply();
+                        		return null;
+                        	}
+                        	return finish(seed, "global").then(resolve).then(afterApply);
+                        }).catch(() => {
+                        	resolve();
+                        	afterApply();
+                        });
                     }
 
                     dropTopLinks().then(() => {
-                    	return apply(catalog, remote ? catalogId : "global");
-                    }).then(resolve);
+                    	return finish(catalog, remote ? catalogId : "global");
+                    }).then(resolve).then(afterApply);
                 }).catch(() => resolve());
             });
         };

@@ -362,13 +362,50 @@
                 return [];
             };
 
+            const isPackaged = (url) => {
+                const s = String(url || "");
+                return s.indexOf("chrome-extension:") === 0
+                    || s.indexOf("moz-extension:") === 0
+                    || s.indexOf("safari-web-extension:") === 0;
+            };
+
+            const remoteCount = (res) => {
+                return choices(res).filter((item) => item && item.full && !isPackaged(item.full)).length;
+            };
+
+            const paintFrom = (res) => {
+                return n.getBackground().then((current) => paint(choices(res), current));
+            };
+
+            // Startup cache can miss when the 800ms remote pull times out. Refresh
+            // with a longer wait and retry once so the gallery is not left empty.
+            const refreshBebeauty = (triesLeft) => {
+                return n.helper.dao.call("cacheRemote", {name: "bebeauty", timeout: 5000})
+                    .then(() => n.helper.dao.call("getValue", {key: "bebeauty"}))
+                    .then((res) => {
+                        if (remoteCount(res) > 0 || triesLeft <= 1) {
+                            return paintFrom(res);
+                        }
+                        return refreshBebeauty(triesLeft - 1);
+                    })
+                    .catch(() => {
+                        if (triesLeft <= 1) {
+                            return paintFrom(null);
+                        }
+                        return refreshBebeauty(triesLeft - 1);
+                    });
+            };
+
             n.helper.dao.call("getValue", {key: "bebeauty"})
                 .then((res) => {
-                    n.getBackground().then((current) => paint(choices(res), current));
+                    return paintFrom(res).then(() => {
+                        if (remoteCount(res) > 0) {
+                            return null;
+                        }
+                        return refreshBebeauty(2);
+                    });
                 })
-                .catch(() => {
-                    n.getBackground().then((current) => paint(choices(null), current));
-                });
+                .catch(() => refreshBebeauty(2));
 
             grid.on("click", "button.nt-wallpaper", (e) => {
                 e.preventDefault();
