@@ -936,7 +936,7 @@
         "message": "フォルダを追加"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "下にスクロールしてショートカットを追加。ドラッグで並べ替えまたはフォルダへ。フォルダを開いて整理。"
+        "message": "下にスクロールしてショートカットを追加。ドラッグで並べ替えまたはフォルダへ。フォルダ名をクリックして整理。"
     },
     "new_tab_title": {
         "message": "BookmarkMars 新しいタブ"

@@ -936,7 +936,7 @@
         "message": "Thêm thư mục"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Cuộn xuống để thêm lối tắt. Kéo để sắp xếp hoặc thả vào thư mục. Mở thư mục để Sắp xếp."
+        "message": "Cuộn xuống để thêm lối tắt. Kéo để sắp xếp hoặc thả vào thư mục. Nhấp vào tên thư mục để Sắp xếp."
     },
     "new_tab_title": {
         "message": "BookmarkMars Tab mới"

@@ -936,7 +936,7 @@
         "message": "폴더 추가"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "아래로 스크롤해 바로가기 추가. 드래그로 정렬하거나 폴더에 넣기. 폴더 타일을 열어 정리."
+        "message": "아래로 스크롤해 바로가기 추가. 드래그로 정렬하거나 폴더에 넣기. 폴더 이름을 클릭해 정리."
     },
     "new_tab_title": {
         "message": "BookmarkMars 새 탭"

@@ -167,7 +167,7 @@
         const themeStyles = {
             classcial: {
                 colorScheme: "#643646",
-                bodyColor: "#f6f0e7",
+                bodyColor: "#fffcfa",
                 textColor: "#3c2b28",
                 foregroundColor: "#fffaf6",
                 modalHeaderBgColor: "#542c3b",
@@ -178,15 +178,15 @@
                 searchFieldBackground: "#ffffff33",
                 separatorColor: "#3c2b2818",
                 manageMenuBackground: "#643646",
-                manageBodyBackground: "#f3eadf",
-                manageCardBackground: "#fffdf8",
+                manageBodyBackground: "#fffcfa",
+                manageCardBackground: "#ffffff",
                 manageMenuText: "#f7ece6",
                 manageMenuTextActive: "#ffffff",
                 manageAccent: "#643646"
             },
             young: {
                 colorScheme: "#146b64",
-                bodyColor: "#eef6f2",
+                bodyColor: "#fafdfc",
                 textColor: "#1a2c28",
                 foregroundColor: "#f7fffc",
                 modalHeaderBgColor: "#0f5c56",
@@ -197,7 +197,7 @@
                 searchFieldBackground: "#ffffff38",
                 separatorColor: "#1a2c2816",
                 manageMenuBackground: "#146b64",
-                manageBodyBackground: "#e4f2eb",
+                manageBodyBackground: "#fafdfc",
                 manageCardBackground: "#ffffff",
                 manageMenuText: "#e8f7f2",
                 manageMenuTextActive: "#ffffff",
@@ -205,7 +205,7 @@
             },
             happy: {
                 colorScheme: "#c43d66",
-                bodyColor: "#fff5f7",
+                bodyColor: "#fffbfc",
                 textColor: "#4a2a34",
                 foregroundColor: "#fffafb",
                 modalHeaderBgColor: "#a83258",
@@ -216,8 +216,8 @@
                 searchFieldBackground: "#ffffff38",
                 separatorColor: "#4a2a3418",
                 manageMenuBackground: "#c43d66",
-                manageBodyBackground: "#fde8ee",
-                manageCardBackground: "#fffdfd",
+                manageBodyBackground: "#fffbfc",
+                manageCardBackground: "#ffffff",
                 manageMenuText: "#fff5f8",
                 manageMenuTextActive: "#ffffff",
                 manageAccent: "#c43d66"

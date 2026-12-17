@@ -936,7 +936,7 @@
         "message": "Klasör ekle"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Kısayol eklemek için aşağı kaydırın. Sıralamak veya klasöre bırakmak için sürükleyin. Düzenlemek için klasörü açın."
+        "message": "Kısayol eklemek için aşağı kaydırın. Sıralamak veya klasöre bırakmak için sürükleyin. Düzenlemek için klasör adına tıklayın."
     },
     "new_tab_title": {
         "message": "BookmarkMars Yeni sekme"

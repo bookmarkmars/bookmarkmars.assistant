@@ -936,7 +936,7 @@
         "message": "Dodaj folder"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Przewiń w dół, aby dodać skróty. Przeciągnij, by zmienić kolejność lub upuścić na folder. Otwórz folder, aby Uporządkować."
+        "message": "Przewiń w dół, aby dodać skróty. Przeciągnij, by zmienić kolejność lub upuścić na folder. Kliknij nazwę folderu, aby Uporządkować."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nowa karta"

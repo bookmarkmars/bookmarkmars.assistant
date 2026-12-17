@@ -41,10 +41,10 @@ div.modal[data-type='wallpaper'] {
   max-height: 86vh;
   border-radius: 16px;
   overflow: hidden;
-  background: #1c181a;
+  background: $__bodyColor;
 
   > header {
-    background-color: #2a2426;
+    background-color: $__modalHeaderBgColor;
     cursor: grab;
 
     &:active {
@@ -57,7 +57,7 @@ div.modal[data-type='wallpaper'] {
   }
 
   > menu.buttons > a {
-    color: #fff;
+    color: $__textColor;
   }
 
   > div.scroll-box {
@@ -84,7 +84,7 @@ div.modal[data-type='wallpaper'] {
     border-radius: 10px;
     overflow: hidden;
     cursor: pointer;
-    background: #2a2426;
+    background: rgba(0, 0, 0, 0.06);
     aspect-ratio: 16 / 10;
 
     > img {
@@ -95,11 +95,11 @@ div.modal[data-type='wallpaper'] {
     }
 
     &:hover {
-      border-color: rgba(255, 255, 255, 0.45);
+      border-color: rgba(0, 0, 0, 0.22);
     }
 
     &.is-active {
-      border-color: #e07a3d;
+      border-color: $__colorScheme;
     }
   }
 
@@ -110,13 +110,13 @@ div.modal[data-type='wallpaper'] {
     align-items: center;
     justify-content: center;
     gap: 4px;
-    border: 2px dashed rgba(255, 255, 255, 0.72);
-    background: rgba(255, 255, 255, 0.08);
-    color: #fff;
+    border: 2px dashed rgba(0, 0, 0, 0.28);
+    background: rgba(0, 0, 0, 0.04);
+    color: $__textColor;
 
     &::before {
       content: "+";
-      color: #fff;
+      color: $__textColor;
       font-size: 34px;
       font-weight: 400;
       line-height: 1;
@@ -135,7 +135,7 @@ div.modal[data-type='wallpaper'] {
     }
 
     > span {
-      color: #fff;
+      color: $__textColor;
       font-size: 13px;
       font-weight: 600;
       line-height: 1.2;
@@ -162,6 +162,7 @@ div.modal[data-type='wallpaper'] {
       bottom: 0;
       padding: 6px 8px;
       background: rgba(0, 0, 0, 0.5);
+      color: #fff;
     }
   }
 }
@@ -462,16 +463,17 @@ div.modal[data-type='searchEngine'],div.modal[data-type='link']{
 
 div.modal[data-type='folder'],
 div.modal[data-type='tools'] {
-  width: 480px;
+  // Slightly larger than Edit shortcuts (500×400) so nested Organize covers it
+  width: 540px;
   height: auto;
-  min-height: 280px;
+  min-height: 420px;
   max-height: 85vh;
   border-radius: 16px;
   overflow: hidden;
-  background: #1c181a;
+  background: $__bodyColor;
 
   > header {
-    background-color: #2a2426;
+    background-color: $__modalHeaderBgColor;
 
     &::before {
       @include maskImage('icon-link');
@@ -490,7 +492,8 @@ div.modal[data-type='tools'] {
       margin: 0 0 14px;
       padding: 0 4px;
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.45);
+      color: $__textColor;
+      opacity: 0.82;
       text-align: left;
     }
 
@@ -505,15 +508,17 @@ div.modal[data-type='tools'] {
         font-size: 11px;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: rgba(255, 255, 255, 0.4);
+        color: $__textColor;
+        opacity: 0.78;
+        font-weight: $__fontWeightSemiBold;
       }
 
       > input {
         height: 36px;
         border-radius: 10px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: rgba(255, 255, 255, 0.06);
-        color: #fff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        background: #fff;
+        color: $__textColor;
         padding: 0 12px;
         outline: none;
       }
@@ -536,18 +541,18 @@ div.modal[data-type='tools'] {
         padding: 10px 6px;
         border-radius: 14px;
         text-decoration: none;
-        color: rgba(255, 255, 255, 0.92);
+        color: $__textColor;
         box-sizing: border-box;
         transition: background 0.15s ease, transform 0.15s ease;
 
         &:hover {
-          background: rgba(224, 122, 61, 0.16);
+          background: $__hoverColor;
           transform: translateY(-1px);
         }
 
         &.nt-drop-target {
-          background: rgba(224, 122, 61, 0.28);
-          outline: 2px dashed rgba(224, 122, 61, 0.8);
+          background: $__hoverColor;
+          outline: 2px dashed $__colorScheme;
         }
 
         > button.nt-folder-eject {
@@ -558,7 +563,7 @@ div.modal[data-type='tools'] {
           height: 22px;
           border: none;
           border-radius: 50%;
-          background: rgba(0, 0, 0, 0.55);
+          background: rgba(0, 0, 0, 0.45);
           color: #fff;
           font-size: 14px;
           line-height: 22px;
@@ -571,8 +576,8 @@ div.modal[data-type='tools'] {
           height: 40px;
           padding: 10px;
           border-radius: 14px;
-          background: rgba(255, 255, 255, 0.1);
-          border: 1px solid rgba(255, 255, 255, 0.12);
+          background: #fff;
+          border: 1px solid rgba(0, 0, 0, 0.08);
           box-sizing: content-box;
           display: flex;
           align-items: center;
@@ -606,15 +611,17 @@ div.modal[data-type='tools'] {
       margin-top: 16px;
       padding: 14px 12px;
       border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(0, 0, 0, 0.03);
+      border: 1px solid rgba(0, 0, 0, 0.08);
 
       > p.nt-folder-add-label {
         margin: 0 0 8px;
         font-size: 11px;
         letter-spacing: 0.05em;
         text-transform: uppercase;
-        color: rgba(255, 255, 255, 0.42);
+        color: $__textColor;
+        opacity: 0.78;
+        font-weight: $__fontWeightSemiBold;
       }
 
       > select.nt-folder-picker,
@@ -624,16 +631,15 @@ div.modal[data-type='tools'] {
         height: 36px;
         margin-bottom: 8px;
         border-radius: 10px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: #2a2426;
-        color: #fff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        background: #fff;
+        color: $__textColor;
         padding: 0 12px;
         box-sizing: border-box;
         outline: none;
-        color-scheme: dark;
+        color-scheme: light;
       }
 
-      // Native <option> list is often white on Windows — force readable text
       > select.nt-folder-picker option {
         background-color: #ffffff;
         color: #1a1512;
@@ -644,9 +650,9 @@ div.modal[data-type='tools'] {
         margin: 0 0 12px;
         padding: 0 14px;
         border-radius: 10px;
-        border: 1px solid rgba(224, 122, 61, 0.45);
-        background: rgba(224, 122, 61, 0.22);
-        color: #fff;
+        border: 1px solid $__colorScheme;
+        background: $__colorScheme;
+        color: $__foregroundColor;
         cursor: pointer;
       }
     }
@@ -664,20 +670,22 @@ div.modal[data-type='tools'] {
   }
 
   > menu.buttons {
-    background: #241f21;
-    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: $__bodyColor;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
 
     > a {
-      color: rgba(255, 255, 255, 0.92);
+      color: $__textColor;
     }
 
     > a.close {
-      color: rgba(255, 255, 255, 0.75);
+      color: $__textColor;
+      opacity: 0.75;
     }
 
     > a.nt-folder-edit-btn {
-      color: #fff;
+      color: $__colorScheme;
       font-weight: 600;
+      opacity: 1;
     }
   }
 }
@@ -780,7 +788,8 @@ div.modal[data-type='link'] {
     height: 520px;
     overflow: hidden;
 
-    > div.scroll-box {
+    > div.scroll-box,
+    > menu.buttons {
       visibility: hidden;
       pointer-events: none;
     }
@@ -811,7 +820,9 @@ div.modal[data-type='link'] {
     }
 
     > div.nt-bm-import-tree {
-      flex: 1;
+      position: relative;
+      z-index: 0;
+      flex: 1 1 auto;
       min-height: 0;
       overflow: auto;
       padding: 4px 2px 8px;
@@ -908,13 +919,20 @@ div.modal[data-type='link'] {
     }
 
     > div.nt-bm-import-footer {
+      position: relative;
+      z-index: 2;
       display: flex;
       justify-content: flex-end;
+      flex: 0 0 auto;
       gap: 8px;
       margin-top: 10px;
+      padding-top: 2px;
+      background: #fff;
 
       > button {
         appearance: none;
+        position: relative;
+        z-index: 1;
         height: 32px;
         margin: 0;
         padding: 0 14px;
@@ -925,6 +943,7 @@ div.modal[data-type='link'] {
         font-size: 13px;
         font-weight: 600;
         cursor: pointer;
+        pointer-events: auto;
 
         &.nt-bm-import-confirm {
           color: #fff;
@@ -1064,6 +1083,21 @@ div.modal[data-type='link'] {
 
       &.drag-hover::before {
         border-color: #e07a3d;
+      }
+
+      > a.nt-edit-folder-open {
+        cursor: pointer;
+        color: #8a3f18;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+
+      > div[data-type="checkbox"] {
+        cursor: pointer;
       }
     }
 

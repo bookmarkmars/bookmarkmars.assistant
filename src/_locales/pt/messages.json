@@ -936,7 +936,7 @@
         "message": "Adicionar pasta"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Desça para adicionar atalhos. Arraste para reordenar ou soltar numa pasta. Abra uma pasta para Organizar."
+        "message": "Desça para adicionar atalhos. Arraste para reordenar ou soltar numa pasta. Clique no nome da pasta para Organizar."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nova guia"

@@ -936,7 +936,7 @@
         "message": "Ajouter un dossier"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Faites défiler vers le bas pour ajouter des raccourcis. Glissez pour réordonner ou déposer dans un dossier. Ouvrez un dossier pour Organiser."
+        "message": "Faites défiler vers le bas pour ajouter des raccourcis. Glissez pour réordonner ou déposer dans un dossier. Cliquez sur le nom d'un dossier pour Organiser."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nouvel onglet"

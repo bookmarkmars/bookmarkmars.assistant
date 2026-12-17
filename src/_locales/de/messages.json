@@ -936,7 +936,7 @@
         "message": "Ordner hinzufügen"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Nach unten scrollen, um Verknüpfungen hinzuzufügen. Ziehen zum Sortieren oder in einen Ordner. Ordner-Kachel öffnen zum Organisieren."
+        "message": "Nach unten scrollen, um Verknüpfungen hinzuzufügen. Ziehen zum Sortieren oder in einen Ordner. Ordnernamen anklicken zum Organisieren."
     },
     "new_tab_title": {
         "message": "BookmarkMars Neuer Tab"

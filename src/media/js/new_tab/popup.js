@@ -9,6 +9,8 @@
 
         let elements = {};
         let linkEditor = null;
+        // Nested overlays (e.g. Organize from Edit shortcuts) — restore parent on close
+        const overlayStack = [];
 
         /**
          * Creates a new overlay for the given type
@@ -17,38 +19,39 @@
          * @param {string} title
          */
         this.create = (type, title, payload) => {
+            if (elements && elements.overlay && elements.overlay[0] && elements.overlay[0].isConnected) {
+                overlayStack.push({
+                    elements: elements,
+                    linkEditor: linkEditor
+                });
+                // Hide parent so its Save/Close cannot peek through or steal hits
+                elements.overlay.removeClass($.cl.visible);
+            }
             linkEditor = null;
             elements = n.helper.template.overlay(type, title);
             elements.buttonWrapper.children("a." + $.cl.close).text(n.helper.i18n.get("overlay_close"));
 
             switch (type) {
- 
- 
                 case "searchEngine": {
                     handleSearchEngineHtml();
                     break;
                 }
-
                 case "wallpaper": {
                     handleWallpaperHtml();
                     break;
                 }
-
                 case "convert": {
                     handleConvertHtml();
                     break;
                 }
-                
                 case "link": {
                     handleGridHtml();
                     break;
                 }
-
                 case "folder": {
                     handleFolderHtml(payload);
                     break;
                 }
-
                 case "tools": {
                     handleToolsHtml(payload);
                     break;
@@ -252,12 +255,37 @@
                 elements.onCleanup();
                 elements.onCleanup = null;
             }
-            n.helper.util.triggerEvent("overlayClosed");
-            elements.overlay.removeClass($.cl.page.visible);
+            const closing = elements;
+            const hasParent = overlayStack.length > 0;
+            // Only signal fully closed when no parent overlay remains
+            if (!hasParent) {
+                n.helper.util.triggerEvent("overlayClosed");
+            }
+            if (closing && closing.overlay) {
+                closing.overlay.removeClass($.cl.visible);
+                $.delay(100).then(() => {
+                    if (closing.overlay && closing.overlay[0] && closing.overlay[0].isConnected) {
+                        closing.overlay.remove();
+                    }
+                });
+            }
 
-            $.delay(100).then(() => {
-                elements.overlay.remove();
-            });
+            if (hasParent) {
+                const prev = overlayStack.pop();
+                elements = prev.elements || {};
+                linkEditor = prev.linkEditor || null;
+                if (elements.overlay && elements.overlay[0] && elements.overlay[0].isConnected) {
+                    elements.overlay.addClass($.cl.visible);
+                    try {
+                        elements.overlay[0].focus();
+                    } catch (err) {
+                        // ignore
+                    }
+                }
+            } else {
+                elements = {};
+                linkEditor = null;
+            }
         };
 
 
@@ -1019,7 +1047,10 @@
         				[$.attr.href]: "folder:" + (item.id || item.categoryId || item.title),
         				checked: item.selected !== false ? "checked" : false
         			}, "checkbox"))
-        			.append("<a>" + (item.title || "Folder") + " (" + childCount + ")</a>")
+        			.append($("<a></a>")
+        				.addClass("nt-edit-folder-open")
+        				.attr({href: "#", title: n.helper.i18n.get("new_tab_folder_organize") || "Organize"})
+        				.text((item.title || "Folder") + " (" + childCount + ")"))
         			.appendTo(list);
 
         		const isPinFolder = item.role === "categoryPin" || String(item.id || "").indexOf("pin:") === 0;
@@ -2060,7 +2091,7 @@
             $("<p></p>")
             .addClass("nt-edit-folder-hint")
             .text(n.helper.i18n.get("new_tab_folder_edit_list_tip")
-                || "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize.")
+                || "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Click a folder name to Organize.")
             .appendTo(scrollBox);
 
             const list = $("<ul></ul>").addClass($.cl.result).appendTo(scrollBox);
@@ -2135,9 +2166,6 @@
                 bmImportOpen = false;
                 bmImport.removeClass($.cl.visible);
                 elements.modal.removeClass("is-bm-import");
-                if (elements.buttonWrapper) {
-                    elements.buttonWrapper.css("visibility", "");
-                }
                 bmTree.html("");
                 bmNodeMap = {};
                 elements.onBeforeClose = null;
@@ -2268,9 +2296,6 @@
                 bmNodeMap = {};
                 bmImport.addClass($.cl.visible);
                 elements.modal.addClass("is-bm-import");
-                if (elements.buttonWrapper) {
-                    elements.buttonWrapper.css("visibility", "hidden");
-                }
                 bmImportOpen = true;
                 elements.onBeforeClose = () => {
                     if (bmImportOpen) {
@@ -2516,12 +2541,15 @@
                     .then(openOrCharge)
                     .catch(openOrCharge);
             });
-            bmCancel.on("click", (e) => {
+            // Delegate on modal so Save/Close menu cannot steal hits from these controls
+            elements.modal.on("click", "button.nt-bm-import-cancel", (e) => {
                 e.preventDefault();
+                e.stopPropagation();
                 closeBookmarkImport();
             });
-            bmConfirm.on("click", (e) => {
+            elements.modal.on("click", "button.nt-bm-import-confirm", (e) => {
                 e.preventDefault();
+                e.stopPropagation();
                 applyBookmarkImport();
             });
             bmImport.on("click", "li.is-folder > div.nt-bm-row", (e) => {
@@ -2751,6 +2779,68 @@
         };
 
         /**
+         * Open Organize for a folder row from Edit shortcuts (nested overlay).
+         */
+        const openFolderFromEditRow = (row, titleNode) => {
+            if (!row || !row.length || !row.length()) {
+                return;
+            }
+            const launch = (folder) => {
+                if (!folder) {
+                    return;
+                }
+                if (!Array.isArray(folder.children)) {
+                    folder.children = [];
+                }
+                n.helper.popup.create("folder", folder.title || "Folder", {
+                    folder: folder,
+                    organize: true
+                });
+            };
+            if (linkEditor && typeof linkEditor.commit === "function") {
+                linkEditor.commit();
+            }
+            const folderId = row.attr("data-folder-id") || row.data("folder-id") || "";
+            let kids = row.data("folder-children");
+            if (!kids || !kids.length) {
+                try {
+                    kids = JSON.parse(row.attr("data-children") || "[]");
+                } catch (err) {
+                    kids = [];
+                }
+            }
+            const fromRow = {
+                id: folderId || ("user-folder-" + Date.now()),
+                type: "folder",
+                title: row.attr($.attr.title)
+                    || ((titleNode && titleNode.textContent) || "").replace(/\s*\(\d+\)\s*$/, "")
+                    || "Folder",
+                url: "",
+                selected: true,
+                fixed: row.attr("data-locked") === "1",
+                remove: false,
+                origin: parseInt(row.attr($.attr.origin), 10) || 0,
+                categoryId: row.attr("data-category") || null,
+                role: row.attr("data-role") || undefined,
+                locked: row.attr("data-locked") === "1",
+                pinSeeded: row.attr("data-pin-seeded") === "1",
+                children: kids || []
+            };
+            const pages = linkEditor && typeof linkEditor.pages === "function" ? linkEditor.pages() : null;
+            const live = Array.isArray(pages)
+                ? pages.find((item) => {
+                    return item && item.type === "folder"
+                        && (item.id === fromRow.id || item.categoryId === fromRow.id);
+                })
+                : null;
+            const folder = live ? cloneFolder(live) : fromRow;
+            const save = Array.isArray(pages)
+                ? persistLinks(pages, {reload: false})
+                : Promise.resolve();
+            Promise.resolve(save).then(() => launch(folder)).catch(() => launch(folder));
+        };
+
+        /**
          * Initializes the events for the currently displayed overlay
          */
         const initEvents = () => {
@@ -2780,10 +2870,20 @@
                 requestClose();
             });
 
-			//choose
+			// Folder title → Organize; checkbox stays for select/unselect only
+            elements.modal.on("click", "li.nt-edit-folder > a.nt-edit-folder-open", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                openFolderFromEditRow($(e.currentTarget).parent("li.nt-edit-folder"), e.currentTarget);
+            });
+
+			//choose — link rows still toggle via title; folder titles open Organize above
             elements.modal.on("click", "a", (e) => {
                 e.preventDefault();
                 const elmObj = $(e.currentTarget);
+                if (elmObj.hasClass("nt-edit-folder-open")) {
+                    return;
+                }
                 const checkbox = elmObj.prev("div." + $.cl.checkbox.box);
 
                 if (checkbox.length() > 0) {

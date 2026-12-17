@@ -936,7 +936,7 @@
         "message": "Tambah folder"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Gulir ke bawah untuk menambah pintasan. Seret untuk mengurutkan atau ke folder. Buka folder untuk Mengatur."
+        "message": "Gulir ke bawah untuk menambah pintasan. Seret untuk mengurutkan atau ke folder. Klik nama folder untuk Mengatur."
     },
     "new_tab_title": {
         "message": "BookmarkMars Tab Baru"

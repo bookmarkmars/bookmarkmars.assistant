@@ -936,7 +936,7 @@
         "message": "Añadir carpeta"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Desplázate abajo para añadir accesos. Arrastra para reordenar o soltar en una carpeta. Abre una carpeta para Organizar."
+        "message": "Desplázate abajo para añadir accesos. Arrastra para reordenar o soltar en una carpeta. Haz clic en el nombre de la carpeta para Organizar."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nueva pestaña"

@@ -966,7 +966,7 @@
         "message": "Select at least one bookmark or folder"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Click a folder name to Organize."
     },
     "new_tab_title": {
         "message": "BookmarkMars New Tab"
@@ -1041,7 +1041,7 @@
         "message": "Edit shortcut"
     },
     "new_tab_bg_server_change": {
-        "message": "Chage wallpaper"
+        "message": "Change wallpaper"
     },
     "new_tab_bg_upload_change": {
         "message": "Upload wallpaper"
