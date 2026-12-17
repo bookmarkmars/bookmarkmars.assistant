@@ -906,7 +906,7 @@
         "message": "Bitti"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Sıralamak için sürükleyin · × ana sayfaya geri · aşağıya ekleyin · Uygulamak için kapatın"
+        "message": "Sürükleyerek sırala · × ana sayfaya · alta ekle · Uygulamak için kapat · Silmek için Ayar → Kısayolu düzenle"
     },
     "new_tab_folder_name": {
         "message": "Klasör adı"
@@ -936,7 +936,7 @@
         "message": "Klasör ekle"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Kısayolu klasör satırına sürükleyerek içine alın. Izgaradaki klasörü açıp Düzenle'yi seçin."
+        "message": "Kısayol eklemek için aşağı kaydırın. Sıralamak veya klasöre bırakmak için sürükleyin. Düzenlemek için klasörü açın."
     },
     "new_tab_title": {
         "message": "BookmarkMars Yeni sekme"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Haberler"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Yer imlerinden"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Seçilenleri ekle"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Yer imlerinden içe aktar"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Yer imlerinden yalnızca VIP kullanıcılar içe aktarabilir"
     }
 }

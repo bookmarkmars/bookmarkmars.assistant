@@ -906,7 +906,7 @@
         "message": "Selesai"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Seret untuk mengurutkan · × kembali ke beranda · tambah di bawah · Tutup untuk menerapkan"
+        "message": "Seret untuk mengurutkan · × ke beranda · tambah di bawah · Tutup untuk menerapkan · Hapus lewat Pengaturan → Edit pintasan"
     },
     "new_tab_folder_name": {
         "message": "Nama folder"
@@ -936,7 +936,7 @@
         "message": "Tambah folder"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Seret pintasan ke baris folder untuk memasukkannya. Buka folder di kisi, lalu pilih Atur."
+        "message": "Gulir ke bawah untuk menambah pintasan. Seret untuk mengurutkan atau ke folder. Buka folder untuk Mengatur."
     },
     "new_tab_title": {
         "message": "BookmarkMars Tab Baru"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Berita"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Dari bookmark"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Tambah yang dipilih"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Impor dari bookmark"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Hanya pengguna VIP yang dapat mengimpor dari bookmark"
     }
 }

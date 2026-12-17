@@ -1252,7 +1252,7 @@
                 if (editMode) {
                     scrollBox.addClass("is-editing");
                     tip.text(n.helper.i18n.get("new_tab_folder_edit_tip")
-                        || "Drag to reorder · × moves back to home · add below · Close to apply");
+                        || "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts");
                     editBtn.text(n.helper.i18n.get("new_tab_folder_done") || "Done");
                     renameRow.css("display", "flex");
                     addPanel.css("display", "block");
@@ -2057,10 +2057,12 @@
                 btn.appendTo(catNav);
             });
 
-            $("<span></span>")
-            .addClass($.cl.newtab.suggestions)
-            .text(n.helper.i18n.get("new_tab_drag_suggestions"))
+            $("<p></p>")
+            .addClass("nt-edit-folder-hint")
+            .text(n.helper.i18n.get("new_tab_folder_edit_list_tip")
+                || "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize.")
             .appendTo(scrollBox);
+
             const list = $("<ul></ul>").addClass($.cl.result).appendTo(scrollBox);
             
             const currentSearchEngine = n.helper.search.getCurrentSearchEngine() || {};
@@ -2081,11 +2083,465 @@
             .prepend($("<img />").attr("src", $.api.runtime.getURL("media/img/icon/newtab/icon-add.png")))
             .appendTo(scrollBox);
 
-            $("<p></p>")
-            .addClass("nt-edit-folder-hint")
-            .text(n.helper.i18n.get("new_tab_folder_edit_list_tip")
-                || "Drag a shortcut onto a folder row to nest it. Open a folder tile on the grid to Organize.")
+            const fromBookmarksBtn = $("<span></span>")
+            .addClass("nt-from-bookmarks")
+            .text(n.helper.i18n.get("new_tab_from_bookmarks") || "From bookmarks")
+            .prepend($("<img />").attr("src", $.api.runtime.getURL("media/img/icon/newtab/icon-add.png")))
             .appendTo(scrollBox);
+
+            // Bookmark → shortcut picker (covers the edit list while open)
+            const IMPORT_CAP = 50; // max tiles (links + folders) per import
+            const FOLDER_CHILD_CAP = 50; // max links inside one imported folder tile
+            const bmImport = $("<div></div>")
+                .addClass("nt-bm-import")
+                .appendTo(elements.modal);
+            $("<p></p>")
+                .addClass("nt-bm-import-tip")
+                .text(n.helper.i18n.get("new_tab_from_bookmarks_tip")
+                    || "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links).")
+                .appendTo(bmImport);
+            const bmTree = $("<div></div>")
+                .addClass("nt-bm-import-tree")
+                .appendTo(bmImport);
+            const bmFooter = $("<div></div>")
+                .addClass("nt-bm-import-footer")
+                .appendTo(bmImport);
+            const bmCancel = $("<button></button>")
+                .attr({type: "button"})
+                .addClass("nt-bm-import-cancel")
+                .text(n.helper.i18n.get("overlay_cancel") || "Cancel")
+                .appendTo(bmFooter);
+            const bmConfirm = $("<button></button>")
+                .attr({type: "button"})
+                .addClass("nt-bm-import-confirm")
+                .text(n.helper.i18n.get("new_tab_from_bookmarks_add") || "Add selected")
+                .appendTo(bmFooter);
+
+            let bmNodeMap = {};
+            let bmImportOpen = false;
+
+            const isImportableUrl = (url) => {
+                if (!url || typeof url !== "string") {
+                    return false;
+                }
+                const u = url.trim();
+                if (!u) {
+                    return false;
+                }
+                return !/^(javascript|data|chrome|edge|about|file):/i.test(u);
+            };
+
+            const closeBookmarkImport = () => {
+                bmImportOpen = false;
+                bmImport.removeClass($.cl.visible);
+                elements.modal.removeClass("is-bm-import");
+                if (elements.buttonWrapper) {
+                    elements.buttonWrapper.css("visibility", "");
+                }
+                bmTree.html("");
+                bmNodeMap = {};
+                elements.onBeforeClose = null;
+            };
+
+            const flattenBookmarkLinks = (node) => {
+                const kids = [];
+                const walk = (item) => {
+                    if (!item) {
+                        return;
+                    }
+                    if (item.url !== undefined && item.url !== null) {
+                        if (isImportableUrl(item.url)) {
+                            kids.push({
+                                type: "link",
+                                title: (item.title || item.url || "").trim() || item.url,
+                                url: item.url,
+                                selected: true,
+                                fixed: false,
+                                remove: false,
+                                origin: 0,
+                                icon: null
+                            });
+                        }
+                        return;
+                    }
+                    (item.children || []).forEach(walk);
+                };
+                (node && node.children ? node.children : []).forEach(walk);
+                return kids;
+            };
+
+            const gatherExistingUrlKeys = () => {
+                const keys = new Set();
+                const absorb = (item) => {
+                    if (!item) {
+                        return;
+                    }
+                    if (item.type === "folder") {
+                        (item.children || []).forEach(absorb);
+                        return;
+                    }
+                    if (item.url) {
+                        const key = n.helper.util.normalizeShortcutUrl(item.url);
+                        if (key) {
+                            keys.add(key);
+                        }
+                    }
+                };
+                readLinkRows().forEach(absorb);
+                return keys;
+            };
+
+            const renderBookmarkTree = (parent, nodes, level) => {
+                if (!nodes || !nodes.length) {
+                    return;
+                }
+                const ul = $("<ul></ul>").appendTo(parent);
+                nodes.forEach((node) => {
+                    if (!node) {
+                        return;
+                    }
+                    bmNodeMap[String(node.id)] = node;
+                    const isFolder = node.url === undefined || node.url === null;
+                    if (!isFolder && !isImportableUrl(node.url)) {
+                        return;
+                    }
+                    const li = $("<li></li>")
+                        .attr({
+                            "data-bm-id": node.id,
+                            "data-bm-kind": isFolder ? "folder" : "bookmark"
+                        })
+                        .appendTo(ul);
+                    if (isFolder) {
+                        li.addClass("is-folder");
+                        if (level < 2) {
+                            li.addClass("is-open");
+                        }
+                    }
+                    const row = $("<div></div>").addClass("nt-bm-row").appendTo(li);
+                    if (isFolder) {
+                        $("<button></button>")
+                            .attr({type: "button", "aria-label": "Toggle"})
+                            .addClass("nt-bm-toggle")
+                            .text(level < 2 ? "▾" : "▸")
+                            .appendTo(row);
+                    } else {
+                        $("<span></span>").addClass("nt-bm-spacer").appendTo(row);
+                    }
+                    // Checkbox alone — folder title is outside so name clicks expand/collapse
+                    const check = $("<label></label>").addClass("nt-bm-check").appendTo(row);
+                    $("<input />")
+                        .attr({type: "checkbox", value: String(node.id)})
+                        .appendTo(check);
+                    $("<span></span>")
+                        .addClass(isFolder ? "nt-bm-folder-label" : "nt-bm-link-label")
+                        .text(node.title || (isFolder
+                            ? (n.helper.i18n.get("new_tab_folder_default_name") || "Folder")
+                            : node.url))
+                        .appendTo(row);
+                    if (isFolder && node.children && node.children.length) {
+                        renderBookmarkTree(li, node.children, level + 1);
+                    }
+                });
+            };
+
+            const toggleBmFolder = (li) => {
+                if (!li || !li.length || !li.length()) {
+                    return;
+                }
+                const open = li.hasClass("is-open");
+                const toggle = li.children("div.nt-bm-row").children("button.nt-bm-toggle");
+                if (open) {
+                    li.removeClass("is-open");
+                    if (toggle.length() > 0) {
+                        toggle.text("▸");
+                    }
+                } else {
+                    li.addClass("is-open");
+                    if (toggle.length() > 0) {
+                        toggle.text("▾");
+                    }
+                }
+            };
+
+            const openBookmarkImport = () => {
+                bmTree.html("");
+                bmNodeMap = {};
+                bmImport.addClass($.cl.visible);
+                elements.modal.addClass("is-bm-import");
+                if (elements.buttonWrapper) {
+                    elements.buttonWrapper.css("visibility", "hidden");
+                }
+                bmImportOpen = true;
+                elements.onBeforeClose = () => {
+                    if (bmImportOpen) {
+                        closeBookmarkImport();
+                        return;
+                    }
+                    closeOverlay();
+                };
+                $("<p></p>")
+                    .addClass("nt-bm-import-loading")
+                    .text("…")
+                    .appendTo(bmTree);
+                n.helper.dao.call("bookmarks", {id: 0}).then((data) => {
+                    bmTree.html("");
+                    const roots = data && data.bookmarks && data.bookmarks[0]
+                        ? (data.bookmarks[0].children || [])
+                        : [];
+                    if (!roots.length) {
+                        $("<p></p>")
+                            .addClass("nt-bm-import-empty")
+                            .text(n.helper.i18n.get("new_tab_from_bookmarks_empty") || "No bookmarks found")
+                            .appendTo(bmTree);
+                        return;
+                    }
+                    renderBookmarkTree(bmTree, roots, 0);
+                }).catch(() => {
+                    bmTree.html("");
+                    $("<p></p>")
+                        .addClass("nt-bm-import-empty")
+                        .text(n.helper.i18n.get("new_tab_from_bookmarks_empty") || "No bookmarks found")
+                        .appendTo(bmTree);
+                });
+            };
+
+            const applyBookmarkImport = () => {
+                const checked = [];
+                bmTree.find("input[type='checkbox']").forEach((elm) => {
+                    if (elm && elm.checked) {
+                        checked.push(String(elm.value));
+                    }
+                });
+                if (!checked.length) {
+                    window.alert(n.helper.i18n.get("new_tab_from_bookmarks_none")
+                        || "Select at least one bookmark or folder");
+                    return;
+                }
+
+                const checkedSet = new Set(checked);
+                const existingKeys = gatherExistingUrlKeys();
+                const listEl = elements.modal.find("ul." + $.cl.result);
+                const categoryId = linkEditor ? linkEditor.categoryId : null;
+                let added = 0;
+                let hitTileCap = false;
+                const folderTruncations = [];
+
+                const underCheckedFolder = (node) => {
+                    let parentId = node && node.parentId != null ? String(node.parentId) : null;
+                    while (parentId && parentId !== "0") {
+                        if (checkedSet.has(parentId)) {
+                            const parent = bmNodeMap[parentId];
+                            if (parent && (parent.url === undefined || parent.url === null)) {
+                                return true;
+                            }
+                        }
+                        const parent = bmNodeMap[parentId];
+                        parentId = parent && parent.parentId != null ? String(parent.parentId) : null;
+                    }
+                    return false;
+                };
+
+                const tryAddLink = (bm) => {
+                    if (!bm || !isImportableUrl(bm.url)) {
+                        return;
+                    }
+                    const key = n.helper.util.normalizeShortcutUrl(bm.url);
+                    if (!key || existingKeys.has(key)) {
+                        return;
+                    }
+                    if (added >= IMPORT_CAP) {
+                        hitTileCap = true;
+                        return;
+                    }
+                    existingKeys.add(key);
+                    addEntry({
+                        type: "link",
+                        title: (bm.title || bm.url || "").trim() || bm.url,
+                        url: bm.url,
+                        selected: true,
+                        fixed: false,
+                        remove: false,
+                        origin: 0,
+                        categoryId: categoryId,
+                        icon: null
+                    }, listEl, true);
+                    added++;
+                };
+
+                const tryAddFolder = (bm) => {
+                    if (!bm) {
+                        return;
+                    }
+                    if (added >= IMPORT_CAP) {
+                        hitTileCap = true;
+                        return;
+                    }
+                    const seen = new Set();
+                    const unique = [];
+                    flattenBookmarkLinks(bm).forEach((child) => {
+                        const key = n.helper.util.normalizeShortcutUrl(child.url);
+                        if (!key || existingKeys.has(key) || seen.has(key)) {
+                            return;
+                        }
+                        seen.add(key);
+                        unique.push(child);
+                    });
+                    if (!unique.length) {
+                        return;
+                    }
+                    const kids = unique.slice(0, FOLDER_CHILD_CAP);
+                    kids.forEach((child) => {
+                        const key = n.helper.util.normalizeShortcutUrl(child.url);
+                        if (key) {
+                            existingKeys.add(key);
+                        }
+                    });
+                    const folderTitle = (bm.title || "").trim()
+                        || (n.helper.i18n.get("new_tab_folder_default_name") || "Folder");
+                    if (unique.length > FOLDER_CHILD_CAP) {
+                        folderTruncations.push({
+                            title: folderTitle,
+                            kept: kids.length,
+                            total: unique.length
+                        });
+                    }
+                    addEntry({
+                        id: "user-folder-bm-" + bm.id + "-" + Date.now(),
+                        type: "folder",
+                        title: folderTitle,
+                        url: "",
+                        selected: true,
+                        fixed: false,
+                        remove: false,
+                        origin: 0,
+                        categoryId: categoryId,
+                        children: kids
+                    }, listEl, true);
+                    added++;
+                };
+
+                checked.forEach((id) => {
+                    if (added >= IMPORT_CAP) {
+                        hitTileCap = true;
+                        return;
+                    }
+                    const node = bmNodeMap[id];
+                    if (!node) {
+                        return;
+                    }
+                    const isFolder = node.url === undefined || node.url === null;
+                    if (underCheckedFolder(node)) {
+                        return;
+                    }
+                    if (isFolder) {
+                        tryAddFolder(node);
+                    } else {
+                        tryAddLink(node);
+                    }
+                });
+
+                const notices = [];
+                if (hitTileCap) {
+                    notices.push(n.helper.i18n.get("new_tab_from_bookmarks_cap", [String(IMPORT_CAP)])
+                        || ("You can add up to " + IMPORT_CAP + " at a time"));
+                }
+                if (folderTruncations.length === 1) {
+                    const t = folderTruncations[0];
+                    notices.push(n.helper.i18n.get("new_tab_from_bookmarks_folder_cap", [
+                        String(t.kept),
+                        String(t.total),
+                        t.title
+                    ]) || ("Added " + t.kept + " of " + t.total + " links from \u201c" + t.title + "\u201d."));
+                } else if (folderTruncations.length > 1) {
+                    notices.push(n.helper.i18n.get("new_tab_from_bookmarks_folder_cap_multi", [
+                        String(FOLDER_CHILD_CAP)
+                    ]) || ("Some folders were limited to " + FOLDER_CHILD_CAP + " links each."));
+                }
+                if (notices.length) {
+                    window.alert(notices.join("\n"));
+                }
+
+                if (added > 0) {
+                    initDraggableLinks(
+                        elements.modal.find("div." + $.cl.scrollBox.wrapper),
+                        "> ul." + $.cl.result + " > li"
+                    );
+                }
+                closeBookmarkImport();
+            };
+
+            const fromBookmarksPlansUrl = () => {
+                const href = n.helper.user.getExtensionReturnUrl("#ucenter_basic");
+                return $.opts.website.main.official + $.opts.website.scope + $.opts.website.servletMain.vip
+                    + "?callback=" + encodeURIComponent(href);
+            };
+            const showFromBookmarksCharge = () => {
+                if (n.helper.subscribe && typeof n.helper.subscribe.show === "function") {
+                    n.helper.subscribe.show("fromBookmarks", fromBookmarksPlansUrl());
+                    return;
+                }
+                window.alert(n.helper.i18n.get("new_tab_from_bookmarks_vip")
+                    || n.helper.i18n.get("new_tab_img_change_sug")
+                    || "VIP only");
+            };
+            const canUseFromBookmarks = () => {
+                return !!(n.helper.user && typeof n.helper.user.isVip === "function" && n.helper.user.isVip());
+            };
+            const refreshFromBookmarksLock = () => {
+                if (canUseFromBookmarks()) {
+                    fromBookmarksBtn.removeClass("is-locked");
+                } else {
+                    fromBookmarksBtn.addClass("is-locked");
+                }
+            };
+            refreshFromBookmarksLock();
+            if (n.helper.user && typeof n.helper.user.asyLoginInfo === "function") {
+                n.helper.user.asyLoginInfo().then(refreshFromBookmarksLock).catch(() => {});
+            }
+            // Warm subscription cache (server lists fromBookmarks); unlock still requires VIP locally
+            n.helper.dao.call("checkFeature", {feature: "fromBookmarks"}).then(refreshFromBookmarksLock).catch(() => {});
+
+            fromBookmarksBtn.on("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const openOrCharge = () => {
+                    refreshFromBookmarksLock();
+                    if (canUseFromBookmarks()) {
+                        openBookmarkImport();
+                    } else {
+                        showFromBookmarksCharge();
+                    }
+                };
+                n.helper.dao.call("checkFeature", {feature: "fromBookmarks"})
+                    .then(openOrCharge)
+                    .catch(openOrCharge);
+            });
+            bmCancel.on("click", (e) => {
+                e.preventDefault();
+                closeBookmarkImport();
+            });
+            bmConfirm.on("click", (e) => {
+                e.preventDefault();
+                applyBookmarkImport();
+            });
+            bmImport.on("click", "li.is-folder > div.nt-bm-row", (e) => {
+                const target = e.target;
+                if (target && (target.tagName === "INPUT" || $(target).parents("label.nt-bm-check").length() > 0)) {
+                    return;
+                }
+                e.preventDefault();
+                e.stopPropagation();
+                const li = $(e.currentTarget).parent("li.is-folder");
+                toggleBmFolder(li);
+            });
+            // Bookmark title click toggles its checkbox (title is outside the label)
+            bmImport.on("click", "li[data-bm-kind='bookmark'] > div.nt-bm-row > span.nt-bm-link-label", (e) => {
+                e.preventDefault();
+                const input = $(e.currentTarget).parent("div.nt-bm-row").find("input[type='checkbox']");
+                if (input.length() > 0 && input[0]) {
+                    input[0].checked = !input[0].checked;
+                }
+            });
             
             const customWrapper = $("<ul></ul>")
             .attr($.attr.type, "custom")

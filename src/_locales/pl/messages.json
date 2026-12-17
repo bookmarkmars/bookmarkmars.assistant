@@ -906,7 +906,7 @@
         "message": "Gotowe"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Przeciągnij, aby zmienić kolejność · × wraca na stronę główną · dodaj poniżej · Zamknij, aby zastosować"
+        "message": "Przeciągnij · × na start · dodaj poniżej · Zamknij, by zastosować · Usuń w Ustawienia → Edytuj skróty"
     },
     "new_tab_folder_name": {
         "message": "Nazwa folderu"
@@ -936,7 +936,7 @@
         "message": "Dodaj folder"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Przeciągnij skrót na wiersz folderu, aby go włożyć. Otwórz folder na siatce i wybierz Uporządkuj."
+        "message": "Przewiń w dół, aby dodać skróty. Przeciągnij, by zmienić kolejność lub upuścić na folder. Otwórz folder, aby Uporządkować."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nowa karta"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Wiadomości"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Z zakładek"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Dodaj wybrane"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import z zakładek"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Tylko użytkownicy VIP mogą importować z zakładek"
     }
 }

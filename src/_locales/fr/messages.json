@@ -906,7 +906,7 @@
         "message": "Terminé"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Glissez pour réordonner · × renvoie à l'accueil · ajouter en dessous · Fermer pour appliquer"
+        "message": "Glisser pour réordonner · × vers l'accueil · ajouter en bas · Fermer pour appliquer · Supprimer via Réglages → Modifier les raccourcis"
     },
     "new_tab_folder_name": {
         "message": "Nom du dossier"
@@ -936,7 +936,7 @@
         "message": "Ajouter un dossier"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Glissez un raccourci sur une ligne de dossier pour l'y placer. Ouvrez un dossier sur la grille, puis Organiser."
+        "message": "Faites défiler vers le bas pour ajouter des raccourcis. Glissez pour réordonner ou déposer dans un dossier. Ouvrez un dossier pour Organiser."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nouvel onglet"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Actualités"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Depuis les favoris"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Choisissez des favoris ou des dossiers. Un dossier devient une tuile (jusqu'à 50 liens)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Ajouter la sélection"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "Aucun favori trouvé"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "Vous pouvez en ajouter jusqu’à {1} à la fois"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Sélectionnez au moins un favori ou un dossier"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Ajout de {1} liens sur {2} depuis « {3} »."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Certains dossiers ont été limités à {1} liens chacun."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Importer depuis les favoris"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Seuls les utilisateurs VIP peuvent importer depuis les favoris"
     }
 }

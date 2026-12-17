@@ -810,12 +810,18 @@ html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.suggestions 
 }
 
 html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.add,
-html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.nt-add-folder {
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.nt-add-folder,
+html[dir="rtl"] div.modal[data-type='link'] > div.scroll-box > span.nt-from-bookmarks {
   margin-left: 0;
   margin-right: 20px;
 
   > img {
     margin-right: 0;
     margin-left: 5px;
+  }
+
+  &.is-locked::after {
+    margin-left: 0;
+    margin-right: 8px;
   }
 }

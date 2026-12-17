@@ -906,7 +906,7 @@
         "message": "סיום"
     },
     "new_tab_folder_edit_tip": {
-        "message": "גררו לסידור · × מחזיר לדף הבית · הוסיפו למטה · סגירה מחילה"
+        "message": "גררו לסידור · × לבית · הוסיפו למטה · סגירה להחלה · מחיקה דרך הגדרות → עריכת קיצורי דרך"
     },
     "new_tab_folder_name": {
         "message": "שם התיקייה"
@@ -936,7 +936,7 @@
         "message": "הוספת תיקייה"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "גררו קיצור אל שורת תיקייה כדי להכניס אותו. פתחו תיקייה ברשת ואז בחרו סידור."
+        "message": "גללו למטה להוספת קיצורי דרך. גררו לסידור מחדש או לתיקיה. פתחו תיקיה כדי לארגן."
     },
     "new_tab_title": {
         "message": "BookmarkMars כרטיסייה חדשה"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "חדשות"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "מסימניות"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "הוסף נבחרים"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "ייבוא מסימניות"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "רק משתמשי VIP יכולים לייבא מסימניות"
     }
 }

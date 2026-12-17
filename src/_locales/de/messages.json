@@ -906,7 +906,7 @@
         "message": "Fertig"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Ziehen zum Sortieren · × zurück zur Startseite · unten hinzufügen · Schließen zum Übernehmen"
+        "message": "Ziehen zum Sortieren · × zur Startseite · unten hinzufügen · Schließen zum Übernehmen · Löschen unter Einstellung → Verknüpfung bearbeiten"
     },
     "new_tab_folder_name": {
         "message": "Ordnername"
@@ -936,7 +936,7 @@
         "message": "Ordner hinzufügen"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Eine Verknüpfung auf eine Ordnerzeile ziehen, um sie einzufügen. Einen Ordner im Raster öffnen und Ordnen wählen."
+        "message": "Nach unten scrollen, um Verknüpfungen hinzuzufügen. Ziehen zum Sortieren oder in einen Ordner. Ordner-Kachel öffnen zum Organisieren."
     },
     "new_tab_title": {
         "message": "BookmarkMars Neuer Tab"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Nachrichten"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Aus Lesezeichen"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Wählen Sie Lesezeichen oder Ordner. Ein Ordner wird zu einer Kachel (bis zu 50 Links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Auswahl hinzufügen"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "Keine Lesezeichen gefunden"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "Sie können bis zu {1} gleichzeitig hinzufügen"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Wählen Sie mindestens ein Lesezeichen oder einen Ordner"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "{1} von {2} Links aus „{3}“ hinzugefügt."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Einige Ordner wurden auf je {1} Links begrenzt."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Aus Lesezeichen importieren"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Nur VIP-Nutzer können aus Lesezeichen importieren"
     }
 }

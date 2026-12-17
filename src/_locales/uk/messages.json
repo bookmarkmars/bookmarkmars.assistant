@@ -906,7 +906,7 @@
         "message": "Готово"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Перетягніть, щоб змінити порядок · × повернути на головну · додайте нижче · Закрийте, щоб застосувати"
+        "message": "Перетягніть · × на головну · додайте нижче · Закрити — застосувати · Видалення: Налаштування → Редагувати ярлики"
     },
     "new_tab_folder_name": {
         "message": "Назва папки"
@@ -936,7 +936,7 @@
         "message": "Додати папку"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Перетягніть ярлик на рядок папки, щоб вкласти його. Відкрийте папку на сітці й виберіть «Упорядкувати»."
+        "message": "Прокрутіть вниз, щоб додати ярлики. Перетягніть для сортування або в папку. Відкрийте папку, щоб Упорядкувати."
     },
     "new_tab_title": {
         "message": "BookmarkMars Нова вкладка"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Новини"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Із закладок"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Додати вибране"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Імпорт із закладок"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Імпорт із закладок доступний лише VIP"
     }
 }

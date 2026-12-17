@@ -906,7 +906,7 @@
         "message": "Klaar"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Sleep om te herschikken · × terug naar home · voeg onder toe · Sluiten om toe te passen"
+        "message": "Sleep om te herordenen · × naar home · voeg onderaan toe · Sluiten om toe te passen · Verwijderen via Instellingen → Snelkoppeling bewerken"
     },
     "new_tab_folder_name": {
         "message": "Mapnaam"
@@ -936,7 +936,7 @@
         "message": "Map toevoegen"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Sleep een snelkoppeling op een mapregel om hem erin te zetten. Open een map op het raster en kies Ordenen."
+        "message": "Scroll omlaag om snelkoppelingen toe te voegen. Sleep om te herordenen of in een map. Open een map om te Ordenen."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nieuw tabblad"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Nieuws"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Uit bladwijzers"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Selectie toevoegen"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Importeren uit bladwijzers"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Alleen VIP-gebruikers kunnen bladwijzers importeren"
     }
 }

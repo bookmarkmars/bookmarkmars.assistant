@@ -734,6 +734,12 @@
     "subscribe_f_exportHtml": {
         "message": "Export to HTML"
     },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import from bookmarks"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Only VIP users can import from bookmarks"
+    },
     "subscription_days_left": {
         "message": "{1} days left"
     },
@@ -906,7 +912,7 @@
         "message": "Done"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Drag to reorder · × moves back to home · add below · Close to apply"
+        "message": "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts"
     },
     "new_tab_folder_name": {
         "message": "Folder name"
@@ -935,8 +941,32 @@
     "new_tab_add_folder": {
         "message": "Add folder"
     },
+    "new_tab_from_bookmarks": {
+        "message": "From bookmarks"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Add selected"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
     "new_tab_folder_edit_list_tip": {
-        "message": "Drag a shortcut onto a folder row to nest it. Open a folder tile on the grid to Organize."
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
     },
     "new_tab_title": {
         "message": "BookmarkMars New Tab"

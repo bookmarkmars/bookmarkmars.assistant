@@ -906,7 +906,7 @@
         "message": "完了"
     },
     "new_tab_folder_edit_tip": {
-        "message": "ドラッグで並べ替え · × でホームへ戻す · 下から追加 · 閉じると反映"
+        "message": "ドラッグで並べ替え · ×でホームへ · 下で追加 · 閉じると反映 · 削除は設定 → ショートカット編集"
     },
     "new_tab_folder_name": {
         "message": "フォルダ名"
@@ -936,7 +936,7 @@
         "message": "フォルダを追加"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "ショートカットをフォルダの行へドラッグすると中に入ります。グリッドのフォルダを開き、「整理」を選んでください。"
+        "message": "下にスクロールしてショートカットを追加。ドラッグで並べ替えまたはフォルダへ。フォルダを開いて整理。"
     },
     "new_tab_title": {
         "message": "BookmarkMars 新しいタブ"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "ニュース"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "ブックマークから"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "ブックマークまたはフォルダを選びます。フォルダは1つのタイルになります（最大50リンク）。"
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "選択を追加"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "ブックマークがありません"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "一度に追加できるのは最大 {1} 件です"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "ブックマークまたはフォルダを1つ以上選択してください"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "「{3}」から {2} 件中 {1} 件のリンクを追加しました。"
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "一部のフォルダは各 {1} リンクに制限されました。"
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "ブックマークからインポート"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "ブックマークからのインポートは VIP ユーザーのみ利用できます"
     }
 }

@@ -906,7 +906,7 @@
         "message": "முடிந்தது"
     },
     "new_tab_folder_edit_tip": {
-        "message": "இழுத்து வரிசைப்படுத்து · × முகப்புக்கு நகர்த்து · கீழே சேர்க்கலாம் · மூடினால் பொருந்தும்"
+        "message": "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts"
     },
     "new_tab_folder_name": {
         "message": "கோப்புறை பெயர்"
@@ -936,7 +936,7 @@
         "message": "கோப்புறையைச் சேர்"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "குறுக்குவழியைக் கோப்புறை வரிசையில் இழுத்து விடவும். முகப்பில் கோப்புறையைத் திறந்து «ஒழுங்குபடுத்து» என்பதையும் கிளிக் செய்யலாம்."
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
     },
     "new_tab_title": {
         "message": "BookmarkMars புதிய தாவல்"
@@ -1198,5 +1198,35 @@
     },
     "new_tab_nav_news": {
         "message": "செய்திகள்"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "புக்மார்க்குகளிலிருந்து"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Add selected"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import from bookmarks"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Only VIP users can import from bookmarks"
     }
 }

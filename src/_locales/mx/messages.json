@@ -906,7 +906,7 @@
         "message": "Listo"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Arrastra para reordenar · × vuelve al inicio · añade abajo · Cerrar para aplicar"
+        "message": "Arrastra para reordenar · × a inicio · añade abajo · Cerrar para aplicar · Borrar en Ajustes → Editar accesos"
     },
     "new_tab_folder_name": {
         "message": "Nombre de la carpeta"
@@ -936,7 +936,7 @@
         "message": "Añadir carpeta"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Arrastra un acceso sobre una carpeta para meterlo dentro. Abre una carpeta en la cuadrícula y pulsa Organizar."
+        "message": "Desplázate abajo para añadir accesos. Arrastra para reordenar o soltar en una carpeta. Abre una carpeta para Organizar."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nueva pestaña"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Noticias"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Desde marcadores"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Añadir selección"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Importar desde marcadores"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Solo los usuarios VIP pueden importar desde marcadores"
     }
 }

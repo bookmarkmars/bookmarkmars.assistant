@@ -906,7 +906,7 @@
         "message": "완료"
     },
     "new_tab_folder_edit_tip": {
-        "message": "끌어 순서 변경 · × 홈으로 되돌림 · 아래에서 추가 · 닫으면 적용"
+        "message": "드래그로 정렬 · ×로 홈 · 아래에서 추가 · 닫으면 적용 · 삭제는 설정 → 바로가기 편집"
     },
     "new_tab_folder_name": {
         "message": "폴더 이름"
@@ -936,7 +936,7 @@
         "message": "폴더 추가"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "바로가기를 폴더 행 위로 끌어 넣습니다. 그리드의 폴더를 연 뒤 정리를 누르세요."
+        "message": "아래로 스크롤해 바로가기 추가. 드래그로 정렬하거나 폴더에 넣기. 폴더 타일을 열어 정리."
     },
     "new_tab_title": {
         "message": "BookmarkMars 새 탭"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "뉴스"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "북마크에서"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "북마크 또는 폴더를 선택하세요. 폴더는 하나의 타일이 됩니다(최대 50개 링크)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "선택 항목 추가"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "북마크가 없습니다"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "한 번에 최대 {1}개까지 추가할 수 있습니다"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "북마크 또는 폴더를 하나 이상 선택하세요"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "“{3}”에서 링크 {2}개 중 {1}개를 추가했습니다."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "일부 폴더는 각각 {1}개 링크로 제한되었습니다."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "북마크에서 가져오기"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "VIP 사용자만 북마크에서 가져올 수 있습니다"
     }
 }

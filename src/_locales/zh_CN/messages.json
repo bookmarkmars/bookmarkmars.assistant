@@ -734,6 +734,12 @@
     "subscribe_f_exportHtml": {
         "message": "导出为 HTML"
     },
+    "subscribe_f_fromBookmarks": {
+        "message": "从书签导入"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "仅 VIP 用户可从书签导入"
+    },
     "subscription_days_left": {
         "message": "剩余 {1} 天"
     },
@@ -906,7 +912,7 @@
         "message": "完成"
     },
     "new_tab_folder_edit_tip": {
-        "message": "拖拽排序 · × 移回主页 · 下方可添加 · 点关闭生效"
+        "message": "拖拽排序 · × 移回主页 · 下方可添加 · 关闭生效 · 删除请到 设置 → 编辑快捷方式"
     },
     "new_tab_folder_name": {
         "message": "文件夹名称"
@@ -935,8 +941,32 @@
     "new_tab_add_folder": {
         "message": "添加文件夹"
     },
+    "new_tab_from_bookmarks": {
+        "message": "从书签添加"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "勾选书签或文件夹。文件夹会变成一个文件夹磁贴（最多 50 个链接）。"
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "添加所选"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "未找到书签"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "一次最多添加 {1} 项"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "已从“{3}”添加 {1} / {2} 个链接。"
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "部分文件夹已限制为每个最多 {1} 个链接。"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "请至少选择一个书签或文件夹"
+    },
     "new_tab_folder_edit_list_tip": {
-        "message": "把快捷方式拖到文件夹行即可放入。也可在主页点开文件夹后点「整理」。"
+        "message": "向下滚动可添加快捷方式。拖动可排序或放入文件夹；点开文件夹可「整理」。"
     },
     "new_tab_title": {
         "message": "书签火星新标签页"

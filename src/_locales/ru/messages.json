@@ -906,7 +906,7 @@
         "message": "Готово"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Перетащите для порядка · × вернуть на главную · добавить ниже · Закройте, чтобы применить"
+        "message": "Перетащите · × на главную · добавьте ниже · Закрыть — применить · Удаление: Настройки → Редактировать ярлыки"
     },
     "new_tab_folder_name": {
         "message": "Имя папки"
@@ -936,7 +936,7 @@
         "message": "Добавить папку"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Перетащите ярлык на строку папки, чтобы вложить его. Откройте папку на сетке и выберите «Упорядочить»."
+        "message": "Прокрутите вниз, чтобы добавить ярлыки. Перетащите для сортировки или в папку. Откройте папку, чтобы упорядочить."
     },
     "new_tab_title": {
         "message": "BookmarkMars Новая вкладка"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Новости"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Из закладок"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Выберите закладки или папки. Папка станет одной плиткой (до 50 ссылок)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Добавить выбранное"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "Закладки не найдены"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "Можно добавить не более {1} за раз"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Выберите хотя бы одну закладку или папку"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Добавлено {1} из {2} ссылок из «{3}»."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Некоторые папки ограничены {1} ссылками каждая."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Импорт из закладок"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Импорт из закладок доступен только VIP"
     }
 }

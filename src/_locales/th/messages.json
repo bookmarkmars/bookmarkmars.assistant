@@ -906,7 +906,7 @@
         "message": "เสร็จ"
     },
     "new_tab_folder_edit_tip": {
-        "message": "ลากเพื่อเรียง · × กลับหน้าแรก · เพิ่มด้านล่าง · ปิดเพื่อใช้"
+        "message": "ลากเพื่อจัดเรียง · × กลับหน้าหลัก · เพิ่มด้านล่าง · ปิดเพื่อใช้ · ลบที่ การตั้งค่า → แก้ไขทางลัด"
     },
     "new_tab_folder_name": {
         "message": "ชื่อโฟลเดอร์"
@@ -936,7 +936,7 @@
         "message": "เพิ่มโฟลเดอร์"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "ลากทางลัดไปที่แถวโฟลเดอร์เพื่อใส่เข้าไป เปิดโฟลเดอร์บนตารางแล้วเลือกจัดระเบียบ"
+        "message": "เลื่อนลงเพื่อเพิ่มทางลัด ลากเพื่อจัดเรียงหรือใส่โฟลเดอร์ เปิดโฟลเดอร์เพื่อจัดระเบียบ"
     },
     "new_tab_title": {
         "message": "BookmarkMars แท็บใหม่"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "ข่าว"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "จากบุ๊กมาร์ก"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "เพิ่มที่เลือก"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "นำเข้าจากบุ๊กมาร์ก"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "เฉพาะผู้ใช้ VIP เท่านั้นที่นำเข้าจากบุ๊กมาร์กได้"
     }
 }

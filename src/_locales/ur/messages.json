@@ -906,7 +906,7 @@
         "message": "مکمل"
     },
     "new_tab_folder_edit_tip": {
-        "message": "گھسیٹ کر ترتیب · × ہوم پیج پر واپس · نیچے شامل کریں · بند کرنے پر لاگو"
+        "message": "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts"
     },
     "new_tab_folder_name": {
         "message": "فولڈر کا نام"
@@ -936,7 +936,7 @@
         "message": "فولڈر شامل کریں"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "شارٹ کٹ کو فولڈر کی سطر پر گھسیٹ کر اندر ڈالیں۔ ہوم پیج پر فولڈر کھول کر «ترتیب» بھی دبا سکتے ہیں۔"
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
     },
     "new_tab_title": {
         "message": "BookmarkMars نیا ٹیب"
@@ -1198,5 +1198,35 @@
     },
     "new_tab_nav_news": {
         "message": "خبریں"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "بک مارکس سے"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Add selected"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import from bookmarks"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Only VIP users can import from bookmarks"
     }
 }

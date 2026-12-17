@@ -906,7 +906,7 @@
         "message": "Fatto"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Trascina per riordinare · × torna alla home · aggiungi sotto · Chiudi per applicare"
+        "message": "Trascina per riordinare · × alla home · aggiungi sotto · Chiudi per applicare · Elimina in Impostazioni → Modifica scorciatoie"
     },
     "new_tab_folder_name": {
         "message": "Nome cartella"
@@ -936,7 +936,7 @@
         "message": "Aggiungi cartella"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Trascina una scorciatoia su una riga di cartella per inserirla. Apri una cartella nella griglia e scegli Organizza."
+        "message": "Scorri in basso per aggiungere scorciatoie. Trascina per riordinare o su una cartella. Apri una cartella per Organizzare."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nuova scheda"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Notizie"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Dai segnalibri"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Aggiungi selezionati"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Importa dai segnalibri"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Solo gli utenti VIP possono importare dai segnalibri"
     }
 }

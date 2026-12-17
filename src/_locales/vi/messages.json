@@ -906,7 +906,7 @@
         "message": "Xong"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Kéo để sắp xếp · × đưa về trang chủ · thêm bên dưới · Đóng để áp dụng"
+        "message": "Kéo để sắp xếp · × về trang chủ · thêm bên dưới · Đóng để áp dụng · Xóa trong Cài đặt → Chỉnh sửa lối tắt"
     },
     "new_tab_folder_name": {
         "message": "Tên thư mục"
@@ -936,7 +936,7 @@
         "message": "Thêm thư mục"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Kéo lối tắt vào hàng thư mục để đặt vào trong. Mở thư mục trên lưới rồi chọn Sắp xếp."
+        "message": "Cuộn xuống để thêm lối tắt. Kéo để sắp xếp hoặc thả vào thư mục. Mở thư mục để Sắp xếp."
     },
     "new_tab_title": {
         "message": "BookmarkMars Tab mới"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Tin tức"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Từ dấu trang"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Thêm đã chọn"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Nhập từ dấu trang"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Chỉ người dùng VIP mới có thể nhập từ dấu trang"
     }
 }

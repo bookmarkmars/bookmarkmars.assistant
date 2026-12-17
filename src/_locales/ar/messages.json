@@ -906,7 +906,7 @@
         "message": "تم"
     },
     "new_tab_folder_edit_tip": {
-        "message": "اسحب لإعادة الترتيب · × يعيد إلى الرئيسية · أضف بالأسفل · أغلق للتطبيق"
+        "message": "اسحب للترتيب · × للرئيسية · أضف بالأسفل · أغلق للتطبيق · احذف من الإعدادات → تحرير الاختصارات"
     },
     "new_tab_folder_name": {
         "message": "اسم المجلد"
@@ -936,7 +936,7 @@
         "message": "إضافة مجلد"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "اسحب اختصارًا إلى صف مجلد لوضعه داخله. افتح مجلدًا في الشبكة ثم اختر تنظيم."
+        "message": "مرّر لأسفل لإضافة الاختصارات. اسحب لإعادة الترتيب أو الإفلات في مجلد. افتح مجلدًا للتنظيم."
     },
     "new_tab_title": {
         "message": "BookmarkMars علامة تبويب جديدة"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "الأخبار"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "من الإشارات المرجعية"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "اختر إشارات أو مجلدات. المجلد يصبح بلاطة واحدة (حتى 50 رابطًا)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "إضافة المحدد"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "لم يتم العثور على إشارات"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "يمكنك إضافة ما يصل إلى {1} في المرة الواحدة"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "حدد إشارة مرجعية أو مجلدًا واحدًا على الأقل"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "تمت إضافة {1} من {2} رابطًا من “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "تم تقييد بعض المجلدات إلى {1} رابطًا لكل منها."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "استيراد من الإشارات المرجعية"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "يمكن لمستخدمي VIP فقط الاستيراد من الإشارات المرجعية"
     }
 }

@@ -906,7 +906,7 @@
         "message": "Concluído"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Arraste para reordenar · × volta ao início · adicione abaixo · Fechar para aplicar"
+        "message": "Arraste para reordenar · × para início · adicione abaixo · Fechar para aplicar · Apagar em Definições → Editar atalhos"
     },
     "new_tab_folder_name": {
         "message": "Nome da pasta"
@@ -936,7 +936,7 @@
         "message": "Adicionar pasta"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Arraste um atalho para a linha de uma pasta para o colocar dentro. Abra uma pasta na grelha e escolha Organizar."
+        "message": "Desça para adicionar atalhos. Arraste para reordenar ou soltar numa pasta. Abra uma pasta para Organizar."
     },
     "new_tab_title": {
         "message": "BookmarkMars Nova guia"
@@ -1123,5 +1123,35 @@
     },
     "new_tab_nav_news": {
         "message": "Notícias"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Dos favoritos"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Adicionar selecionados"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Importar dos favoritos"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Apenas utilizadores VIP podem importar dos favoritos"
     }
 }

@@ -906,7 +906,7 @@
         "message": "పూర్తయింది"
     },
     "new_tab_folder_edit_tip": {
-        "message": "లాగి క్రమం మార్చండి · × మొదటి పేజీకి తరలించు · క్రింద జోడించవచ్చు · మూసితే వర్తిస్తుంది"
+        "message": "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts"
     },
     "new_tab_folder_name": {
         "message": "ఫోల్డర్ పేరు"
@@ -936,7 +936,7 @@
         "message": "ఫోల్డర్ జోడించు"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "సత్వరమార్గాన్ని ఫోల్డర్ వరుసపై లాగి వేయండి. మొదటి పేజీపై ఫోల్డర్ తెరిచి «అమర్చు» కూడా నొక్కవచ్చు."
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
     },
     "new_tab_title": {
         "message": "BookmarkMars కొత్త ట్యాబ్"
@@ -1198,5 +1198,35 @@
     },
     "new_tab_nav_news": {
         "message": "వార్తలు"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "బుక్‌మార్క్‌ల నుండి"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Add selected"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import from bookmarks"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Only VIP users can import from bookmarks"
     }
 }

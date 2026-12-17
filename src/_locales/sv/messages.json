@@ -906,7 +906,7 @@
         "message": "Klar"
     },
     "new_tab_folder_edit_tip": {
-        "message": "Dra för att sortera · × flytta tillbaka till startsidan · lägg till nedanför · stäng för att tillämpa"
+        "message": "Drag to reorder · × to home · add below · Close to apply · Delete via Setting → Edit shortcuts"
     },
     "new_tab_folder_name": {
         "message": "Mappnamn"
@@ -936,7 +936,7 @@
         "message": "Lägg till mapp"
     },
     "new_tab_folder_edit_list_tip": {
-        "message": "Dra en genväg till mappraden för att lägga den där. Du kan också öppna mappen på startsidan och trycka på ”Ordna”."
+        "message": "Scroll down to add shortcuts. Drag to reorder or drop onto a folder. Open a folder tile to Organize."
     },
     "new_tab_title": {
         "message": "Ny flik BookmarkMars"
@@ -1198,5 +1198,35 @@
     },
     "new_tab_nav_news": {
         "message": "Nyheter"
+    },
+    "new_tab_from_bookmarks": {
+        "message": "Från bokmärken"
+    },
+    "new_tab_from_bookmarks_tip": {
+        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+    },
+    "new_tab_from_bookmarks_add": {
+        "message": "Add selected"
+    },
+    "new_tab_from_bookmarks_empty": {
+        "message": "No bookmarks found"
+    },
+    "new_tab_from_bookmarks_cap": {
+        "message": "You can add up to {1} at a time"
+    },
+    "new_tab_from_bookmarks_none": {
+        "message": "Select at least one bookmark or folder"
+    },
+    "new_tab_from_bookmarks_folder_cap": {
+        "message": "Added {1} of {2} links from “{3}”."
+    },
+    "new_tab_from_bookmarks_folder_cap_multi": {
+        "message": "Some folders were limited to {1} links each."
+    },
+    "subscribe_f_fromBookmarks": {
+        "message": "Import from bookmarks"
+    },
+    "new_tab_from_bookmarks_vip": {
+        "message": "Only VIP users can import from bookmarks"
     }
 }
