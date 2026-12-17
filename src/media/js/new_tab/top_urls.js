@@ -14,6 +14,22 @@
         };
 
         /**
+         * Same Side Panel the extension toolbar icon opens (must run from a user gesture).
+         */
+        const openAssistantSidebar = () => {
+            const sidePanel = $.api.sidePanel;
+            if (!sidePanel || typeof sidePanel.open !== "function" || !$.api.windows) {
+                return;
+            }
+            $.api.windows.getCurrent((win) => {
+                if (!win || win.id == null || $.api.runtime.lastError) {
+                    return;
+                }
+                Promise.resolve(sidePanel.open({windowId: win.id})).catch(() => null);
+            });
+        };
+
+        /**
          * Initialises the entries for the menu
          */
         this.refreshEntries = () => {
@@ -21,10 +37,10 @@
         	const entries = [];
         	
         	entries.push({
-        		title:n.helper.i18n.get("new_tab_bookmark_manage"),
-        		url:n.helper.util.getParsedUrl("chrome://bookmarks/"),
-        		icon:$.api.runtime.getURL("media/img/icon/newtab/icon-bookmarks.png"),
-        		iconOnly:true
+        		title: n.helper.i18n.get("new_tab_bookmark_manage") || "Bookmarks",
+        		action: "sidebar",
+        		icon: $.api.runtime.getURL("media/img/icon/newtab/icon-bookmarks.png"),
+        		iconOnly: true
             });
             
             entries.push({
@@ -47,8 +63,9 @@
                     
                     const link = $("<a></a>")
                     .addClass($.cl.newtab.link)
-                    .data("href", entry.url)
-                    .attr("href", entry.url)
+                    .data("action", entry.action || "")
+                    .data("href", entry.url || "")
+                    .attr("href", entry.url || "#")
                     .attr("title", entry.title || "")
                     .text(entry.iconOnly ? "" : entry.title);
                     
@@ -109,8 +126,17 @@
                 e.preventDefault();
                 
                 if (e.button === 0 || e.button === 1) {
+                    const link = $(e.currentTarget);
+                    if (link.data("action") === "sidebar") {
+                        openAssistantSidebar();
+                        return;
+                    }
+                    const href = link.data("href");
+                    if (!href) {
+                        return;
+                    }
                     n.helper.dao.call("openLink", {
-                        href: $(e.currentTarget).data("href"),
+                        href: href,
                         newTab: e.type === "auxclick",
                         position: n.helper.dao.getData("b/newTabPosition"),
                         active: e.type !== "auxclick"
