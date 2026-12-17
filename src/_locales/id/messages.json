@@ -1128,25 +1128,25 @@
         "message": "Dari bookmark"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Pilih bookmark atau folder. Folder menjadi satu ubin folder (hingga 50 tautan)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Tambah yang dipilih"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Bookmark tidak ditemukan"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Anda dapat menambah hingga {1} sekaligus"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Pilih setidaknya satu bookmark atau folder"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Menambahkan {1} dari {2} tautan dari “{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Beberapa folder dibatasi hingga {1} tautan masing-masing."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Impor dari bookmark"

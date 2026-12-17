@@ -1128,7 +1128,7 @@
         "message": "Desde marcadores"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Elige marcadores o carpetas. Una carpeta se convierte en un mosaico (hasta 50 enlaces)."
+        "message": "Elige marcadores o carpetas. Una carpeta se convierte en un mosaico de carpeta (hasta 50 enlaces)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Añadir selección"

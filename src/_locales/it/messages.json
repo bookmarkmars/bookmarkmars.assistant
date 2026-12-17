@@ -1128,25 +1128,25 @@
         "message": "Dai segnalibri"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Scegli segnalibri o cartelle. Una cartella diventa una tessera cartella (fino a 50 link)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Aggiungi selezionati"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Nessun segnalibro trovato"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Puoi aggiungerne fino a {1} alla volta"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Seleziona almeno un segnalibro o una cartella"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Aggiunti {1} di {2} link da “{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Alcune cartelle sono state limitate a {1} link ciascuna."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Importa dai segnalibri"

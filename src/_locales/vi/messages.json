@@ -1128,25 +1128,25 @@
         "message": "Từ dấu trang"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Chọn dấu trang hoặc thư mục. Một thư mục thành một ô thư mục (tối đa 50 liên kết)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Thêm đã chọn"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Không tìm thấy dấu trang"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Bạn có thể thêm tối đa {1} mỗi lần"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Chọn ít nhất một dấu trang hoặc thư mục"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Đã thêm {1}/{2} liên kết từ “{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Một số thư mục bị giới hạn {1} liên kết mỗi thư mục."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Nhập từ dấu trang"

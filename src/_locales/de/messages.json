@@ -1128,7 +1128,7 @@
         "message": "Aus Lesezeichen"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Wählen Sie Lesezeichen oder Ordner. Ein Ordner wird zu einer Kachel (bis zu 50 Links)."
+        "message": "Wählen Sie Lesezeichen oder Ordner. Ein Ordner wird zu einer Ordner-Kachel (bis zu 50 Links)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Auswahl hinzufügen"

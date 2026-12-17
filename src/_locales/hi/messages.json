@@ -1128,25 +1128,25 @@
         "message": "बुकमार्क से"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "बुकमार्क या फ़ोल्डर चुनें। एक फ़ोल्डर एक फ़ोल्डर टाइल बन जाता है (अधिकतम 50 लिंक)।"
     },
     "new_tab_from_bookmarks_add": {
         "message": "चयनित जोड़ें"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "कोई बुकमार्क नहीं मिला"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "एक बार में अधिकतम {1} जोड़ सकते हैं"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "कम से कम एक बुकमार्क या फ़ोल्डर चुनें"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "“{3}” से {2} में से {1} लिंक जोड़े गए।"
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "कुछ फ़ोल्डर प्रत्येक अधिकतम {1} लिंक तक सीमित किए गए।"
     },
     "subscribe_f_fromBookmarks": {
         "message": "बुकमार्क से आयात"

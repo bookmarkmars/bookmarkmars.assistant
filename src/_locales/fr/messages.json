@@ -1128,7 +1128,7 @@
         "message": "Depuis les favoris"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Choisissez des favoris ou des dossiers. Un dossier devient une tuile (jusqu'à 50 liens)."
+        "message": "Choisissez des favoris ou des dossiers. Un dossier devient une tuile dossier (jusqu'à 50 liens)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Ajouter la sélection"
@@ -1137,13 +1137,13 @@
         "message": "Aucun favori trouvé"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "Vous pouvez en ajouter jusqu’à {1} à la fois"
+        "message": "Vous pouvez en ajouter jusqu'à {1} à la fois"
     },
     "new_tab_from_bookmarks_none": {
         "message": "Sélectionnez au moins un favori ou un dossier"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Ajout de {1} liens sur {2} depuis « {3} »."
+        "message": "{1} sur {2} liens ajoutés depuis « {3} »."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
         "message": "Certains dossiers ont été limités à {1} liens chacun."

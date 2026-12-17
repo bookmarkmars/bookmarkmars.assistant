@@ -1128,25 +1128,25 @@
         "message": "Uit bladwijzers"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Kies bladwijzers of mappen. Een map wordt één maptegel (tot 50 links)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Selectie toevoegen"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Geen bladwijzers gevonden"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Je kunt er maximaal {1} tegelijk toevoegen"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Selecteer minstens één bladwijzer of map"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "{1} van {2} links toegevoegd uit “{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Sommige mappen zijn beperkt tot {1} links per map."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Importeren uit bladwijzers"

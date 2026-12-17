@@ -1128,7 +1128,7 @@
         "message": "북마크에서"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "북마크 또는 폴더를 선택하세요. 폴더는 하나의 타일이 됩니다(최대 50개 링크)."
+        "message": "북마크 또는 폴더를 선택하세요. 폴더는 하나의 폴더 타일이 됩니다(최대 50개 링크)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "선택 항목 추가"
@@ -1146,7 +1146,7 @@
         "message": "“{3}”에서 링크 {2}개 중 {1}개를 추가했습니다."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "일부 폴더는 각각 {1}개 링크로 제한되었습니다."
+        "message": "일부 폴더는 각각 최대 {1}개 링크로 제한되었습니다."
     },
     "subscribe_f_fromBookmarks": {
         "message": "북마크에서 가져오기"

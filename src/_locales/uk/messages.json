@@ -1128,25 +1128,25 @@
         "message": "Із закладок"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Оберіть закладки або папки. Папка стане однією плиткою папки (до 50 посилань)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Додати вибране"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Закладки не знайдено"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Можна додати не більш як {1} за раз"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Виберіть принаймні одну закладку або папку"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Додано {1} з {2} посилань із «{3}»."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Деякі папки обмежено до {1} посилань у кожній."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Імпорт із закладок"

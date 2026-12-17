@@ -1128,25 +1128,25 @@
         "message": "Dos favoritos"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Escolha favoritos ou pastas. Uma pasta vira um bloco de pasta (até 50 links)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Adicionar selecionados"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Nenhum favorito encontrado"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Pode adicionar até {1} de cada vez"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Selecione pelo menos um favorito ou pasta"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Adicionados {1} de {2} links de “{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Algumas pastas foram limitadas a {1} links cada."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Importar dos favoritos"

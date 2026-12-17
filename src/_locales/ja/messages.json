@@ -1128,7 +1128,7 @@
         "message": "ブックマークから"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "ブックマークまたはフォルダを選びます。フォルダは1つのタイルになります（最大50リンク）。"
+        "message": "ブックマークまたはフォルダを選びます。フォルダは1つのフォルダタイルになります（最大50リンク）。"
     },
     "new_tab_from_bookmarks_add": {
         "message": "選択を追加"
@@ -1143,10 +1143,10 @@
         "message": "ブックマークまたはフォルダを1つ以上選択してください"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "「{3}」から {2} 件中 {1} 件のリンクを追加しました。"
+        "message": "“{3}” から {2} 件中 {1} 件のリンクを追加しました。"
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "一部のフォルダは各 {1} リンクに制限されました。"
+        "message": "一部のフォルダは各最大 {1} リンクに制限されました。"
     },
     "subscribe_f_fromBookmarks": {
         "message": "ブックマークからインポート"

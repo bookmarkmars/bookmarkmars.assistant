@@ -1128,25 +1128,25 @@
         "message": "จากบุ๊กมาร์ก"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "เลือกบุ๊กมาร์กหรือโฟลเดอร์ โฟลเดอร์จะกลายเป็นไทล์โฟลเดอร์เดียว (สูงสุด 50 ลิงก์)"
     },
     "new_tab_from_bookmarks_add": {
         "message": "เพิ่มที่เลือก"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "ไม่พบบุ๊กมาร์ก"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "เพิ่มได้สูงสุด {1} รายการต่อครั้ง"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "เลือกอย่างน้อยหนึ่งบุ๊กมาร์กหรือโฟลเดอร์"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "เพิ่ม {1} จาก {2} ลิงก์จาก “{3}”"
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "บางโฟลเดอร์ถูกจำกัดเหลือ {1} ลิงก์ต่อโฟลเดอร์"
     },
     "subscribe_f_fromBookmarks": {
         "message": "นำเข้าจากบุ๊กมาร์ก"

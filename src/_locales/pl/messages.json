@@ -1128,25 +1128,25 @@
         "message": "Z zakładek"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Wybierz zakładki lub foldery. Folder staje się jednym kafelkiem folderu (do 50 linków)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Dodaj wybrane"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Nie znaleziono zakładek"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Możesz dodać maksymalnie {1} naraz"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "Wybierz co najmniej jedną zakładkę lub folder"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "Dodano {1} z {2} linków z „{3}”."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Niektóre foldery ograniczono do {1} linków każdy."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Import z zakładek"

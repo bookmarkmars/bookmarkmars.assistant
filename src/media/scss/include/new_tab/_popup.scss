@@ -841,7 +841,9 @@ div.modal[data-type='link'] {
       ul {
         list-style: none;
         margin: 0;
-        padding: 0 0 0 14px;
+        padding: 0;
+        // Logical start so nested levels indent as a tree in LTR and RTL
+        padding-inline-start: 14px;
 
         > li {
           margin: 0;
@@ -882,7 +884,8 @@ div.modal[data-type='link'] {
               display: flex;
               align-items: center;
               flex: 0 0 auto;
-              margin: 0 6px 0 0;
+              margin: 0;
+              margin-inline-end: 6px;
               cursor: pointer;
 
               > input[type="checkbox"] {
@@ -914,7 +917,7 @@ div.modal[data-type='link'] {
       }
 
       > ul {
-        padding-left: 6px;
+        padding-inline-start: 6px;
       }
     }
 

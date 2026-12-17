@@ -1128,25 +1128,25 @@
         "message": "Yer imlerinden"
     },
     "new_tab_from_bookmarks_tip": {
-        "message": "Pick bookmarks or folders. A folder becomes one folder tile (up to 50 links)."
+        "message": "Yer imleri veya klasörler seçin. Klasör tek bir klasör kutucuğu olur (en fazla 50 bağlantı)."
     },
     "new_tab_from_bookmarks_add": {
         "message": "Seçilenleri ekle"
     },
     "new_tab_from_bookmarks_empty": {
-        "message": "No bookmarks found"
+        "message": "Yer imi bulunamadı"
     },
     "new_tab_from_bookmarks_cap": {
-        "message": "You can add up to {1} at a time"
+        "message": "Bir seferde en fazla {1} ekleyebilirsiniz"
     },
     "new_tab_from_bookmarks_none": {
-        "message": "Select at least one bookmark or folder"
+        "message": "En az bir yer imi veya klasör seçin"
     },
     "new_tab_from_bookmarks_folder_cap": {
-        "message": "Added {1} of {2} links from “{3}”."
+        "message": "“{3}” içinden {2} bağlantıdan {1} tanesi eklendi."
     },
     "new_tab_from_bookmarks_folder_cap_multi": {
-        "message": "Some folders were limited to {1} links each."
+        "message": "Bazı klasörler her biri {1} bağlantıyla sınırlandı."
     },
     "subscribe_f_fromBookmarks": {
         "message": "Yer imlerinden içe aktar"
