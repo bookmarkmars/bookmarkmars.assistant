@@ -423,6 +423,10 @@
             if (!ext.elm.sortBox) {
                 return;
             }
+            const label = ext.elm.sortBox.find("div." + $.cl.sidebar.filter + " > label");
+            if (label.length() > 0 && !(label.text() || "").trim()) {
+                label.text(ext.helper.i18n.get("sidebar_filter"));
+            }
             ext.elm.sortBox.find("select").forEach((node) => {
                 if (!node.options || !node.options.length || !node.ownerDocument || !node.ownerDocument.body) {
                     return;
@@ -436,11 +440,24 @@
                 const font = doc.defaultView.getComputedStyle(node).font;
                 probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;";
                 probe.style.font = font;
-                probe.textContent = option.text;
+                probe.textContent = option.textContent || option.text || "";
                 doc.body.appendChild(probe);
-                node.style.width = (probe.offsetWidth + 22) + "px";
+                const measured = probe.offsetWidth;
                 probe.remove();
+                if (measured < 4) {
+                    node.style.width = "auto";
+                    node.style.minWidth = "4.5em";
+                    return;
+                }
+                node.style.minWidth = "";
+                node.style.width = (measured + 22) + "px";
             });
+        };
+
+        /** Re-fit after Side Panel wake / sidebar open (layout may not be ready on first pass). */
+        this.refreshSortChrome = () => {
+            this.fitSortSelects();
+            $.delay(50).then(() => this.fitSortSelects());
         };
 
         /**

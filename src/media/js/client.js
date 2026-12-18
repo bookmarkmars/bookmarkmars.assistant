@@ -48,6 +48,9 @@
                         init();
                     } else if (this.needsReload) { // extension needs a reload
                         this.reload();
+                    } else if (this.helper && this.helper.list && this.helper.list.refreshSortChrome) {
+                        // Frozen Side Panel / long-idle wake: remeasure sort text
+                        this.helper.list.refreshSortChrome();
                     }
                 }
             }, {capture: false});

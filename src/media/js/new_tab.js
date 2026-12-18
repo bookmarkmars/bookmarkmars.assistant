@@ -73,7 +73,6 @@
                         this.helper.grid.init(),
                         this.helper.search.init(),
                         this.helper.topUrls.init(),
-                        this.helper.edgePanel.init(),
                         this.helper.operate.init(),
                         this.helper.widgets.init(),
                         initEvents(),
@@ -86,6 +85,9 @@
                 this.setBackground(background);
                 this.elm.body.removeClass([$.cl.building, $.cl.initLoading]);
                 $(window).trigger("resize");
+
+                // Mount edge rail only after first paint — avoids peek flash while .building unhides
+                this.helper.edgePanel.init();
                 
               	if(this.elm.search.wrapper.hasClass($.cl.hidden) === false) {
                   this.helper.search.focusSearch();

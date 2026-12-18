@@ -91,6 +91,13 @@
 
             initRailEvents();
             showEdgeGuide();
+
+            // Reveal after layout settles (same pattern as website magical panel)
+            $.delay(50).then(() => {
+                if (root) {
+                    root.addClass("is-ready");
+                }
+            });
         };
 
         this.openSidePanel = () => {
@@ -258,8 +265,8 @@
 
         const initRailEvents = () => {
             $(document).on("mousemove.ntEdge", (e) => {
-                if (!e.isTrusted) {
-                    return;
+                if (!e.isTrusted || !root || !root.hasClass("is-ready")) {
+                    return; // ignore until revealed
                 }
                 if (inHitZone(e.clientX, e.clientY)) {
                     if (coolTimer) {

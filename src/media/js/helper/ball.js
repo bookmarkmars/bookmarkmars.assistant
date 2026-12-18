@@ -318,6 +318,9 @@
             		if (!ext.elm.iframe.hasClass($.cl.sidebar.extLoaded)) {
             			return;
             		}
+            		if (ext.helper.list && ext.helper.list.refreshSortChrome) {
+            			ext.helper.list.refreshSortChrome();
+            		}
             		ext.helper.entry.initOnce().then(() => {
             			return ext.helper.bookmark.restorePins();
             		});
