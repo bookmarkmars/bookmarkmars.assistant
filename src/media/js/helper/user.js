@@ -162,24 +162,48 @@
         		return;
         	}
         	const img = ucenter.find("> img");
-        	ucenter.find("> span").remove();
+        	const imgNode = img && img[0] ? img[0] : null;
         	if (!user || !user.avatar) {
-        		ucenter.attr($.attr.title, ext.helper.i18n.get("header_toolbox_ucenter"));
-        		img.attr("src", $.api.runtime.getURL("media/img/icon/header/ucenter.png"));
+        		const fallback = $.api.runtime.getURL("media/img/icon/header/ucenter.png");
+        		const title = ext.helper.i18n.get("header_toolbox_ucenter");
+        		if (ucenter.attr($.attr.title) !== title) {
+        			ucenter.attr($.attr.title, title);
+        		}
+        		if (imgNode && imgNode.getAttribute("src") !== fallback) {
+        			img.attr("src", fallback);
+        		}
+        		ucenter.find("> span." + $.cl.header.notify).remove();
         		return;
         	}
         	if (ext.helper.util.getNoticeFromBall() === ext.helper.i18n.get("not_login_notice")) {
         		ext.helper.util.removeNoticeFromBall();
         	}
-        	ucenter.attr($.attr.title, user.username);
-        	img.attr("src", this.avatarSrc(user.avatar));
-        	if (user.vipType > 0) {
-        		$("<span></span>")
+        	const nextSrc = this.avatarSrc(user.avatar);
+        	const nextTitle = user.username || "";
+        	if (ucenter.attr($.attr.title) !== nextTitle) {
+        		ucenter.attr($.attr.title, nextTitle);
+        	}
+        	// Re-setting the same src reloads the image and makes the header icons shake
+        	if (imgNode && imgNode.getAttribute("src") !== nextSrc) {
+        		img.attr("src", nextSrc);
+        	}
+        	const badgeType = user.vipType === 1 ? "vip" : (user.vipType > 0 ? "supervip" : "");
+        	const badge = ucenter.find("> span." + $.cl.header.notify);
+        	if (!badgeType) {
+        		badge.remove();
+        		return;
+        	}
+        	if (badge.length() > 0
+        		&& badge.attr($.attr.type) === badgeType
+        		&& badge.attr($.attr.title) === (user.vipTypeDesc || "")) {
+        		return;
+        	}
+        	badge.remove();
+        	$("<span></span>")
         		.attr($.attr.title, user.vipTypeDesc)
-        		.attr($.attr.type, user.vipType === 1 ? "vip" : "supervip")
+        		.attr($.attr.type, badgeType)
         		.addClass($.cl.header.notify)
         		.insertBefore(img);
-        	}
         };
         
         this.asyLoginInfo = () => {

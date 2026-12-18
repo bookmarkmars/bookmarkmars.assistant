@@ -41,16 +41,6 @@
         	
         	ping();
 
-        	const refreshChromeIfNeeded = () => {
-                if (this.initialized === null) {
-                    return;
-                }
-                if (this.helper && this.helper.list && this.helper.list.refreshSidebarChrome) {
-                    // Full rebuild only after freeze/wake — not on every open
-                    this.helper.list.refreshSidebarChrome({full: true});
-                }
-            };
-
         	$(document).on("visibilitychange.be", () => { // listen for the document becoming visible/hidden
                
                 if (document.hidden !== true) {
@@ -58,17 +48,12 @@
                         init();
                     } else if (this.needsReload) { // extension needs a reload
                         this.reload();
-                    } else {
-                        refreshChromeIfNeeded();
+                    } else if (this.helper && this.helper.list && this.helper.list.restoreSidebarPaint) {
+                        // Frozen panel: iframe styles/paint can drop while list text still shows
+                        this.helper.list.restoreSidebarPaint();
                     }
                 }
             }, {capture: false});
-
-            window.addEventListener("pageshow", (e) => {
-                if (e && e.persisted) {
-                    refreshChromeIfNeeded();
-                }
-            });
         	
         	init(removedOldInstance === false);
         	

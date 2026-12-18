@@ -268,16 +268,27 @@ section#helper {
                 margin-top: 5px !important;
            }
 
-           &[data-name='ucenter']:has(> img:not([src*='icon/header/'])) {
-                background-color: transparent;
-                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-
+           // Anchor is already 40×40; keep the img slot the same for default icon and avatar
+           // so warmHeader does not pop neighbors. Do not overflow:hidden — VIP badge sits outside.
+           &[data-name='ucenter'] {
                 > img {
                     width: 40px !important;
                     height: 40px !important;
                     margin: 0 !important;
                     border-radius: 50% !important;
-                    object-fit: cover;
+                    box-sizing: border-box;
+                    object-fit: contain;
+                    padding: 8px;
+                }
+
+                &:has(> img:not([src*='icon/header/'])) {
+                    background-color: transparent;
+                    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+
+                    > img {
+                        padding: 0;
+                        object-fit: cover;
+                    }
                 }
            } 
 

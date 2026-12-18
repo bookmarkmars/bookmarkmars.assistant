@@ -431,17 +431,22 @@
                 if (!option) {
                     return;
                 }
+                const label = (option.textContent || option.text || "").trim();
+                if (!label) {
+                    return;
+                }
                 const doc = node.ownerDocument;
                 const probe = doc.createElement("span");
                 const font = doc.defaultView.getComputedStyle(node).font;
                 probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;";
                 probe.style.font = font;
-                probe.textContent = option.textContent || option.text || "";
+                probe.textContent = label;
                 doc.body.appendChild(probe);
                 const measured = probe.offsetWidth;
                 probe.remove();
+                // Early / frozen layout can measure ~0; writing that width hides the option text
                 if (measured < 4) {
-                    node.style.width = "auto";
+                    node.style.width = "";
                     node.style.minWidth = "4.5em";
                     return;
                 }
@@ -486,39 +491,24 @@
         };
 
         /**
-         * Refresh search/sort chrome after idle or open.
-         * @param {object} [opts]
-         * @param {boolean} [opts.full]  rebuild header DOM (wake only — causes icon shake if used on every open)
+         * After long idle / freeze, light text on the dark header+sort bar can stop
+         * painting (bookmark list on white still looks fine). Re-inject helper CSS and
+         * restore sort/search strings — never rebuild the header DOM (that shakes icons).
          */
-        this.refreshSidebarChrome = (opts) => {
-            const full = !!(opts && opts.full);
-            if (!ext.elm || !ext.elm.header) {
-                return;
-            }
-            if (full) {
-                if (ext.helper.styleHelper && ext.elm.iframeHeader) {
-                    ext.helper.styleHelper.readCss(["helper"], ext.elm.iframeHeader);
-                }
-                this.updateSidebarHeader();
-                if (ext.helper.user && typeof ext.helper.user.applyCachedHeader === "function") {
-                    ext.helper.user.applyCachedHeader();
-                }
-            } else {
-                refreshSearchPlaceholder();
-            }
-            restoreSortTexts();
-            this.fitSortSelects();
-            $.delay(50).then(() => {
-                if (!full) {
-                    refreshSearchPlaceholder();
-                }
+        this.restoreSidebarPaint = () => {
+            const paint = () => {
                 restoreSortTexts();
+                refreshSearchPlaceholder();
                 this.fitSortSelects();
-            });
+            };
+            const css = (ext.helper.styleHelper && ext.elm.iframeHeader)
+                ? ext.helper.styleHelper.readCss(["helper"], ext.elm.iframeHeader)
+                : Promise.resolve();
+            Promise.resolve(css).then(() => {
+                paint();
+                return $.delay(100);
+            }).then(paint);
         };
-
-        // Back-compat alias (light refresh)
-        this.refreshSortChrome = () => this.refreshSidebarChrome();
 
         /**
          * Changes the sort direction and updates the bookmark list
