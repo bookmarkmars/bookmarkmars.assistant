@@ -94,28 +94,31 @@
         };
 
         /**
-         * Drops the first-visit hint after the sidebar has been opened once
+         * Dismiss website open-guide. Only mark done on website/local (not Side Panel).
          */
         this.finishEdgeGuide = () => {
             if (guideElm) {
                 guideElm.remove();
                 guideElm = null;
             }
-            if (ext.helper.dao.getData("u/panelGuideDone")) {
+            const pageType = ext.helper.util.getPageType();
+            if (pageType !== "website" && pageType !== "local") {
                 return;
             }
-            ext.helper.dao.setData({"u/panelGuideDone": true});
+            if (!ext.helper.dao.getData("u/websiteEdgeGuideDone")) {
+                ext.helper.dao.setData({"u/websiteEdgeGuideDone": true});
+            }
         };
 
         /**
-         * On the first normal page, point at the edge until the user opens the sidebar
+         * One-time open tip on websites (flag: u/websiteEdgeGuideDone).
          */
         const showEdgeGuide = () => {
             const pageType = ext.helper.util.getPageType();
             if (pageType !== "website" && pageType !== "local") {
                 return;
             }
-            if (ext.helper.dao.getData("u/panelGuideDone")) {
+            if (ext.helper.dao.getData("u/websiteEdgeGuideDone")) {
                 return;
             }
             const side = panelPos === "right" ? "right" : "left";

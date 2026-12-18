@@ -7,7 +7,14 @@
          * Constructor
          */
         this.run = async () => {
-            
+            // Fallback close path for Chrome < 141 (no sidePanel.close)
+            if ($.api.runtime && $.api.runtime.onMessage) {
+                $.api.runtime.onMessage.addListener((message) => {
+                    if (message && message.action === "closeSidePanel") {
+                        window.close();
+                    }
+                });
+            }
             loadSidebar();
         };
 

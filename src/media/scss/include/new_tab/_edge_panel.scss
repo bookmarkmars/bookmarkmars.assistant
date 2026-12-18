@@ -1,0 +1,342 @@
+// Magical edge rail — same width token as website panel (a/styles.panelWidth)
+$ntEdgeRailW: var(--nt-edge-rail-w, #{$__panelWidth});
+$ntEdgeLogo: var(--nt-edge-logo-size, #{$__panelIconSize});
+// Theme color token (may be a CSS var — avoid rgba() on it)
+$ntEdgeGuideAccent: $__colorScheme;
+
+@keyframes nt-edge-guide-nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-5px); }
+}
+
+@keyframes nt-edge-guide-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes nt-edge-guide-comet {
+  from { transform: translateY(-140px); }
+  to { transform: translateY(calc(100vh + 140px)); }
+}
+
+@keyframes nt-edge-guide-ping {
+  0% { transform: scale(1); opacity: 0.55; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+
+@keyframes nt-edge-guide-in {
+  from { opacity: 0; transform: translate(-16px, -50%); }
+  to { opacity: 1; transform: translate(0, -50%); }
+}
+
+@keyframes nt-edge-guide-in-right {
+  from { opacity: 0; transform: translate(16px, -50%); }
+  to { opacity: 1; transform: translate(0, -50%); }
+}
+
+// First-visit hint pointing at the edge rail
+body > .nt-edge-guide {
+  position: fixed;
+  z-index: 2147482890;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+  pointer-events: none;
+
+  > .beam {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    overflow: visible;
+    background: linear-gradient(180deg, transparent 0%, $ntEdgeGuideAccent 18%, $ntEdgeGuideAccent 82%, transparent 100%);
+    pointer-events: none;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 72px;
+      opacity: 0.35;
+      background: linear-gradient(90deg, $ntEdgeGuideAccent 0%, transparent 100%);
+      animation: nt-edge-guide-glow 2.4s ease-in-out infinite;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -1px;
+      width: 5px;
+      height: 140px;
+      border-radius: 5px;
+      background: linear-gradient(180deg, transparent, #ffffff 50%, transparent);
+      box-shadow: 0 0 12px 2px $ntEdgeGuideAccent;
+      animation: nt-edge-guide-comet 2.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+  }
+
+  > .card {
+    position: fixed;
+    top: 50%;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    max-width: 310px;
+    margin: 0;
+    padding: 12px 18px 12px 12px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, #26262e 0%, #1c1c22 100%);
+    color: #f5f5f7;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.45;
+    box-shadow: 0 18px 48px -12px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+    transform: translate(0, -50%);
+    animation: nt-edge-guide-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s backwards;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: -5px;
+      width: 12px;
+      height: 12px;
+      margin-top: -6px;
+      border-radius: 2px;
+      background: #212128;
+      transform: rotate(45deg);
+    }
+  }
+
+  .icon {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    color: #ffffff;
+    background: $ntEdgeGuideAccent;
+    box-shadow: 0 6px 16px -4px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: 0 0 0 2px $ntEdgeGuideAccent;
+      animation: nt-edge-guide-ping 1.8s ease-out infinite;
+    }
+
+    svg {
+      display: block;
+      animation: nt-edge-guide-nudge 1.4s ease-in-out infinite;
+    }
+  }
+
+  .copy {
+    min-width: 0;
+  }
+
+  p {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+  }
+
+  &[data-pos="right"] {
+    > .beam {
+      left: auto;
+      right: 0;
+
+      &::before {
+        left: auto;
+        right: 0;
+        background: linear-gradient(270deg, $ntEdgeGuideAccent 0%, transparent 100%);
+      }
+    }
+
+    > .card {
+      left: auto;
+      right: 30px;
+      padding: 12px 12px 12px 18px;
+      animation-name: nt-edge-guide-in-right;
+
+      &::before {
+        left: auto;
+        right: -5px;
+      }
+    }
+
+    .icon {
+      transform: scaleX(-1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    > .beam::before,
+    > .beam::after,
+    > .card,
+    .icon::after,
+    .icon svg {
+      animation: none;
+    }
+  }
+}
+
+body > .nt-edge-panel {
+  position: fixed;
+  left: 0;
+  z-index: 2147482900;
+  margin: 0;
+  padding: 0;
+  pointer-events: auto;
+  background: transparent;
+
+  &[data-pos="right"] {
+    left: auto;
+    right: 0;
+  }
+
+  > .nt-edge-rail {
+    appearance: none;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: $ntEdgeRailW;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    // Match website magical panel: solid theme color, soft outer corner
+    border-radius: 0 7px 7px 0;
+    transform: translate3d(calc(-100% + 3px), 0, 0);
+    overflow: hidden;
+    cursor: pointer;
+    background-color: $__colorScheme;
+    box-shadow: 2px 0 14px rgba(0, 0, 0, 0.22);
+    opacity: 0.35;
+    transition:
+      transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.24s ease,
+      box-shadow 0.24s ease;
+    pointer-events: none;
+
+    &:focus {
+      outline: none;
+    }
+
+    &:focus-visible {
+      box-shadow:
+        0 0 0 2px rgba(255, 255, 255, 0.45),
+        2px 0 14px rgba(0, 0, 0, 0.22);
+    }
+
+    // Soft color wash for a livelier strip
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, transparent 28%),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+  }
+
+  &[data-pos="right"] > .nt-edge-rail {
+    left: auto;
+    right: 0;
+    border-radius: 7px 0 0 7px;
+    transform: translate3d(calc(100% - 3px), 0, 0);
+    box-shadow: -2px 0 14px rgba(0, 0, 0, 0.22);
+
+    &::before {
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, transparent 28%),
+        linear-gradient(270deg, rgba(255, 255, 255, 0.08), transparent 70%);
+    }
+  }
+
+  &.is-hot {
+    width: $ntEdgeRailW !important;
+
+    > .nt-edge-rail {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+      width: $ntEdgeRailW;
+      box-shadow: 4px 0 22px rgba(0, 0, 0, 0.28);
+    }
+
+    &[data-pos="right"] > .nt-edge-rail {
+      box-shadow: -4px 0 22px rgba(0, 0, 0, 0.28);
+    }
+  }
+
+  // Invisible hit layer — covers rail + any outer edge gap so imprecise clicks still work
+  > .nt-edge-hit {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  // Logo pinned to the top (website magical panel pattern)
+  > .nt-edge-rail > .nt-edge-logo {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    width: $ntEdgeLogo;
+    height: $ntEdgeLogo;
+    transform: translateX(-50%);
+    background-image: img("logo/logo-trans.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    pointer-events: none;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
+  }
+
+  // Expand cue centered — no text label
+  > .nt-edge-rail > .nt-edge-mark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: $ntEdgeLogo;
+    height: $ntEdgeLogo;
+    transform: translate(-50%, -50%);
+    background-color: $__panelIconColor;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: $ntEdgeLogo;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: $ntEdgeLogo;
+    pointer-events: none;
+
+    &.is-left {
+      @include maskImage("icon-expand-left");
+    }
+
+    &.is-right {
+      @include maskImage("icon-expand-right");
+    }
+  }
+}

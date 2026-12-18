@@ -73,6 +73,7 @@
                         this.helper.grid.init(),
                         this.helper.search.init(),
                         this.helper.topUrls.init(),
+                        this.helper.edgePanel.init(),
                         this.helper.operate.init(),
                         this.helper.widgets.init(),
                         initEvents(),
@@ -173,6 +174,7 @@
                 grid: new $.GridHelper(this),
                 search: new $.SearchHelper(this),
                 topUrls: new $.TopUrlsHelper(this),
+                edgePanel: new $.EdgePanelHelper(this),
                 popup:new $.PopupHelper(this),
                 operate: new $.OperateHelper(this),
                 widgets: new $.WidgetsHelper(this)

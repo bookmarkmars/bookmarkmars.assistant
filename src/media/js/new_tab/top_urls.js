@@ -17,6 +17,10 @@
          * Same Side Panel the extension toolbar icon opens (must run from a user gesture).
          */
         const openAssistantSidebar = () => {
+            if (n.helper.edgePanel && typeof n.helper.edgePanel.openSidePanel === "function") {
+                n.helper.edgePanel.openSidePanel();
+                return;
+            }
             const sidePanel = $.api.sidePanel;
             if (!sidePanel || typeof sidePanel.open !== "function" || !$.api.windows) {
                 return;
