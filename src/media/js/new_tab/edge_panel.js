@@ -21,6 +21,7 @@
         let enteredAt = null;
         let sidePanelOpen = false;
         let ignoreOutsideUntil = 0;
+        let reentryLockUntil = 0;
         let guideElm = null;
 
         const railTitle = () => n.helper.i18n.get("new_tab_bookmark_manage")
@@ -207,15 +208,22 @@
             clearHotTimer();
             enteredAt = null;
             if (coolTimer) {
-                clearTimeout(coolTimer);
+                return; // already leaving — don't keep resetting while moving into the page
             }
             coolTimer = setTimeout(() => {
                 coolTimer = null;
                 setHot(false);
-            }, 180);
+                // Brief lock so leaving the rail into the page doesn't immediately re-expand
+                reentryLockUntil = +new Date() + 400;
+            }, 200);
         };
 
-        const inHitZone = (clientX, clientY) => {
+        /**
+         * @param {number} clientX
+         * @param {number} clientY
+         * @param {boolean} keepHot  wider zone while expanded (hysteresis)
+         */
+        const inHitZone = (clientX, clientY, keepHot) => {
             if (!root || clientX == null || clientY == null) {
                 return false;
             }
@@ -223,8 +231,8 @@
             if (!rect) {
                 return false;
             }
-            const activeW = root.hasClass("is-hot")
-                ? Math.max(hitWidth, railWidth) + 10
+            const activeW = keepHot
+                ? Math.max(hitWidth, railWidth) + 28
                 : hitWidth;
             if (panelPos === "right") {
                 return clientX >= window.innerWidth - activeW
@@ -268,25 +276,34 @@
                 if (!e.isTrusted || !root || !root.hasClass("is-ready")) {
                     return; // ignore until revealed
                 }
-                if (inHitZone(e.clientX, e.clientY)) {
+                const isHot = root.hasClass("is-hot");
+                // Stay hot with a wider zone; only the narrow strip can start a new reveal
+                if (inHitZone(e.clientX, e.clientY, isHot)) {
                     if (coolTimer) {
-                        clearTimeout(coolTimer);
-                        coolTimer = null;
+                        // Only cancel leave if cursor is back on the enter strip
+                        if (inHitZone(e.clientX, e.clientY, false)) {
+                            clearTimeout(coolTimer);
+                            coolTimer = null;
+                        }
+                    }
+                    if (+new Date() < reentryLockUntil && !isHot) {
+                        return;
                     }
                     if (enteredAt == null) {
                         enteredAt = +new Date();
                     }
-                    if (!hotTimer && !root.hasClass("is-hot")) {
+                    if (!hotTimer && !isHot) {
                         const waited = +new Date() - enteredAt;
                         hotTimer = setTimeout(() => {
                             hotTimer = null;
                             setHot(true);
                         }, Math.max(openDelay - waited, 0));
-                    } else if (root.hasClass("is-hot")) {
-                        setHot(true);
                     }
-                } else {
+                } else if (isHot) {
                     scheduleCool();
+                } else {
+                    enteredAt = null;
+                    clearHotTimer();
                 }
             }, {passive: true});
 
