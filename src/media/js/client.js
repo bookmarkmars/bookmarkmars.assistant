@@ -41,6 +41,16 @@
         	
         	ping();
 
+        	const refreshChromeIfNeeded = () => {
+                if (this.initialized === null) {
+                    return;
+                }
+                if (this.helper && this.helper.list && this.helper.list.refreshSidebarChrome) {
+                    // Full rebuild only after freeze/wake — not on every open
+                    this.helper.list.refreshSidebarChrome({full: true});
+                }
+            };
+
         	$(document).on("visibilitychange.be", () => { // listen for the document becoming visible/hidden
                
                 if (document.hidden !== true) {
@@ -48,12 +58,17 @@
                         init();
                     } else if (this.needsReload) { // extension needs a reload
                         this.reload();
-                    } else if (this.helper && this.helper.list && this.helper.list.refreshSortChrome) {
-                        // Frozen Side Panel / long-idle wake: remeasure sort text
-                        this.helper.list.refreshSortChrome();
+                    } else {
+                        refreshChromeIfNeeded();
                     }
                 }
             }, {capture: false});
+
+            window.addEventListener("pageshow", (e) => {
+                if (e && e.persisted) {
+                    refreshChromeIfNeeded();
+                }
+            });
         	
         	init(removedOldInstance === false);
         	

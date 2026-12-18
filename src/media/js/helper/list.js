@@ -423,10 +423,6 @@
             if (!ext.elm.sortBox) {
                 return;
             }
-            const label = ext.elm.sortBox.find("div." + $.cl.sidebar.filter + " > label");
-            if (label.length() > 0 && !(label.text() || "").trim()) {
-                label.text(ext.helper.i18n.get("sidebar_filter"));
-            }
             ext.elm.sortBox.find("select").forEach((node) => {
                 if (!node.options || !node.options.length || !node.ownerDocument || !node.ownerDocument.body) {
                     return;
@@ -454,11 +450,75 @@
             });
         };
 
-        /** Re-fit after Side Panel wake / sidebar open (layout may not be ready on first pass). */
-        this.refreshSortChrome = () => {
-            this.fitSortSelects();
-            $.delay(50).then(() => this.fitSortSelects());
+        const restoreSortTexts = () => {
+            if (!ext.elm.sortBox) {
+                return;
+            }
+            const filter = ext.elm.sortBox.find("div." + $.cl.sidebar.filter);
+            filter.children("label").text(ext.helper.i18n.get("sidebar_filter"));
+            filter.find("select[" + $.attr.type + "='field'] > option").forEach((opt) => {
+                const key = $(opt).attr($.attr.value);
+                if (key) {
+                    $(opt).text(ext.helper.i18n.get("sidebar_filter_" + key));
+                }
+            });
+            filter.find("select[" + $.attr.type + "='order'] > option").forEach((opt) => {
+                const key = ($(opt).attr($.attr.value) || "").toLowerCase();
+                if (key) {
+                    $(opt).text(ext.helper.i18n.get("sidebar_filter_order_" + key));
+                }
+            });
         };
+
+        const refreshSearchPlaceholder = () => {
+            if (!ext.elm || !ext.elm.header) {
+                return;
+            }
+            const input = ext.elm.header.find("div." + $.cl.sidebar.searchBox + " > input[type='text']");
+            if (!input.length() || !input[0]) {
+                return;
+            }
+            const amount = ext.helper.entry.getAmount("bookmarks");
+            input[0].setAttribute(
+                "placeholder",
+                ext.helper.i18n.get("sidebar_search_placeholder", [amount], false) || ""
+            );
+        };
+
+        /**
+         * Refresh search/sort chrome after idle or open.
+         * @param {object} [opts]
+         * @param {boolean} [opts.full]  rebuild header DOM (wake only — causes icon shake if used on every open)
+         */
+        this.refreshSidebarChrome = (opts) => {
+            const full = !!(opts && opts.full);
+            if (!ext.elm || !ext.elm.header) {
+                return;
+            }
+            if (full) {
+                if (ext.helper.styleHelper && ext.elm.iframeHeader) {
+                    ext.helper.styleHelper.readCss(["helper"], ext.elm.iframeHeader);
+                }
+                this.updateSidebarHeader();
+                if (ext.helper.user && typeof ext.helper.user.applyCachedHeader === "function") {
+                    ext.helper.user.applyCachedHeader();
+                }
+            } else {
+                refreshSearchPlaceholder();
+            }
+            restoreSortTexts();
+            this.fitSortSelects();
+            $.delay(50).then(() => {
+                if (!full) {
+                    refreshSearchPlaceholder();
+                }
+                restoreSortTexts();
+                this.fitSortSelects();
+            });
+        };
+
+        // Back-compat alias (light refresh)
+        this.refreshSortChrome = () => this.refreshSidebarChrome();
 
         /**
          * Changes the sort direction and updates the bookmark list
