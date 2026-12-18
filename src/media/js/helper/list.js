@@ -423,10 +423,6 @@
             if (!ext.elm.sortBox) {
                 return;
             }
-            const label = ext.elm.sortBox.find("div." + $.cl.sidebar.filter + " > label");
-            if (label.length() > 0 && !(label.text() || "").trim()) {
-                label.text(ext.helper.i18n.get("sidebar_filter"));
-            }
             ext.elm.sortBox.find("select").forEach((node) => {
                 if (!node.options || !node.options.length || !node.ownerDocument || !node.ownerDocument.body) {
                     return;
@@ -454,11 +450,56 @@
             });
         };
 
-        /** Re-fit after Side Panel wake / sidebar open (layout may not be ready on first pass). */
-        this.refreshSortChrome = () => {
-            this.fitSortSelects();
-            $.delay(50).then(() => this.fitSortSelects());
+        const restoreSortTexts = () => {
+            if (!ext.elm.sortBox) {
+                return;
+            }
+            const filter = ext.elm.sortBox.find("div." + $.cl.sidebar.filter);
+            filter.children("label").text(ext.helper.i18n.get("sidebar_filter"));
+            filter.find("select[" + $.attr.type + "='field'] > option").forEach((opt) => {
+                const key = $(opt).attr($.attr.value);
+                if (key) {
+                    $(opt).text(ext.helper.i18n.get("sidebar_filter_" + key));
+                }
+            });
+            filter.find("select[" + $.attr.type + "='order'] > option").forEach((opt) => {
+                const key = ($(opt).attr($.attr.value) || "").toLowerCase();
+                if (key) {
+                    $(opt).text(ext.helper.i18n.get("sidebar_filter_order_" + key));
+                }
+            });
         };
+
+        /**
+         * After long idle / Side Panel wake, form chrome (search placeholder + sort
+         * labels) can stop painting. Rebuild header + sort texts and re-apply CSS.
+         */
+        this.refreshSidebarChrome = () => {
+            const paint = () => {
+                if (!ext.elm || !ext.elm.header) {
+                    return;
+                }
+                if (ext.helper.styleHelper && ext.elm.iframeHeader) {
+                    ext.helper.styleHelper.readCss(["helper"], ext.elm.iframeHeader);
+                }
+                this.updateSidebarHeader();
+                if (ext.helper.user) {
+                    if (typeof ext.helper.user.applyCachedHeader === "function") {
+                        ext.helper.user.applyCachedHeader();
+                    } else if (typeof ext.helper.user.warmHeader === "function") {
+                        ext.helper.user.warmHeader();
+                    }
+                }
+                restoreSortTexts();
+                this.fitSortSelects();
+            };
+            paint();
+            $.delay(50).then(paint);
+            $.delay(200).then(() => this.fitSortSelects());
+        };
+
+        // Back-compat alias
+        this.refreshSortChrome = this.refreshSidebarChrome;
 
         /**
          * Changes the sort direction and updates the bookmark list
