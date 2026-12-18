@@ -431,83 +431,16 @@
                 if (!option) {
                     return;
                 }
-                const label = (option.textContent || option.text || "").trim();
-                if (!label) {
-                    return;
-                }
                 const doc = node.ownerDocument;
                 const probe = doc.createElement("span");
                 const font = doc.defaultView.getComputedStyle(node).font;
                 probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;";
                 probe.style.font = font;
-                probe.textContent = label;
+                probe.textContent = option.text;
                 doc.body.appendChild(probe);
-                const measured = probe.offsetWidth;
+                node.style.width = (probe.offsetWidth + 22) + "px";
                 probe.remove();
-                // Early / frozen layout can measure ~0; writing that width hides the option text
-                if (measured < 4) {
-                    node.style.width = "";
-                    node.style.minWidth = "4.5em";
-                    return;
-                }
-                node.style.minWidth = "";
-                node.style.width = (measured + 22) + "px";
             });
-        };
-
-        const restoreSortTexts = () => {
-            if (!ext.elm.sortBox) {
-                return;
-            }
-            const filter = ext.elm.sortBox.find("div." + $.cl.sidebar.filter);
-            filter.children("label").text(ext.helper.i18n.get("sidebar_filter"));
-            filter.find("select[" + $.attr.type + "='field'] > option").forEach((opt) => {
-                const key = $(opt).attr($.attr.value);
-                if (key) {
-                    $(opt).text(ext.helper.i18n.get("sidebar_filter_" + key));
-                }
-            });
-            filter.find("select[" + $.attr.type + "='order'] > option").forEach((opt) => {
-                const key = ($(opt).attr($.attr.value) || "").toLowerCase();
-                if (key) {
-                    $(opt).text(ext.helper.i18n.get("sidebar_filter_order_" + key));
-                }
-            });
-        };
-
-        const refreshSearchPlaceholder = () => {
-            if (!ext.elm || !ext.elm.header) {
-                return;
-            }
-            const input = ext.elm.header.find("div." + $.cl.sidebar.searchBox + " > input[type='text']");
-            if (!input.length() || !input[0]) {
-                return;
-            }
-            const amount = ext.helper.entry.getAmount("bookmarks");
-            input[0].setAttribute(
-                "placeholder",
-                ext.helper.i18n.get("sidebar_search_placeholder", [amount], false) || ""
-            );
-        };
-
-        /**
-         * After long idle / freeze, light text on the dark header+sort bar can stop
-         * painting (bookmark list on white still looks fine). Re-inject helper CSS and
-         * restore sort/search strings — never rebuild the header DOM (that shakes icons).
-         */
-        this.restoreSidebarPaint = () => {
-            const paint = () => {
-                restoreSortTexts();
-                refreshSearchPlaceholder();
-                this.fitSortSelects();
-            };
-            const css = (ext.helper.styleHelper && ext.elm.iframeHeader)
-                ? ext.helper.styleHelper.readCss(["helper"], ext.elm.iframeHeader)
-                : Promise.resolve();
-            Promise.resolve(css).then(() => {
-                paint();
-                return $.delay(100);
-            }).then(paint);
         };
 
         /**

@@ -48,9 +48,6 @@
                         init();
                     } else if (this.needsReload) { // extension needs a reload
                         this.reload();
-                    } else if (this.helper && this.helper.list && this.helper.list.restoreSidebarPaint) {
-                        // Frozen panel: iframe styles/paint can drop while list text still shows
-                        this.helper.list.restoreSidebarPaint();
                     }
                 }
             }, {capture: false});

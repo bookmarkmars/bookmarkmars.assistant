@@ -86,6 +86,9 @@
         let language = null;
         let langVars = {};
         let isRtl = false;
+        // MV3 SW can answer langvars before messages.json finishes loading after a wake.
+        // Callers must wait on this promise or chrome UI strings come back empty.
+        let initPromise = null;
 
         /**
          * Normalise a browser / stored language code to our locale folder name when possible
@@ -140,8 +143,15 @@
          *
          * @returns {Promise}
          */
-        this.init = () => {
-            return new Promise((resolve) => {
+        /**
+         * @param {boolean} [force]  true from reinitialize so a language change reloads files
+         */
+        this.init = (force = false) => {
+            // Reuse in-flight load so an early langvars caller and run() share one fetch
+            if (initPromise && !force) {
+                return initPromise;
+            }
+            initPromise = new Promise((resolve) => {
             	
             	$.api.storage.sync.get(["language"], (data) => {
             		    
@@ -171,7 +181,6 @@
                                     //取出所有语言
                                     getVars(name, defaultLang).then((data) => { // load language variables from model
                                         if (data && data.langVars) {
-                                        
                                             langVars = data.langVars;
 
                                             Object.keys(allLanguages).forEach((code) => {
@@ -180,9 +189,8 @@
                                                     allLanguages[code] = langVars[key].message;
                                                 }
                                             });
-
-                                            resolve();
                                         }
+                                        resolve();
                                     });
                                     return true;
                                 }
@@ -192,6 +200,8 @@
                             if (!found) {
                                 resolve();
                             }
+                        }).catch(() => {
+                            resolve();
                         });
                     };
 
@@ -204,6 +214,7 @@
                     }
                 });
             });
+            return initPromise;
         };
 
         /**
@@ -236,18 +247,19 @@
         this.getRtlLanguages = async () => rtlLangs;
 
         /**
-         * Returns the name and the language variables of the user language
+         * Returns the name and the language variables of the user language.
+         * Waits for init() — after long idle the SW wakes and connect answers
+         * before messages.json is loaded; returning early yields blank chrome text.
          *
          * @returns {Promise}
          */
         this.getLangVars = () => {
-            return new Promise((resolve) => {
-                resolve({
-                    language: language,
-                    dir: isRtl ? "rtl" : "ltr",
-                    vars: langVars
-                });
-            });
+            const ready = initPromise || this.init();
+            return ready.then(() => ({
+                language: language,
+                dir: isRtl ? "rtl" : "ltr",
+                vars: langVars
+            }));
         };
 
         /**
@@ -347,24 +359,27 @@
          */
         const getVars = (lang, defaultLang = null) => {
             return new Promise((resolve) => {
-                if (lang) {
-                    const sendXhr = (obj) => {
-                        const langVars = obj.langVars;
+                if (!lang) {
+                    resolve({langVars: {}});
+                    return;
+                }
+                const sendXhr = (obj) => {
+                    const bag = obj.langVars || {};
 
-                        $.fetch($.api.runtime.getURL("_locales/" + lang + "/messages.json")).then((res) => {
-                          
-                            res.json().then(data=>{
-                            	Object.assign(langVars, data); // override all default variables with the one from the language file
-                            	resolve({langVars: langVars});
-                            })
-                        }).catch(err => {});
-                    };
+                    $.fetch($.api.runtime.getURL("_locales/" + lang + "/messages.json")).then((res) => {
+                        return res.json().then((data) => {
+                            Object.assign(bag, data); // override defaults with the language file
+                            resolve({langVars: bag});
+                        });
+                    }).catch(() => {
+                        resolve({langVars: bag});
+                    });
+                };
 
-                    if (defaultLang && defaultLang !== lang) { // load default language variables first and replace them afterwards with the language specific ones
-                        getVars(defaultLang, null).then(sendXhr);
-                    } else {
-                        sendXhr({langVars: {}});
-                    }
+                if (defaultLang && defaultLang !== lang) { // load default language variables first and replace them afterwards with the language specific ones
+                    getVars(defaultLang, null).then(sendXhr);
+                } else {
+                    sendXhr({langVars: {}});
                 }
             });
         };

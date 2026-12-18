@@ -64,7 +64,7 @@
                this.reinitialized = +new Date();
 
                 Promise.all([
-                    this.helper.language.init(),
+                    this.helper.language.init(true),
                     this.helper.newtab.updateConfig(),//更新配置
                     this.helper.cache.remove({name: "htmlList"}),//去除书签缓存
                     this.helper.action.reloadSidepanel()
