@@ -233,7 +233,8 @@ body > .nt-edge-panel {
     cursor: pointer;
     background-color: $__colorScheme;
     box-shadow: 2px 0 14px rgba(0, 0, 0, 0.22);
-    opacity: 0.35;
+    // Peek: keep a soft hint; expanded state stays a bit see-through over the wallpaper
+    opacity: 0.28;
     transition: none;
     pointer-events: none;
 
@@ -285,7 +286,7 @@ body > .nt-edge-panel {
 
     > .nt-edge-rail {
       transform: translate3d(0, 0, 0);
-      opacity: 1;
+      opacity: 0.72;
       pointer-events: auto;
       width: $ntEdgeRailW;
       box-shadow: 4px 0 22px rgba(0, 0, 0, 0.28);
