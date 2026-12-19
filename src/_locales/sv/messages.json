@@ -78,7 +78,7 @@
         "message": "Tom mapp"
     },
     "sidebar_fre_used_folder": {
-        "message": "Ofta använda ({1})"
+        "message": "Fästa ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Redigera"
@@ -144,10 +144,10 @@
         "message": "Lägg till bokmärke"
     },
     "contextmenu_add_pin": {
-        "message": "Lägg till i vanliga"
+        "message": "Fäst"
     },
     "contextmenu_add_unpin": {
-        "message": "Ta bort från vanliga"
+        "message": "Ta bort fästning"
     },
     "contextmenu_add": {
         "message": "Lägg till {1}"

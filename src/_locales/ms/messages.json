@@ -78,7 +78,7 @@
         "message": "Folder kosong"
     },
     "sidebar_fre_used_folder": {
-        "message": "Kerap digunakan ({1})"
+        "message": "Disemat ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Sunting"
@@ -144,10 +144,10 @@
         "message": "Tambah penanda buku"
     },
     "contextmenu_add_pin": {
-        "message": "Tambah ke kerap digunakan"
+        "message": "Semat"
     },
     "contextmenu_add_unpin": {
-        "message": "Buang daripada kerap digunakan"
+        "message": "Nyahsemat"
     },
     "contextmenu_add": {
         "message": "Tambah {1}"

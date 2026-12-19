@@ -78,7 +78,7 @@
         "message": "Празна папка"
     },
     "sidebar_fre_used_folder": {
-        "message": "Често използвани ({1})"
+        "message": "Закачени ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Редактиране"
@@ -144,10 +144,10 @@
         "message": "Добавяне на отметка"
     },
     "contextmenu_add_pin": {
-        "message": "Добавяне към често използвани"
+        "message": "Закачи"
     },
     "contextmenu_add_unpin": {
-        "message": "Премахване от често използвани"
+        "message": "Откачи"
     },
     "contextmenu_add": {
         "message": "Добавяне на {1}"

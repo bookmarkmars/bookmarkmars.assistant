@@ -78,7 +78,7 @@
         "message": "빈 폴더"
     },
     "sidebar_fre_used_folder": {
-        "message": "자주 사용 ({1})"
+        "message": "고정 ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "편집"

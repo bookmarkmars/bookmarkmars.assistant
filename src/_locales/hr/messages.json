@@ -78,7 +78,7 @@
         "message": "Prazna mapa"
     },
     "sidebar_fre_used_folder": {
-        "message": "Često korišteno ({1})"
+        "message": "Prikvačeno ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Uredi"
@@ -144,10 +144,10 @@
         "message": "Dodaj knjižnu oznaku"
     },
     "contextmenu_add_pin": {
-        "message": "Dodaj u često korišteno"
+        "message": "Prikvači"
     },
     "contextmenu_add_unpin": {
-        "message": "Ukloni iz često korištenog"
+        "message": "Otkvači"
     },
     "contextmenu_add": {
         "message": "Dodaj {1}"

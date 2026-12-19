@@ -78,7 +78,7 @@
         "message": "Tukša mape"
     },
     "sidebar_fre_used_folder": {
-        "message": "Bieži izmantots ({1})"
+        "message": "Piespraustie ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Rediģēt"
@@ -144,10 +144,10 @@
         "message": "Pievienot grāmatzīmi"
     },
     "contextmenu_add_pin": {
-        "message": "Pievienot bieži lietotajiem"
+        "message": "Piespraust"
     },
     "contextmenu_add_unpin": {
-        "message": "Noņemt no bieži lietotajiem"
+        "message": "Noņemt piespraudi"
     },
     "contextmenu_add": {
         "message": "Pievienot {1}"

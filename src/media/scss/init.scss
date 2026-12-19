@@ -64,6 +64,7 @@ section.slide {
       
       &.visible{
           
+          width: 1180px;
           display: flex;                  /* establish flex container */
           flex-direction: row;            /* default value; can be omitted */
           flex-wrap: nowrap;              /* default value; can be omitted */
@@ -71,11 +72,15 @@ section.slide {
     
           & > div.video{
               
-            width: 50%;
+            width: auto;
+            flex: 0 0 auto;
              
             >video{
-                width:420px;
-                height:236px;
+                display: block;
+                width: 640px;
+                height: auto;
+                aspect-ratio: 1440 / 674;
+                background: transparent;
             }
           }
           
@@ -83,7 +88,8 @@ section.slide {
               
               display: flex;
               flex-direction: column;
-              width: 50%;
+              width: auto;
+              flex: 1;
               align-self: center;
  
               & > a.go{
@@ -132,8 +138,11 @@ section.slide {
             align-items: center;
              
             >video{
-                width:560px;
-                height:315px;
+                display: block;
+                width: 720px;
+                height: auto;
+                aspect-ratio: 1888 / 824;
+                background: transparent;
             }
 
             > p.large{

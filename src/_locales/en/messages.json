@@ -78,7 +78,7 @@
         "message": "Empty folder"
     },
     "sidebar_fre_used_folder": {
-        "message": "Frequently use({1})"
+        "message": "Pinned ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Edit"
@@ -144,10 +144,10 @@
         "message": "Add bookmark"
     },
     "contextmenu_add_pin": {
-        "message": "Add pin"
+        "message": "Pin"
     },
     "contextmenu_add_unpin": {
-        "message": "Cancel pin"
+        "message": "Unpin"
     },
     "contextmenu_add": {
         "message": "Add{1}"

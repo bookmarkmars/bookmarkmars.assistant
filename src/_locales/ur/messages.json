@@ -78,7 +78,7 @@
         "message": "خالی فولڈر"
     },
     "sidebar_fre_used_folder": {
-        "message": "اکثر استعمال ({1})"
+        "message": "پن کیے گئے ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "ترمیم"
@@ -144,10 +144,10 @@
         "message": "بک مارک شامل کریں"
     },
     "contextmenu_add_pin": {
-        "message": "اکثر استعمال میں شامل کریں"
+        "message": "پن کریں"
     },
     "contextmenu_add_unpin": {
-        "message": "اکثر استعمال سے ہٹائیں"
+        "message": "پن ہٹائیں"
     },
     "contextmenu_add": {
         "message": "{1} شامل کریں"

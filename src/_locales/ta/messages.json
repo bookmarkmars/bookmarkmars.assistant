@@ -78,7 +78,7 @@
         "message": "காலி கோப்புறை"
     },
     "sidebar_fre_used_folder": {
-        "message": "அடிக்கடி பயன்படுத்தியவை ({1})"
+        "message": "பொருத்தப்பட்டவை ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "திருத்து"
@@ -144,10 +144,10 @@
         "message": "புத்தகக்குறியைச் சேர்"
     },
     "contextmenu_add_pin": {
-        "message": "அடிக்கடி பயன்படுத்துவனவற்றில் சேர்"
+        "message": "பொருத்து"
     },
     "contextmenu_add_unpin": {
-        "message": "அடிக்கடி பயன்படுத்துவனவற்றிலிருந்து நீக்கு"
+        "message": "பொருத்தை நீக்கு"
     },
     "contextmenu_add": {
         "message": "{1} சேர்"

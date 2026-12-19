@@ -78,7 +78,7 @@
         "message": "Dosar gol"
     },
     "sidebar_fre_used_folder": {
-        "message": "Folosite des ({1})"
+        "message": "Fixate ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Editează"
@@ -144,10 +144,10 @@
         "message": "Adaugă marcaj"
     },
     "contextmenu_add_pin": {
-        "message": "Adaugă la frecvente"
+        "message": "Fixează"
     },
     "contextmenu_add_unpin": {
-        "message": "Elimină din frecvente"
+        "message": "Anulează fixarea"
     },
     "contextmenu_add": {
         "message": "Adaugă {1}"

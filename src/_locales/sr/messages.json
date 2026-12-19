@@ -78,7 +78,7 @@
         "message": "Празна фасцикла"
     },
     "sidebar_fre_used_folder": {
-        "message": "Често коришћено ({1})"
+        "message": "Закачено ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Уреди"
@@ -144,10 +144,10 @@
         "message": "Додај обележивач"
     },
     "contextmenu_add_pin": {
-        "message": "Додај у често коришћено"
+        "message": "Закачи"
     },
     "contextmenu_add_unpin": {
-        "message": "Уклони из често коришћеног"
+        "message": "Откачи"
     },
     "contextmenu_add": {
         "message": "Додај {1}"

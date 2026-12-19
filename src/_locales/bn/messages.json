@@ -78,7 +78,7 @@
         "message": "খালি ফোল্ডার"
     },
     "sidebar_fre_used_folder": {
-        "message": "প্রায়ই ব্যবহৃত ({1})"
+        "message": "পিন করা ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "সম্পাদনা"
@@ -144,10 +144,10 @@
         "message": "বুকমার্ক যোগ করুন"
     },
     "contextmenu_add_pin": {
-        "message": "প্রায়ই ব্যবহৃত তালিকায় যোগ করুন"
+        "message": "পিন করুন"
     },
     "contextmenu_add_unpin": {
-        "message": "প্রায়ই ব্যবহৃত থেকে সরান"
+        "message": "পিন সরান"
     },
     "contextmenu_add": {
         "message": "{1} যোগ করুন"

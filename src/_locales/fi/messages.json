@@ -78,7 +78,7 @@
         "message": "Tyhjä kansio"
     },
     "sidebar_fre_used_folder": {
-        "message": "Usein käytetyt ({1})"
+        "message": "Kiinnitetyt ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Muokkaa"
@@ -144,10 +144,10 @@
         "message": "Lisää kirjanmerkki"
     },
     "contextmenu_add_pin": {
-        "message": "Lisää usein käytettyihin"
+        "message": "Kiinnitä"
     },
     "contextmenu_add_unpin": {
-        "message": "Poista usein käytetyistä"
+        "message": "Irrota"
     },
     "contextmenu_add": {
         "message": "Lisää {1}"

@@ -78,7 +78,7 @@
         "message": "Tuščias aplankas"
     },
     "sidebar_fre_used_folder": {
-        "message": "Dažnai naudojama ({1})"
+        "message": "Prisegti ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Redaguoti"
@@ -144,10 +144,10 @@
         "message": "Pridėti žymę"
     },
     "contextmenu_add_pin": {
-        "message": "Įtraukti į dažnai naudojamus"
+        "message": "Prisegti"
     },
     "contextmenu_add_unpin": {
-        "message": "Pašalinti iš dažnai naudojamų"
+        "message": "Atsegti"
     },
     "contextmenu_add": {
         "message": "Pridėti {1}"

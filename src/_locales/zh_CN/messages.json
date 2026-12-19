@@ -78,7 +78,7 @@
         "message": "空文件夹"
     },
     "sidebar_fre_used_folder": {
-        "message": "经常使用({1})"
+        "message": "置顶({1})"
     },
     "sidebar_opreate_edit": {
         "message": "编辑"
@@ -144,10 +144,10 @@
         "message": "添加书签"
     },
     "contextmenu_add_pin": {
-        "message": "加入常用"
+        "message": "加入置顶"
     },
     "contextmenu_add_unpin": {
-        "message": "取消常用"
+        "message": "取消置顶"
     },
     "contextmenu_add": {
         "message": "添加{1}"

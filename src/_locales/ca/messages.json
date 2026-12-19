@@ -78,7 +78,7 @@
         "message": "Carpeta buida"
     },
     "sidebar_fre_used_folder": {
-        "message": "Usat sovint ({1})"
+        "message": "Fixats ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Edita"
@@ -144,10 +144,10 @@
         "message": "Afegeix una adreça d'interès"
     },
     "contextmenu_add_pin": {
-        "message": "Afegeix als més usats"
+        "message": "Fixa"
     },
     "contextmenu_add_unpin": {
-        "message": "Treu dels més usats"
+        "message": "Desfixa"
     },
     "contextmenu_add": {
         "message": "Afegeix {1}"

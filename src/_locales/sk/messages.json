@@ -78,7 +78,7 @@
         "message": "Prázdny priečinok"
     },
     "sidebar_fre_used_folder": {
-        "message": "Často používané ({1})"
+        "message": "Pripnuté ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Upraviť"
@@ -144,10 +144,10 @@
         "message": "Pridať záložku"
     },
     "contextmenu_add_pin": {
-        "message": "Pridať medzi často používané"
+        "message": "Pripnúť"
     },
     "contextmenu_add_unpin": {
-        "message": "Odstrániť z často používaných"
+        "message": "Odopnúť"
     },
     "contextmenu_add": {
         "message": "Pridať {1}"

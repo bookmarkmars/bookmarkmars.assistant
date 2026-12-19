@@ -78,7 +78,7 @@
         "message": "Пустая папка"
     },
     "sidebar_fre_used_folder": {
-        "message": "Часто используемые ({1})"
+        "message": "Закреплённые ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Редактировать"

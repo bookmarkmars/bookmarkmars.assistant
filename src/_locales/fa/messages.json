@@ -78,7 +78,7 @@
         "message": "پوشه خالی"
     },
     "sidebar_fre_used_folder": {
-        "message": "پرکاربرد ({1})"
+        "message": "سنجاق‌شده ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "ویرایش"
@@ -144,10 +144,10 @@
         "message": "افزودن نشانک"
     },
     "contextmenu_add_pin": {
-        "message": "افزودن به پرکاربردها"
+        "message": "سنجاق کردن"
     },
     "contextmenu_add_unpin": {
-        "message": "حذف از پرکاربردها"
+        "message": "برداشتن سنجاق"
     },
     "contextmenu_add": {
         "message": "افزودن {1}"

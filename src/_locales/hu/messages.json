@@ -78,7 +78,7 @@
         "message": "Üres mappa"
     },
     "sidebar_fre_used_folder": {
-        "message": "Gyakran használt ({1})"
+        "message": "Rögzítve ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Szerkesztés"
@@ -144,10 +144,10 @@
         "message": "Könyvjelző hozzáadása"
     },
     "contextmenu_add_pin": {
-        "message": "Hozzáadás a gyakoriakhoz"
+        "message": "Rögzítés"
     },
     "contextmenu_add_unpin": {
-        "message": "Eltávolítás a gyakoriak közül"
+        "message": "Rögzítés megszüntetése"
     },
     "contextmenu_add": {
         "message": "{1} hozzáadása"

@@ -78,7 +78,7 @@
         "message": "Κενός φάκελος"
     },
     "sidebar_fre_used_folder": {
-        "message": "Συχνά ({1})"
+        "message": "Καρφιτσωμένα ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Επεξεργασία"
@@ -144,10 +144,10 @@
         "message": "Προσθήκη σελιδοδείκτη"
     },
     "contextmenu_add_pin": {
-        "message": "Προσθήκη στα συχνά"
+        "message": "Καρφίτσωμα"
     },
     "contextmenu_add_unpin": {
-        "message": "Αφαίρεση από τα συχνά"
+        "message": "Ξεκαρφίτσωμα"
     },
     "contextmenu_add": {
         "message": "Προσθήκη {1}"

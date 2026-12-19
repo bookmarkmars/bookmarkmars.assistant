@@ -78,7 +78,7 @@
         "message": "Pasta vazia"
     },
     "sidebar_fre_used_folder": {
-        "message": "Frequentes ({1})"
+        "message": "Fixados ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Editar"
@@ -144,10 +144,10 @@
         "message": "Adicionar favorito"
     },
     "contextmenu_add_pin": {
-        "message": "Adicionar aos frequentes"
+        "message": "Fixar"
     },
     "contextmenu_add_unpin": {
-        "message": "Remover dos frequentes"
+        "message": "Desafixar"
     },
     "contextmenu_add": {
         "message": "Adicionar {1}"

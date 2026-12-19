@@ -78,7 +78,7 @@
         "message": "Walang lamang folder"
     },
     "sidebar_fre_used_folder": {
-        "message": "Madalas gamitin ({1})"
+        "message": "Naka-pin ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "I-edit"
@@ -144,10 +144,10 @@
         "message": "Magdagdag ng bookmark"
     },
     "contextmenu_add_pin": {
-        "message": "Idagdag sa madalas"
+        "message": "I-pin"
     },
     "contextmenu_add_unpin": {
-        "message": "Alisin sa madalas"
+        "message": "Alisin ang pin"
     },
     "contextmenu_add": {
         "message": "Idagdag ang {1}"

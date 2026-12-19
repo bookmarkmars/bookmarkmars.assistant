@@ -78,7 +78,7 @@
         "message": "Dossier vide"
     },
     "sidebar_fre_used_folder": {
-        "message": "Utilisation fréquente ({1})"
+        "message": "Épinglés ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Modifier"

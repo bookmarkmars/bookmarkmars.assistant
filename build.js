@@ -23,7 +23,7 @@
      */
     let packageJson = {};
     
-    let release= true;
+    let release= false;
     
     //demo deploy positon
     const target = "C:/Users/Carmen.Y/Downloads/bookmarkmars_assistant";
@@ -56,6 +56,9 @@
 		        	})
 		        	.then(()=>{
 			        	return img();
+			        })
+		        	.then(()=>{
+			        	return videos();
 			        })
 		        	.then(()=>{
 			        	return conf();
@@ -188,6 +191,17 @@
         return Func.measureTime((resolve) => {
             Func.copy([path.src + "media/img/**/*"], [], path.dist ,false).then(resolve);
         }, "Moved image files to dist directory");
+    };
+
+    /**
+     * Copies the onboarding videos to the dist directory
+     *
+     * @returns {Promise}
+     */
+    const videos = () => {
+        return Func.measureTime((resolve) => {
+            Func.copy([path.src + "media/videos/**/*"], [], path.dist ,false).then(resolve);
+        }, "Moved video files to dist directory");
     };
     
     /**

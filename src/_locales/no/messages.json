@@ -78,7 +78,7 @@
         "message": "Tom mappe"
     },
     "sidebar_fre_used_folder": {
-        "message": "Ofte brukt ({1})"
+        "message": "Festet ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Rediger"
@@ -144,10 +144,10 @@
         "message": "Legg til bokmerke"
     },
     "contextmenu_add_pin": {
-        "message": "Legg til i ofte brukt"
+        "message": "Fest"
     },
     "contextmenu_add_unpin": {
-        "message": "Fjern fra ofte brukt"
+        "message": "Løsne"
     },
     "contextmenu_add": {
         "message": "Legg til {1}"

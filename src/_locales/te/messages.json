@@ -78,7 +78,7 @@
         "message": "ఖాళీ ఫోల్డర్"
     },
     "sidebar_fre_used_folder": {
-        "message": "తరచుగా ఉపయోగించినవి ({1})"
+        "message": "పిన్ చేసినవి ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "సవరించు"
@@ -144,10 +144,10 @@
         "message": "బుక్‌మార్క్‌ను జోడించు"
     },
     "contextmenu_add_pin": {
-        "message": "తరచుగా ఉపయోగించేవాటికి జోడించు"
+        "message": "పిన్ చేయి"
     },
     "contextmenu_add_unpin": {
-        "message": "తరచుగా ఉపయోగించేవాటి నుండి తీసివేయి"
+        "message": "పిన్ తీసివేయి"
     },
     "contextmenu_add": {
         "message": "{1} జోడించు"

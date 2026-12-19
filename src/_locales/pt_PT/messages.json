@@ -78,7 +78,7 @@
         "message": "Pasta vazia"
     },
     "sidebar_fre_used_folder": {
-        "message": "Mais usados ({1})"
+        "message": "Afixados ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Editar"
@@ -144,10 +144,10 @@
         "message": "Adicionar marcador"
     },
     "contextmenu_add_pin": {
-        "message": "Adicionar aos mais usados"
+        "message": "Afixar"
     },
     "contextmenu_add_unpin": {
-        "message": "Retirar dos mais usados"
+        "message": "Desafixar"
     },
     "contextmenu_add": {
         "message": "Adicionar {1}"

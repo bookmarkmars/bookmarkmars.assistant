@@ -78,7 +78,7 @@
         "message": "Tühi kaust"
     },
     "sidebar_fre_used_folder": {
-        "message": "Sageli kasutatud ({1})"
+        "message": "Kinnitatud ({1})"
     },
     "sidebar_opreate_edit": {
         "message": "Muuda"
@@ -144,10 +144,10 @@
         "message": "Lisa järjehoidja"
     },
     "contextmenu_add_pin": {
-        "message": "Lisa sageli kasutatavate hulka"
+        "message": "Kinnita"
     },
     "contextmenu_add_unpin": {
-        "message": "Eemalda sageli kasutatavate hulgast"
+        "message": "Eemalda kinnitus"
     },
     "contextmenu_add": {
         "message": "Lisa {1}"
